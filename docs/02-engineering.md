@@ -56,7 +56,7 @@ relocation tables. English is usually longer than the Japanese, so:
   appended to the ELF**, and every pointer/instruction pair that referred to it is rewritten, keeping the relocation
   semantics intact. Instruction pairs whose high half is shared with another string can only move within the same
   64 KB window.
-Result for v0.5.1: 1,836 in place, 521 relocated, 1 left Japanese (code points into the middle of it).
+Result for v0.6.2: 1,836 in place, 520 relocated, 1 left Japanese (code points into the middle of it).
 Mission and pilot names are different: they sit in fixed-size records in tables (a 48-byte title field per mission),
 are read in place, and were found only after a playtest showed half the mission list still in Japanese.
 
@@ -106,10 +106,44 @@ loader's generator/locate columns (cause of the battle crash, fixed in v0.4) and
 (cause of the hang, fixed in v0.5). Those 88 strings are now kept Japanese; nothing the player sees changes, because
 they are keys, not display text.
 
+## Three more ways a translated string can break the engine (v0.6.x)
+The lookup-key lesson generalises: a string in the executable is not only "text to show", it can also be data the code
+uses in other ways. After v0.6 we audited every way the code touches the translated strings, and found two more classes.
+
+**Digit tables (v0.6.1).** Mission messages showed broken numbers ("durability at 01%"). The number formatter does
+`sprintf("%d")` and then, for each ASCII digit, copies **two bytes** from a 20-byte string of full-width digits
+(the full-width forms of 0-9), indexed `digit * 2`. In other words, that "string" is really a lookup table of 2-byte characters. Our
+translation had turned it into ASCII `0123456789`, so index 5*2 landed in the middle of the wrong digits. The squad-name
+builder (Japanese "No. 1 Squad" -> "Squad 1") uses a second such table. Both tables stay Japanese now (the VWF draws full-width
+digits exactly like ASCII ones, so the player sees normal digits); "Squad " and an empty suffix replace the words around
+the number. A checker emulates both formatters on the built executable.
+
+**Inlined fixed-length copies (v0.6.2).** When C code initialises a `char buf[] = "..."` from a constant, the compiler
+often emits a copy of exactly `sizeof` the original string - unrolled loads/stores or a short block-copy loop - instead
+of calling `strcpy`. Translating the constant then silently truncates the English and drops its terminating NUL, because
+the copy length was fixed when the Japanese was compiled. Two cases: the network room name ("Create New Room", 15 bytes
+into a 15-byte copy; the game later `strcmp`s the buffer against the constant to detect the default name) and the
+storage-full message (a 103-byte block copy). Fix: English that fits the original byte length ("Create Room", a shorter
+message). `tools/eboot/inline_copy_check.py` disassembles every reference to a translated string, finds these copies,
+and fails the build if any English is longer than the copy; it now runs in every maintainer build.
+
+**Label art vs code (v0.6.2).** The HOW TO category menu seemed to skip "Network". Reading the cursor code showed a
+plain `+1 mod 8`; the real cause was that our redrawn label art had the Shop and Network labels in each other's sprite
+slots, so the player was on "Network" while it read "Shop". The fix was in the image spec, not the code - a reminder to
+check the data before patching the engine.
+
+**Meister tags (v0.6).** A tuning-screen tag read "GM ONLY". In Japanese it reads "GM-only", where GM means *Gundam Meister*
+(Gundam 00), not the GM mobile suit; the restriction-tag images now read MEISTER ONLY and the other tags (NT/Cyber-NT,
+Coordinator, Boosted Man) use the same terms as the HOW TO pages.
+
+## Delivery
+Each build produces an ISO and a CHD (a compressed disc image that PPSSPP reads directly). The CHD writer is our own
+re-implementation of `chdman createdvd` and every CHD is verified to decompress to the exact ISO.
+
 ## Trade-offs
 - Testing is emulator-only (decrypted EBOOT); a signed build for real hardware is not done.
 - Some text is shortened to fit; the refit list is kept so wording can be revisited.
 - Banner text that was built from per-kanji tiles became one English word per tile, so a few banners read slightly
   telegraphic ("SQUAD WIPED OUT").
 - The public repo ships the final English rather than the full translation pipeline, because that pipeline's inputs
-  contain the Japanese script.
+  contain the Japanese script. It does reproduce the v0.6.2 ISO byte for byte from your own copy.

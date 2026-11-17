@@ -68,17 +68,21 @@ def images():
         TB([1, 26, 62, 13], 'MS/MA/SFS'), TB([1, 40, 30, 13], 'Pilots'), T([63, 45, 29, 10], 'Cost', 'w', group='col'), TB([31, 54, 31, 13], 'Titles'),
         TB([31, 40, 31, 13], 'Parts'), T([64, 56, 26, 10], 'Traits', 'w', group='col'), T([64, 67, 32, 10], 'Owned', 'w', group='col'),
         TB([1, 68, 61, 13], 'R&D Plans'), TB([1, 54, 30, 13], 'Skills'), T([64, 78, 22, 10], 'Type', 'w', group='col'),
-        TB([1, 82, 61, 13], 'Secrets'), T([1, 96, 20, 10], 'Name', 'w', group='nt'), T([1, 107, 20, 10], 'Title', 'w', group='nt'),
+        TB([1, 82, 61, 13], 'Secrets'), T([1, 96, 20, 10], 'Name', 'w', group='nt'), T([1, 107, 22, 10], 'Title', 'w'),   # v0.6.1 #9: own size (11 px = Cost); TXOS 107 + node plate_tit_3 w 22
+        
         T([64, 100, 51, 10], 'Plan Name', 'w')],
         '\u6240\u6301\u91d1 \u5099\u8003 \u5236\u9650 \u30b5\u30a4\u30ba \u30e9\u30f3\u30af /\u72b6\u6cc1 \u30d1\u30a4\u30ed\u30c3\u30c8 \u5fc5\u8981G(=Cost) \u79f0\u53f7 \u30d1\u30fc\u30c4 \u7279\u6027 \u6240\u6301\u6570 \u958b\u767a(=R&D) \u30b9\u30ad\u30eb \u7a2e\u985e \u30b7\u30fc\u30af\u30ec\u30c3\u30c8 \u540d\u79f0 \u79f0\u53f7 \u958b\u767a\u8a08\u753b\u540d')
+    TABDY = 1   # ('Other' uses TABDY-1: its 'h' ascender is 1 px taller than the caps -> same baseline) v0.6.1 #9: shop Titles tabs, same cap line (y = 1 + ow + TABDY = 2) for Group 1-3 / ABC / Other
     add('data/ark/shop/shop_moji_1.gim', [
         T([2, 1, 32, 12], '', 'wh'), T([1, 15, 35, 12], '', 'wh'), T([2, 29, 33, 12], '', 'wh'),
         # v0.4 #31 (decision: neutral labels, kana sort order + save indices unchanged): sprites 122-124 widened to 40 px
         # (TXOS/LAYO in ARKS shop.ark) so 'Group N' keeps the k-group size of ABC/Other; centred in the 66 px tabs
-        T([2, 1, 40, 12], 'Group 1', 'wh', group='k', align='center'), T([1, 15, 40, 12], 'Group 2', 'wh', group='k', align='center'),
-        T([2, 29, 40, 12], 'Group 3', 'wh', group='k', align='center'),
-        T([1, 43, 25, 12], 'ABC', 'wh', group='k'), T([29, 43, 25, 12], 'Other', 'wh', group='k'), T([56, 50, 25, 13], '', 'wh'),
-        T([83, 50, 38, 10], 'Skill Name', 'wh', group='p')],
+        T([2, 1, 40, 12], 'Group 1', 'wh', group='k', align='center', valign='top', dy=TABDY), T([1, 15, 40, 12], 'Group 2', 'wh', group='k', align='center', valign='top', dy=TABDY),
+        T([2, 29, 40, 12], 'Group 3', 'wh', group='k', align='center', valign='top', dy=TABDY),
+        T([1, 43, 25, 12], 'ABC', 'wh', group='k', valign='top', dy=TABDY), T([29, 43, 25, 12], 'Other', 'wh', group='k', valign='top', dy=TABDY - 1), T([56, 50, 25, 13], '', 'wh'),
+        # v0.6.1 #8: 'Skill Name' was 8 px with the 'wh' halo in a 38 px cell; now plain 'w' like Type/Limit/Cost (11 px) in
+        # 47 px (x 81-127, TXOS 128 + node plate_skill_3 w 47)
+        T([83, 50, 38, 10], '', 'w'), T([81, 50, 47, 10], 'Skill Name', 'w')],
         'kana sort tabs \u3042-\u3055/\u305f-\u306f/\u307e-\u308f -> Group 1/2/3 (v0.4 #31); \u82f1\u8a9e ABC, \u8a18\u53f7 Other, \u8a08\u753b blank (v0.3 #26: R&D Plans is one sprite in shop_moji_0), \u30b9\u30ad\u30eb\u540d')
     add('data/ark/shop/shop_moji_2.gim', [T([0, 0, 47, 13], 'Base MS', 'w'), T([49, 0, 76, 13], 'Custom Parts', 'w'),
         T([0, 14, 106, 13], 'Tune Points Needed', 'w')], '\u57fa\u790eMS, \u30ab\u30b9\u30bf\u30e0\u30d1\u30fc\u30c4, <JP>')
@@ -119,7 +123,7 @@ def images():
     # taisen_02.gim (TXOS tex change). See ARKS taisen_0.ark.
     RM = lambda r, t: T(r, t, 'wh', align='right', dx=-1, valign='top', dy=1, size=11, group='rm')
     add('data/ark/vsbattle_set/taisen_01.gim', [T([61, 1, 67, 14], '', 'w'), T([83, 16, 37, 13], '', 'w'), T([1, 30, 37, 13], '', 'w'),
-        T([116, 30, 12, 13], '', 'w'), T([27, 44, 12, 13], '', 'w'), T([78, 44, 24, 13], '', 'w'), T([27, 58, 28, 13], '', 'w'), T([82, 16, 40, 13], '', 'w'), T([1, 30, 38, 13], '', 'w'),
+        T([116, 30, 12, 13], '', 'w'), T([27, 44, 12, 13], '', 'w'), T([78, 44, 24, 13], '', 'w'), T([27, 58, 28, 13], '', 'w'), T([82, 16, 40, 13], '', 'w'), T([1, 30, 38, 13], '', 'w'), T([32, 86, 1, 13], '', 'w'),
         RM([62, 1, 30, 13], 'Battle'), RM([93, 1, 35, 14], 'Score'), RM([1, 16, 80, 13], 'Container Battle')] + [TT(*x) for x in [
         ([40, 30, 24, 13], 'Limit'),
         ([66, 30, 23, 13], 'Time'), ([91, 30, 24, 13], 'Score'),
@@ -128,14 +132,14 @@ def images():
         ([57, 58, 64, 13], 'Pilot]'), ([1, 72, 62, 13], 'Operator'),
         # v0.4 low #12: Re-/Val/Weather/Terrain] were outside group 'reg' (cells too small -> each shrank on its own);
         # sprites repacked into wider cells (TXOS 34, 37, 30, 32 in taisen_0.ark), all in group 'reg' now
-        ([1, 30, 38, 13], 'Weather'), ([82, 16, 40, 13], 'Terrain]'), ([78, 44, 24, 13], 'Re-'), ([27, 58, 28, 13], 'Val'),
-        ([71, 72, 47, 13], 'Same Team'), ([32, 86, 46, 13], 'MS Rank'), ([80, 86, 47, 13], 'Tuning'),
+        ([1, 30, 38, 13], 'Weather'), ([82, 16, 39, 13], 'Terrain]'), ([78, 44, 24, 13], 'Re-'), ([27, 58, 28, 13], 'Val'),
+        ([71, 72, 47, 13], 'Same Team'), ([33, 86, 45, 13], 'MS Rank'), ([80, 86, 47, 13], 'Tuning'),
         ([1, 100, 58, 13], 'SP Gauge'), ([61, 100, 66, 13], 'I-Field'), ([1, 114, 82, 13], 'Custom Parts'),
         ([85, 114, 33, 13], 'Auto')]],
         '\u5bfe\u6226 \u5f97\u70b9 \u30b3\u30f3\u30c6\u30ca\u4e89\u596a\u6226 \u6483\u589c\u6570 \u5c0f\u968a\u6226 \u5236\u9650 \u6642\u9593 \u5f97\u70b9 \u518d \u4e0a\u9650 \u5024 \u30de\u30c3\u30d7 \u5929\u5019 \u6642\u523b(=Hour) \u51fa\u6483 \u5730\u5f62] \u30d1\u30a4\u30ed\u30c3\u30c8] \u30aa\u30da\u30ec\u30fc\u30bf\u30fc '
         '\u30c1\u30fc\u30e0\u5185 MS\u30e9\u30f3\u30af \u30c1\u30e5\u30fc\u30f3 SP\u30b2\u30fc\u30b8 I\u30d5\u30a3\u30fc\u30eb\u30c9 \u30ab\u30b9\u30bf\u30e0\u30d1\u30fc\u30c4 \u30aa\u30fc\u30c8; brackets kept; \u5236\u9650\u6642\u9593 row reordered in taisen_0.ark LAYO')
-    add('data/ark/vsbattle_set/taisen_02.gim', [T(r, t, 'w', size=9, valign='top', dy=1) for r, t in [([1, 1, 36, 13], 'Skills'), ([39, 1, 60, 13], 'Special'),
-        ([101, 1, 24, 13], 'OK'), ([1, 15, 81, 13], 'Phase Shift'), ([1, 29, 84, 13], 'Restore Defaults')]] +
+    add('data/ark/vsbattle_set/taisen_02.gim', [T(r, t, 'wh' if t in ('Skills', 'Special', 'Phase Shift') else 'w', size=9, valign='top', dy=1) for r, t in [([1, 1, 36, 13], 'Skills'), ([39, 1, 60, 13], 'Special'),
+        ([101, 1, 24, 13], 'OK'), ([1, 15, 81, 13], 'Phase Shift'), ([1, 29, 84, 13], 'Restore Defaults')]] +   # v0.6.1 #11: labels 'wh' like taisen_01
         [RM([1, 49, 47, 13], 'Kill Count'), RM([49, 49, 60, 13], 'Squad Battle')],
         '\u30b9\u30ad\u30eb \u30b9\u30da\u30b7\u30e3\u30eb \u6c7a\u5b9a \u30d5\u30a7\u30a4\u30ba\u30b7\u30d5\u30c8 \u521d\u671f\u8a2d\u5b9a\u306b\u623b\u3059')
     add('data/ark/vsbattle_set/taisen_03.gim', [T([26, 83, 13, 14], '»', 'wc'), T([42, 83, 58, 14], 'Pilot', 'w', group='t3', valign='top', dy=1),
@@ -201,8 +205,10 @@ ARKS = [
   # order matters: ark_patch refuses a rect that overlaps another sprite's CURRENT rect
   'txos': [[48, {'w': 48}], [54, {'u': 127, 'w': 47}], [50, {'u': 58, 'w': 55}], [55, {'u': 114, 'w': 40}],
            [51, {'w': 57}], [53, {'u': 47, 'w': 44}], [52, {'w': 46}]],
-  'layo': [['menu_moji_%d' % i, {'w': w, 'ax': w // 2, 'x': 86 - w}] for i, w in
-           [(0, 48), (2, 57), (3, 55), (4, 40), (5, 46), (6, 44), (7, 47)]],
+  # v0.6.2 (issues_v0.6.1 #15): JP row 4 = \u901a\u4fe1 (tips_data category 4), row 5 = \u30b7\u30e7\u30c3\u30d7; the repack had drawn 'Shop' into
+  # sprite 55 (row 4) and 'Network' into sprite 52 (row 5) -> labels swapped. Nodes now point at the right sprites.
+  'layo': [['menu_moji_%d' % i, dict({'w': w, 'ax': w // 2, 'x': 86 - w}, **({'spr': sp} if sp is not None else {}))]
+           for i, w, sp in [(0, 48, None), (2, 57, None), (3, 55, None), (4, 46, 52), (5, 40, 55), (6, 44, None), (7, 47, None)]],
   'notes': 'v0.3 #14 HOW TO category labels: English sprites repacked in tip_00.gim, nodes resized 1:1 (no scaling) and right-aligned at x=86 like the JP'},
  {'path': 'data/ark/pause_menu/p_menu.ark', 'tex': 'data/ark/pause_menu',
   'txos': [[27, {'u': 1, 'v': 97, 'w': 30}], [22, {'u': 33, 'v': 97, 'w': 44}], [37, {'u': 79, 'v': 97, 'w': 44}], [23, {'w': 65}],
@@ -214,19 +220,23 @@ ARKS = [
   'notes': 'Victory/Defeat cells 44px (right-aligned before "Terms"), "Battle" sprite moved out of "Resume Battle"; '
            'menu item 3 = "Full Map /" + "Battle" + "Log", each placed 4px after the drawn text of the previous one'},
  {'path': 'data/ark/vsbattle_set/taisen_0.ark', 'tex': 'data/ark/vsbattle_set',
-  'txos': [[42, {'u': 32, 'w': 46}],
+  'txos': [[42, {'u': 33, 'w': 45}],
            # v0.3 #29 VS mode menu (order matters for the overlap check)
            [21, {'u': 62, 'w': 30}], [22, {'u': 93, 'w': 35}],
            [24, {'tex': 'taisen_02.gim', 'u': 1, 'v': 49, 'w': 47, 'h': 13}], [26, {'tex': 'taisen_02.gim', 'u': 49, 'v': 49, 'w': 60, 'h': 13}],
            # v0.4 low #12 (order matters): Weather/Terrain] into free cells, then Re-/Val into the cells they left
-           [34, {'u': 1, 'v': 30, 'w': 38}], [37, {'u': 82, 'v': 16, 'w': 40}], [30, {'u': 78, 'v': 44, 'w': 24}], [32, {'u': 27, 'v': 58, 'w': 28}]],
+           [34, {'u': 1, 'v': 30, 'w': 38}], [37, {'u': 82, 'v': 16, 'w': 39}], [30, {'u': 78, 'v': 44, 'w': 24}], [32, {'u': 27, 'v': 58, 'w': 28}]],
   'layo': [['regul_kou0_04', {'spr': 29, 'w': 24, 'ax': 12}],
-           ['regul_kou0_08', {'w': 38, 'ax': 19}], ['regul_kou0_13', {'w': 40, 'ax': 20}], ['regul_kou0_20', {'w': 24, 'ax': 12}],
+           ['regul_kou0_08', {'w': 38, 'ax': 19}], ['regul_kou0_13', {'w': 39, 'ax': 19}], ['regul_kou0_20', {'w': 24, 'ax': 12}],
            ['regul_kou0_06', {'w': 28, 'ax': 14}], ['regul_kou1_07', {'w': 28, 'ax': 14}],
            ['rule_font_0', {'w': 30, 'ax': 15, 'x': 56}], ['rule_font_2', {'w': 30, 'ax': 15, 'x': 56}], ['rule_font_5', {'w': 30, 'ax': 15, 'x': 56}],
            ['rule_font_1', {'w': 35, 'ax': 17, 'x': 22}], ['rule_font_4', {'w': 47, 'ax': 23, 'x': 10}],
            ['rule_font_3', {'x': 6}], ['rule_font_6', {'w': 60, 'ax': 30, 'x': 26}],
-           ['regul_kou0_01', {'x': 1}], ['regul_kou1_00', {'w': 46, 'ax': 23}]] + [[n, {'x': 'after:%s:%d' % (p, g)}] for n, p, g in [
+           ['regul_kou0_01', {'x': 1}], ['regul_kou1_00', {'w': 45, 'ax': 22, 'x': 1}],
+           # v0.6.1 #11: first word of every regulation row starts its ink at x=2 (tools/img/ink_left.py); I-Field was x 6 for the JP
+           # full-width '\uff29', SP Gauge/Custom Parts/Auto 1-2 px in; BGM (original art) 3 -> 2
+           ['regul_kou1_08', {'x': 1}], ['regul_kou1_09', {'x': 1}], ['regul_kou1_10', {'x': 1}], ['regul_kou1_14', {'x': 1}],
+           ['regul_kou1_15', {'x': 1}], ['regul_kou0_07', {'x': 1}], ['regul_kou0_18', {'x': 1}], ['regul_kou0_23', {'x': 2}]] + [[n, {'x': 'after:%s:%d' % (p, g)}] for n, p, g in [
       ('regul_kou0_00', 'regul_kou0_01', 3), ('regul_kou0_03', 'regul_kou0_02', 3), ('regul_kou0_05', 'regul_kou0_04', 3),
       ('regul_kou0_06', 'regul_kou0_05', 2), ('regul_kou0_11', 'regul_kou0_10', 3), ('regul_kou0_12', 'regul_kou0_11', 3),
       ('regul_kou0_13', 'regul_kou0_12', 0), ('regul_kou0_15', 'regul_kou0_14', 3), ('regul_kou0_16', 'regul_kou0_15', 3),
@@ -237,9 +247,9 @@ ARKS = [
            'text of the previous one (JP glyph cells had fixed widths)'},
  {'path': 'data/ark/shop/shop.ark', 'tex': 'data/ark/shop',
   'txos': [[75, {'w': 30}], [76, {'u': 31, 'v': 40, 'w': 31}], [78, {'u': 31, 'w': 31}], [77, {'u': 1, 'v': 54, 'w': 30}], [79, {'w': 61}],
-           [110, {'w': 25}], [122, {'w': 40}], [123, {'w': 40}], [124, {'w': 40}]],   # v0.4 low #29: Skills 'Limit' header in group 'col' (was 20 px cell shared with 'Notes' -> smaller)
+           [110, {'w': 25}], [122, {'w': 40}], [123, {'w': 40}], [124, {'w': 40}], [127, {'w': 24}], [128, {'u': 81, 'w': 47}], [107, {'w': 22}]],   # 127 = blank \u8a08\u753b piece: 1 px gutter before 'Skill Name' (texture filter bleed)   # v0.6.1 #8/#9   # v0.4 low #29: Skills 'Limit' header in group 'col' (was 20 px cell shared with 'Notes' -> smaller)
   'layo': [['moji_menu_1', {'w': 30, 'ax': 15, 'x': 36}], ['moji_menu_2', {'w': 31, 'ax': 15, 'x': 35}], ['moji_menu_3', {'w': 30, 'ax': 15, 'x': 36}],
-           ['moji_menu_4', {'w': 31, 'ax': 15, 'x': 35}], ['moji_menu_5', {'w': 61, 'ax': 30, 'x': 5}], ['plate_skill_5', {'w': 25, 'ax': 12}],
+           ['moji_menu_4', {'w': 31, 'ax': 15, 'x': 35}], ['moji_menu_5', {'w': 61, 'ax': 30, 'x': 5}], ['plate_skill_5', {'w': 25, 'ax': 12}], ['plate_skill_3', {'w': 47}], ['plate_tit_3', {'w': 22, 'ax': 11}],
            ['tag_tit_moji_0', {'w': 40, 'ax': 20, 'x': 20}], ['tag_tit_moji_1', {'w': 40, 'ax': 20, 'x': 100}], ['tag_tit_moji_2', {'w': 40, 'ax': 20, 'x': 180}]] + [['plate_pltst_%d' % n, {'x': 28}] for n in (20, 22, 24, 26, 28)] + [['plate_pltst_%d' % n, {'x': 129}] for n in (30, 32, 34, 36, 38)],
   'notes': 'pilot stat 2nd-kanji tiles moved 3px left so the two 14px tiles form one 28px word'},
 ]

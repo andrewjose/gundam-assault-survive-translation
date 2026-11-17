@@ -408,7 +408,7 @@
 "region": "b1"
 },
 {
-"en": "Pilots with this skill transcend the NT, CD, GM and other categories, and can fly any unit.",
+"en": "Pilots with this skill transcend the NT, CD/BM, Meister and other categories, and can fly any unit.",
 "h": "sha1:664c0638a12301abb5cc5a447f51f402a400cea7",
 "page": "tip00_04_02",
 "region": "b2"
@@ -432,7 +432,7 @@
 "region": "p3"
 },
 {
-"en": "GM (Gundam Meister)",
+"en": "Gundam Meister",
 "h": "sha1:241338c29e9d0bb2f7739f694a191710406372a3",
 "page": "tip00_04_02",
 "region": "t1"
@@ -3084,13 +3084,13 @@
 "region": "title"
 },
 {
-"en": "Versus",
+"en": "Battle",
 "h": "sha1:3acbe1254bc8ac54e3a724ee700b8baa769e2f69",
 "page": "tip04_04_00",
 "region": "k0"
 },
 {
-"en": "Point Battle",
+"en": "Score Battle",
 "h": "sha1:69038774d947a71d7c69df7596d662cf2683ad55",
 "page": "tip04_04_00",
 "region": "k1"
@@ -3120,7 +3120,7 @@
 "region": "v0"
 },
 {
-"en": "Enjoy versus battles with various conditions. The conditions change how points are scored, but the basic rules are the same as Versus.",
+"en": "Enjoy versus battles with various conditions. The conditions change how points are scored, but the basic rules are the same as Battle.",
 "h": "sha1:ece79e5429a8b624379005ca828a2b2a14851003",
 "page": "tip04_04_00",
 "region": "v1"
@@ -3132,7 +3132,7 @@
 "region": "k0"
 },
 {
-"en": "Shootdown Battle",
+"en": "Kill Count Battle",
 "h": "sha1:4aa4caf094e79ed50fb390716962603705274647",
 "page": "tip04_04_01",
 "region": "k1"
@@ -3162,13 +3162,13 @@
 "region": "v0"
 },
 {
-"en": "Compete to shoot down the most of the many enemies.",
+"en": "Compete for kills against hordes of enemies.",
 "h": "sha1:cd9409ecd729ef4c48256ae50d339d15d0cb27d5",
 "page": "tip04_04_01",
 "region": "v1"
 },
 {
-"en": "A battle for two players only. Each player leads a squad, fighting with wingmen (COM) in tow. As in regular Versus, kills and times shot down within the time limit decide the winner.\n\nThe key to winning a Squad Battle is how you command your wingmen. Think not just about attacking, but also about keeping your wingmen alive. It's a real test of your skill as a leader. Good luck!",
+"en": "A battle for two players only. Each player leads a squad, fighting with wingmen (COM) in tow. As in a regular Battle, kills and times shot down within the time limit decide the winner.\n\nThe key to winning a Squad Battle is how you command your wingmen. Think not just about attacking, but also about keeping your wingmen alive. It's a real test of your skill as a leader. Good luck!",
 "h": "sha1:d4726ecc67ddb15d1b924247fd6f9e5b80e18bf6",
 "page": "tip04_04_01",
 "region": "v2"

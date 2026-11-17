@@ -3,11 +3,30 @@
 All builds so far are internal test builds for PPSSPP (they use the decrypted EBOOT). ISO MD5s are of the builds made
 from the maintainer's retail copy; yours will match when built from the same retail ISO.
 
+## v0.6.2 (2026-11-17) - ISO MD5 `8f5326d596d57389f9dbc778ec25ea01`, CHD MD5 `a724dc5dfe14737a197bb994c06b5304`
+- HOW TO: the Network and Shop category labels were swapped in the label art; Network topics reachable again.
+- Network: default room name "Create Room" (the game copies and compares it at the Japanese length).
+- Storage-full message no longer cut off (same cause: a fixed-length inline copy).
+- New EBOOT check `tools/eboot/inline_copy_check.py`, run by every maintainer build.
+- Repository: exported at v0.6.2; the repo build reproduces the v0.6.2 ISO byte for byte.
+
+## v0.6.1 (2026-11-17) - ISO MD5 `5631feeb408951f290eefba461a0d36f`, CHD MD5 `ab7eb07b205c879f29fceaf06d54f6fe`
+- Fixed numbers in messages (e.g. "Supply Point durability at 50%"): the game copies digits from a full-width digit
+  table, which must stay Japanese. Squad names now "Squad 1".
+- Shop: "Skill Name" and "Title" headers same size as the others; Titles tabs on one baseline.
+- VS setup: stray line after "Sortie Limit [Terrain]" removed, all rows start at the same left edge, "Auto Skills" one style.
+
+## v0.6 (2026-11-17) - ISO MD5 `047f5d8efc21fe1373f7004a9580f547`, CHD MD5 `b7f34cc4465cdc02c78308b3fa96e341`
+- MS restriction tags: "GM ONLY" -> "MEISTER ONLY" (GM = Gundam Meister); NT/CD/BM tags unified with the HOW TO terms.
+- Results: FUNDS EARNED aligned with the other rows.
+- HOW TO VS pages use the VS menu mode names; "Area Exit Point"; "The Specter in Space" title made consistent.
+- Builds now delivered as ISO + CHD.
+
 ## v0.5.1 (2026-11-16) - ISO MD5 `497ef18ccebcbf3a445190bde209775f`
 - Fixed a v0.5 regression: briefings with quotation marks showed doubled quotes (`"" ... ""`). Quoted-cell escaping is
   now used only for `event.csv`, the one file read by the CSV reader that unescapes; every other CSV is written raw, as in v0.4.
 - Repository: first public import (tools, English text keyed by record id + hash, EBOOT patch runs, image specs,
-  three-level docs, scrub check). See [README](README.md) for what the repo build reproduces.
+  three-level docs, scrub check).
 
 ## v0.5 (2026-11-16) - ISO MD5 `097b8cbbbbb5db8590a2d1bc25628e1b`
 - Fixed: first-sortie prologue hang. The prologue/epilogue loader looks up `event.csv` columns by their Japanese names;

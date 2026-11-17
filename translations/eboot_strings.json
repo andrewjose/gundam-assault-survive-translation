@@ -855,7 +855,7 @@
 "how": "inplace"
 },
 "eb:2f1cc4": {
-"en": "The Specter That Haunts Space",
+"en": "The Specter in Space",
 "h": "604259ea30328d2796c9cab5fca201568dd19869",
 "how": "inplace"
 },
@@ -5115,7 +5115,7 @@
 "how": "inplace"
 },
 "eb:37c960": {
-"en": "Area Move Point",
+"en": "Area Exit Point",
 "h": "0ed2b3431b8c93241bc1773ab828bec8746c5650",
 "how": "inplace"
 },
@@ -10699,15 +10699,15 @@
 "h": "e9ba7a85939fa954a0cfe490a5944615282d430e",
 "how": "inplace"
 },
-"eb:391990": {
-"en": "0123456789",
-"h": "8baf097800ea17b73a74570749aac1337f9a129d",
-"how": "inplace"
-},
 "eb:3919a8": {
-"en": "Squad",
+"en": "",
 "h": "9be18a871551dd22ce9492135379e3dad51479ce",
 "how": "inplace"
+},
+"eb:3919b0": {
+"en": "Squad ",
+"h": "17e087c6b55090af33887a8e863a026c93fb4ba8",
+"how": "relocated"
 },
 "eb:3919bc": {
 "en": "Clear",
@@ -10774,11 +10774,6 @@
 "h": "3984a224920ea7afafc4efdb22bbec68cb002a09",
 "how": "relocated"
 },
-"eb:393484": {
-"en": "0123456789",
-"h": "8baf097800ea17b73a74570749aac1337f9a129d",
-"how": "inplace"
-},
 "eb:393a60": {
 "en": "Too few players.",
 "h": "86be20a01909eb9dacdb904dc4dab5c8c43f76be",
@@ -10835,7 +10830,7 @@
 "how": "inplace"
 },
 "eb:3951b8": {
-"en": "Create New Room",
+"en": "Create Room",
 "h": "c7f00093d340e0c2a2a5f2bb45a0a2815fc6f737",
 "how": "inplace"
 },
@@ -11225,9 +11220,9 @@
 "how": "inplace"
 },
 "eb:3968d0": {
-"en": "Coord./Boosted Only",
+"en": "CD/BM Only",
 "h": "1c58bc0b62282a69aa714136aab5bac5b59818d8",
-"how": "relocated"
+"how": "inplace"
 },
 "eb:3968e0": {
 "en": "Meister Only",
@@ -11280,7 +11275,7 @@
 "how": "relocated"
 },
 "eb:396920": {
-"en": "NT/Coord./Meister Only",
+"en": "NT/CD/Meister Only",
 "h": "1ecb6405595b22e588cf6ec84f877ab13b13781f",
 "how": "inplace"
 },
@@ -11370,9 +11365,9 @@
 "how": "inplace"
 },
 "eb:39742c": {
-"en": "There is not enough free space on the\nstorage media, so the folder could not\nbe created. Delete save data?",
+"en": "Not enough free space on the\nstorage media, so the folder could not\nbe created. Delete save data?",
 "h": "a1ae39e0a59fbc8c9a122e4e52e5f3c4c94dfffd",
-"how": "relocated"
+"how": "inplace"
 },
 "eb:397494": {
 "en": "The Memory Stick is locked, so the\nfolder could not be created.\nTry again?",

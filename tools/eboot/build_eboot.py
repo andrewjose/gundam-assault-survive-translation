@@ -66,6 +66,8 @@ def main():
             issues.append(dict(id=k,how='FAIL',why='not cp932-encodable: %r'%tl[k][e.start:e.end],src=src[k])); del tl[k]
     d=load(ORIG); assert hashlib.sha1(d).hexdigest()==ORIG_SHA1
     apply(d,json.load(open(B+'/work/eboot/patches/vwf_eboot.json')))
+    uip=B+'/work/eboot/patches/ui_eboot.json'   # small UI code fixes (v0.6.2+: shop Limit column align, ...)
+    if os.path.exists(uip): apply(d,json.load(open(uip)))
     out,log=eboot_text.run(d,inv,tl,not a.no_segment)
     bad=eboot_text.verify(out,log,tl,inv); assert bad==0
     for L in log:

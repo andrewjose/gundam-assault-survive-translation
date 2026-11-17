@@ -44,3 +44,6 @@ patch_layo field `spr` (sprite id shown by a node). layo_render.py: negative nod
 v0.4 low fixes: `layo_render_deep.py file.ark LAYER out.png TEXDIR... [--final] [--box]` renders a layer with its type-4
 child layers (child = LAYO layer index in the node's sprite field); `cmp3.py DIR NAME x0 y0 x1 y1 [scale]` stacks
 NAME_jp/old/new renders.
+
+v0.6.1: `edge_bleed.py file.ark TEXDIR... [--only tex.gim]` (ink in the 1-px ring outside sprite rects = bilinear bleed lines on
+the PSP), `ink_left.py file.ark LAYER[,LAYER] TEXDIR...` (first ink x per LAYO row).

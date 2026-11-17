@@ -1,5123 +1,3874 @@
 [
 {
-"path": "data/ark/custom_pilot/cham_menu_moji.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "045c7265c21a081e651123b61b3a3681c00789d8",
-"round": 2,
 "kind": "gim",
-"english": [
-"Name",
-"Gender",
-"Looks",
-"Voice",
-"Origin",
-"Aptitude"
-]
-},
-{
-"path": "data/ark/custom_pilot/cham_para_1.gim",
-"archives": [
-"fileset"
-],
-"sha1": "3195049049b8c604a7d94a4bf5a10ac48b4a230e",
-"round": 2,
-"kind": "gim",
-"english": [
-"STA",
-"SHT",
-"MEL",
-"ACC",
-"DEF",
-"REA",
-"AGI",
-"SKL",
-"SEN",
-"SP"
-]
-},
-{
-"path": "data/ark/custom_pilot/cham_parts_5.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f06e20b170ad1887e2526a820ed851802f6f2f2f",
-"round": 2,
-"kind": "gim",
-"english": [
-"Name",
-"Gender",
-"Origin"
-]
-},
-{
-"path": "data/ark/custom_pilot/charamake.ark",
-"archives": [
-"fileset"
-],
-"sha1": "3de24496e3ab4c04f5d959c9c85cb330238147e0",
-"round": 2,
-"kind": "ark"
-},
-{
-"path": "data/ark/custom_pilot/cp_sel_1.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4b6aea9927c97c4efe301e7349e7c6e7b524fdd5",
-"round": 2,
-"kind": "gim",
-"english": [
-"STA",
-"SHT",
-"MEL",
-"ACC",
-"DEF",
-"REA",
-"AGI",
-"SKL",
-"SEN",
-"SP"
-]
-},
-{
-"path": "data/ark/mission_result/2d_rslt_003.gim",
-"archives": [
-"fileset"
-],
-"sha1": "1d7fce5d843e37945b01b593fe90eb35d71254ef",
-"round": 2,
-"kind": "gim",
-"english": [
-"TOTAL G"
-]
-},
-{
-"path": "data/ark/mission_result/2d_rslt_005.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d6dfa9ac3fa0bf811b8d03cc7ba916a2dcb1a846",
-"round": 2,
-"kind": "gim",
-"english": [
-"CLEAR BONUS",
-"MS RANK ADJ.",
-"TIME BONUS",
-"MS BONUS",
-"HP BONUS",
-"ASSIST BONUS",
-"QUICK KILL BONUS",
-"SUM",
-"SPECIAL BONUS",
-"TUNE ADJ.",
-"SCORE",
-"FUNDS EARNED",
-"STA",
-"SHT",
-"MEL",
-"ACC",
-"DEF",
-"REA",
-"AGI",
-"SKL",
-"SEN",
-"SP"
-]
-},
-{
-"path": "data/ark/mission_result/2d_rslt_007.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7ac36fa47d5d7bf7188d4eb97a453dbba7f2d33d",
-"round": 2,
-"kind": "gim",
-"english": [
-"KILLS",
-"DOWNED",
-"POINTS",
-"CARGO",
-"KILLS",
-"POINTS",
-"1st",
-"2nd",
-"3rd",
-"4th"
-]
-},
-{
-"path": "data/ark/mission_result/result_0.ark",
-"archives": [
-"fileset"
-],
-"sha1": "b8e3ab520ee016082d1e8dd2f9eff11c37539032",
-"round": 4,
-"kind": "ark",
-"v0.5.1_sha1": "2b68b63d806e77ae8cc5dc3b7632264fe129e570",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/ark/option/opt_02.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f93ab79ae4a042ba858de4f2224780fba05d80cf",
-"round": 3,
-"kind": "gim",
-"english": [
-"Controls",
-"Save/Load",
-"Volume",
-"Secrets",
-"Custom Sound",
-"Data Install",
-"BGM",
-"HOW TO"
-]
-},
-{
-"path": "data/ark/option/tip_00.gim",
-"archives": [
-"fileset"
-],
-"sha1": "bc7929a58186db9cbffee2e53926aff679c0ee53",
-"round": 3,
-"kind": "gim",
-"english": [
-"Pilots",
-"MS/MA/SFS",
-"Tactics",
-"Sortie Prep",
-"Situations",
-"Shop",
-"Network",
-"Options"
-]
-},
-{
-"path": "data/ark/option/tips.ark",
-"archives": [
-"fileset"
-],
-"sha1": "c277bb59511a13c93417477be14b35b4f539833c",
-"round": 3,
-"kind": "ark"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c5392a1d9c9e302e86fa40f0bf0d389490a0c80e",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "cd063766bd5bcd6b97d4fd68caf718045b1a050d",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_01_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "44ee61632371e27a29c7b02c299810b60b647928",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_02_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c372976e48ce9ce701424a236283e640f2580c3b",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_02_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c99327408dca5ba4933e997d77060a1d0336c97d",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_02_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "4aae1396f5f90740aef8e41145c3c4d2eb2c2ac9",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_03_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "acae020c0c3080938e4ee030ee4cd1ffc6573be2",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_03_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "40eb884f2b94fcdc21c2db78574e913371bda7be",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_04_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "1dd33ac19c297ca152adb678b782ca349654883d",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_04_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "1d9dfa5fac3aca91be0c796eb84cd137fc92ec50",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_04_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "baf37418f647637d31206ce86ef51f4ad66d7f71",
-"round": "howto",
-"kind": "gim",
-"v0.5.1_sha1": "48f7a3891dc169466a99466b05a2f92f492c4393",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_04_03.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "bc61022f2fd6a19e92870add190fd5cce9f84476",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_05_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "308579219988c1695c72dba617d7c135951a4ab8",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_06_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "540a9be6c48ed412b5e41573bb76f7bf6032239a",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip00_06_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "bb925ab673ecf74ff3e4bfde6688910e4bc21df5",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "7a432f334cf43310810a1707a88f8afbc0f078e1",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_00_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "34595ca733078a685ddc00011eb86cd3537e784d",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c5818f9344277af3e0ac5f90ae5c34b51a87fbb7",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_02_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "7a14f6c42055969c0f8a7f87f044191f722a5627",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_02_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "ef6e032b491e7be0d47ed071557163ca374899d8",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_02_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "13b4dda95abe9512f613a9fa8071572cc62c9b24",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_03_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "a8b3b2a561af083e0d30c4294269274e72e98480",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_04_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "be46daa6421f070f469bf0faadfd42ce1b63c748",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_04_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "978b66390a3c825be7d70abb5260d531443e11b2",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_04_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "822c1b09670366906de5893e584cc001c1f1792b",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_05_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "6afee3a3249af95c6e7ce217716785e0e9e843c7",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_05_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "5ca978e95b1b813df8371812aaa02e9044171072",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_05_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "8831872861eb7399e7b66410ab7d80e9e653dea9",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_05_03.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "1e6612570a0a291e0239de5eb1d87fa10a9e8690",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip01_06_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "2c686c110faec698c97cffe2cc200ddeff15fca3",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "ac6c49d1c9d3be4b7127029e8a35951ea40818e0",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "ae111b03e65349b4829549cf5ab740d43be49271",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_02_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "a062ac227b4e5e943d50cfc0a93b97e2414bcb61",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_02_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "ceed5e341c15a3f030c7b1f878f12102600fa5bb",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_02_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "05477d6a6fe59162b808c86cd897eb2ce0496231",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_02_03.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "158f56c8aa882c37d904f274618fbcc1b36721af",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_02_04.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c02e964fa4a09e22098e2ad310629f05d0e2b741",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_03_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "0716e0370ebda8f99cdab277b3b37276a048dca2",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_04_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "2ccfcb1722e1be52f311020ea2a5401260bdc093",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_05_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "ef670a05d7fba818eb4df79fd34bab35e1363f3d",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_05_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "f24ecb1e2728223308e07cd0af5bdf0f1aaa1bdc",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip02_06_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "d179dc3e6de0f46c163d4cdfab7c8670aeb50daa",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "ab0c05e598986baf16882376117f4acdf2350bc8",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "98a23736d4e21b78bda65303d14efb2bac10096b",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_02_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "31988080e40427e30d833a8cf6039fcc559a81e4",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_02_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "1bdc0a62fd953fcbb5d106fb6343ff6f16d36552",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_03_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "b57294c0488684029b6040d46428bef636c9653f",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_04_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "d26d20d4efd83d1d2fb12f4f11826241f5e58724",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_05_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "0b416f1b0c4f6e710f07f99a47ad0dd1fffea1fb",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_06_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "a530591d9978ff186efe9eff91901ab3c29b95ce",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_06_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "23afec355fea38e4d1c8f6c38af5eed0f9f1637f",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_07_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "8173c8aba78b838bd9da4c7f6086c5a23e8ecc2b",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_07_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "304dddc4475ecddf69ec085f87e6dfb7b6f9d1a0",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_07_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "3c1d4c1ab3b7b949cb54f926598cdc97acf2b61d",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_08_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "90585547e6b1e9f1058bc9e45caea3d66290d61f",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_08_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "3fe9a3acfca97c58d5894f0f6353485dbdf15750",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_09_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "27553d0e755dca9b53ac37b20f72f238d77a6237",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_10_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "815ba4ad253a76c16389472d1e22b9a5d5aab01b",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_11_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "524f25e5577e10357d35e4eb18fffbbb1f8df579",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip03_11_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "3fb165b476f7b0ba4cd77860deeb462ec42d0719",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip04_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "3acf75f22b2a6142d40f5562d7d1189fdb322290",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip04_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "50ecac70e1bbfe157db7e0a47c5ac05d74208821",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip04_01_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "9e740851da2b3589209090a109c471beb4a30f75",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip04_02_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "40cf97a407576a073876eb0468c7c0b2f70f2e02",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip04_03_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "fbcd9e04fe017b1f0022caba035a7a243fdc8535",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip04_04_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "01373a4744702b259eec4b6d71d29a875f3c11d9",
-"round": "howto",
-"kind": "gim",
-"v0.5.1_sha1": "75bdc0996cdbfedebf8cd257fb465dc4938b1adc",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/ark/option/tips_gim/tip04_04_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "d07e34f4ea453816f4cb7a6d666a4962ff3d2fd8",
-"round": "howto",
-"kind": "gim",
-"v0.5.1_sha1": "498fcf8a7d2d2706ccd10232d345a9d122fdcfc0",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/ark/option/tips_gim/tip05_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "118bcca4bfa151b6ac05f2534701a086890930f5",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip05_00_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "815e9424526b6a0e053dc87ae186b4a906427dac",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip05_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "0b69d9a4952b170a71a231daf227a83b9bb29a13",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip06_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "6525aa6ceb9532214c0121c711f2b7c1fa5bdc55",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip06_00_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "f6ca9244d1cba2b09f549c996fd487d409286a76",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip06_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "130070f84ecd62c4c2c97b218b2e6a0f5ed1a3d3",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip06_02_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "79e2148a165af50d5ebf16379c1b5ee2c043b1c2",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_00_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "a6fcb546b3c52e178b8df459fcb1e875568b3bd6",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_01_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c07de69e1fba2f280c641fb4a9f96f4c72c3c31f",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_01_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c63dfdac590dd3d9aedfc5b214e01e3c199565f8",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_02_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "9a6c83b35dea43b350b15fe1a6e024ca4120d7c8",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_03_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "79d952a0a7a8792991bee2a63c526c5661545f47",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_03_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "f8b940d2dc51d5d2d7b935cf932a31de8c004339",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_04_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "6fae6b313d042bf703c4a771e3b99912ecfb6d12",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_04_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "702d28eb872e9a11abe48ba0824d2036c07ae148",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_05_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "ab3749c719b72c551095a1c7607a20041b827003",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_06_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "60d32fb35abed2f7d7fd60a1edb5fac2e3c2f81e",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_07_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "461fc5a17373398e4ad9d868f260ddb4bae91e3a",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_07_01.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "6f382a835fabdb1b92b6063c2a2be145f1b302be",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_07_02.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "e520a002ecc616a8f901310701191db81c8c9674",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_07_03.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "9234a15e126e16c1a754765d5014b80d9850ba60",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_07_04.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "89f3be16baa82531aa583ef3e9161e6b82eb9226",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_08_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "24d2bfd16ad7485dc825810d5e110a1b873c2bae",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_09_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "8c0b00f24009b640e9f6cda3793e58bf6e8e5d48",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_10_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "c4de34217cf16477e36054e2d030ccfb878722a8",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_11_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "62b180ec425d2540b3034d043914c77aeed1ded9",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_12_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "e4466499298b232abcc3dc8697ae77c43b074532",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/option/tips_gim/tip07_13_00.gim",
-"archives": [
-"gundam.dat"
-],
-"sha1": "a129054e6dd02fbcb00bf4acc6f5c91086c195af",
-"round": "howto",
-"kind": "gim"
-},
-{
-"path": "data/ark/pause_menu/p_menu.ark",
-"archives": [
-"fileset"
-],
-"sha1": "f381d28efb7bb51d0fdfa24aabc7f0ba366548c8",
-"round": 3,
-"kind": "ark"
-},
-{
-"path": "data/ark/pause_menu/p_menu_iia1.gim",
-"archives": [
-"fileset"
-],
-"sha1": "63fd3c326709b39e3b02dd79bf0289d58c5e9e98",
-"round": 3,
-"kind": "gim",
-"english": [
-"Victory Terms",
-"Defeat Terms",
-"Resume Battle",
-"Battle",
-"Camera",
-"Cockpit",
-"Rear",
-"View",
-"Change BGM",
-"Battle Log",
-"Full Map /",
-"Log",
-"Abort Mission"
-]
-},
-{
 "path": "data/ark/shop/2d_dialog_1.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2852e33074c798aabebd46f8ad9e1a9487537bd8",
 "round": 2,
+"sha1": "2852e33074c798aabebd46f8ad9e1a9487537bd8"
+},
+{
+"archives": [
+"fileset"
+],
 "kind": "gim",
-"english": [
-"Yes",
-"Back",
-"No"
-]
-},
-{
-"path": "data/ark/shop/shop.ark",
-"archives": [
-"fileset"
-],
-"sha1": "81312034d09a0b7f999204cd970ba4ac4a0d767c",
-"round": 3,
-"kind": "ark"
-},
-{
-"path": "data/ark/shop/shop_moji_0.gim",
-"archives": [
-"fileset"
-],
-"sha1": "fe6988e7d8dde0a97f43a5cf8736e3893ebf35c9",
-"round": 3,
-"kind": "gim",
-"english": [
-"Funds",
-"Notes",
-"Limit",
-"Size",
-"Rank",
-"Status",
-"MS/MA/SFS",
-"Pilots",
-"Cost",
-"Titles",
-"Parts",
-"Traits",
-"Owned",
-"R&D Plans",
-"Skills",
-"Type",
-"Secrets",
-"Name",
-"Title",
-"Plan Name"
-]
-},
-{
-"path": "data/ark/shop/shop_moji_1.gim",
-"archives": [
-"fileset"
-],
-"sha1": "93ffd9584815d29087154e59dbf332496e4347a5",
-"round": 3,
-"kind": "gim",
-"english": [
-"Group 1",
-"Group 2",
-"Group 3",
-"ABC",
-"Other",
-"Skill Name"
-]
-},
-{
-"path": "data/ark/shop/shop_moji_2.gim",
-"archives": [
-"fileset"
-],
-"sha1": "1c37bce286b01b7697124676246749c80595e31d",
-"round": 3,
-"kind": "gim",
-"english": [
-"Base MS",
-"Custom Parts",
-"Tune Points Needed"
-]
-},
-{
-"path": "data/ark/shop/shop_moji_3.gim",
-"archives": [
-"fileset"
-],
-"sha1": "5ce82108a6d602ac96693f24903415677d271b85",
-"round": 3,
-"kind": "gim",
-"english": [
-"MS/MA/SFS Name",
-"Part Name",
-"Name",
-"Secrets"
-]
-},
-{
-"path": "data/ark/shop/shop_paramoji.gim",
-"archives": [
-"fileset"
-],
-"sha1": "122dd9f5eb5a06dbe540ead6481aa31776f5d119",
-"round": 3,
-"kind": "gim",
-"english": [
-"Points Left",
-"Power",
-"Physical Defense",
-"Velocity",
-"Ammo",
-"Beam Defense",
-"Accuracy",
-"Mobility",
-"Ti",
-"tle",
-"Rapid Fire",
-"Thruster Output",
-"Charge Power",
-"Thruster Speed",
-"Radar",
-"Balancer",
-"Turn Speed",
-"Reload",
-"STA",
-"SHT",
-"MEL",
-"ACC",
-"DEF",
-"REA",
-"AGI",
-"SKL",
-"SEN",
-"SP"
-]
-},
-{
-"path": "data/ark/vsbattle_set/2d_setng_26.gim",
-"archives": [
-"fileset"
-],
-"sha1": "142a86edf17758ab9a18e0eb1b674f56113a9c66",
-"round": 2,
-"kind": "gim",
-"english": [
-"AUTO SELECT"
-]
-},
-{
-"path": "data/ark/vsbattle_set/2d_setng_27.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b6017a0f8d5b8107facddd0785ecacac090783de",
-"round": 2,
-"kind": "gim",
-"english": [
-"AUTO SELECT"
-]
-},
-{
-"path": "data/ark/vsbattle_set/2d_setng_28.gim",
-"archives": [
-"fileset"
-],
-"sha1": "8b6bc5057b62304a765136646b4ff87f5ba2a373",
-"round": 2,
-"kind": "gim",
-"english": [
-"AUTO SELECT"
-]
-},
-{
-"path": "data/ark/vsbattle_set/taisen_0.ark",
-"archives": [
-"fileset"
-],
-"sha1": "7fea3c46a04b632cdfacd64abd50c484a7bf6b18",
-"round": 3,
-"kind": "ark"
-},
-{
-"path": "data/ark/vsbattle_set/taisen_01.gim",
-"archives": [
-"fileset"
-],
-"sha1": "934c6c3fe8abb34666b4e9c744e2a614c7fd0e34",
-"round": 3,
-"kind": "gim",
-"english": [
-"Battle",
-"Score",
-"Container Battle",
-"Limit",
-"Time",
-"Score",
-"Max",
-"Map",
-"Hour",
-"Sortie",
-"Pilot]",
-"Operator",
-"Weather",
-"Terrain]",
-"Re-",
-"Val",
-"Same Team",
-"MS Rank",
-"Tuning",
-"SP Gauge",
-"I-Field",
-"Custom Parts",
-"Auto"
-]
-},
-{
-"path": "data/ark/vsbattle_set/taisen_02.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2739b129d2a648d219d9c905c89901e945f6aebe",
-"round": 3,
-"kind": "gim",
-"english": [
-"Skills",
-"Special",
-"OK",
-"Phase Shift",
-"Restore Defaults",
-"Kill Count",
-"Squad Battle"
-]
-},
-{
-"path": "data/ark/vsbattle_set/taisen_03.gim",
-"archives": [
-"fileset"
-],
-"sha1": "13e28d25349c6930234c88e8753bab2e39ff57d5",
-"round": 3,
-"kind": "gim",
-"english": [
-"\u00bb",
-"Pilot",
-"GO",
-"Auto",
-"Select",
-"Don't Use"
-]
-},
-{
-"path": "data/ark/vsbattle_set/taisen_04.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9215a28f888cd9bb509abd55a93bef5096661c9f",
-"round": 3,
-"kind": "gim",
-"english": [
-"WAITING"
-]
-},
-{
-"path": "data/ark/vsbattle_set/taisen_07.gim",
-"archives": [
-"fileset"
-],
-"sha1": "cb12dd59a05b1817866c19ff32f0aa98aefc56d6",
-"round": 2,
-"kind": "gim",
-"english": [
-"READY!"
-]
-},
-{
-"path": "data/ark/vsbattle_set/taisen_fuka1.gim",
-"archives": [
-"fileset"
-],
-"sha1": "5932a999059eba7bc965de24e4358b252b2a1425",
-"round": 3,
-"kind": "gim",
-"english": [
-"CAN'T SORTIE"
-]
-},
-{
 "path": "data/menu/dialog/2d_dialog_1.gim",
+"round": 2,
+"sha1": "2852e33074c798aabebd46f8ad9e1a9487537bd8"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "2852e33074c798aabebd46f8ad9e1a9487537bd8",
-"round": 2,
 "kind": "gim",
-"english": [
-"Yes",
-"Back",
-"No"
-]
+"path": "data/ark/custom_pilot/cham_menu_moji.gim",
+"round": 2,
+"sha1": "045c7265c21a081e651123b61b3a3681c00789d8"
 },
 {
-"path": "data/menu/face/rest/rest_000.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "30d73d3444a5c847747e4a6c066e9533e7ccb539",
-"round": 2,
 "kind": "gim",
-"english": [
-"NEWTYPE"
-]
+"path": "data/ark/custom_pilot/cham_para_1.gim",
+"round": 2,
+"sha1": "3195049049b8c604a7d94a4bf5a10ac48b4a230e"
 },
 {
-"path": "data/menu/face/rest/rest_001.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "80f5d45c83bad66bde9a21eb6a62cccc5fbe8018",
-"round": 2,
 "kind": "gim",
-"english": [
-"CYBER-NEWTYPE"
-],
-"v0.5.1_sha1": "60fd54d156f4d98df1d922dc994f4c5163fb3322",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
+"path": "data/ark/custom_pilot/cham_parts_5.gim",
+"round": 2,
+"sha1": "f06e20b170ad1887e2526a820ed851802f6f2f2f"
 },
 {
-"path": "data/menu/face/rest/rest_002.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "7b547f7d0c5e4f8e2cd89f0ac2772b6a480d4c3c",
-"round": 2,
 "kind": "gim",
-"english": [
-"COORDINATOR"
-]
+"path": "data/ark/custom_pilot/cp_sel_1.gim",
+"round": 2,
+"sha1": "4b6aea9927c97c4efe301e7349e7c6e7b524fdd5"
 },
 {
-"path": "data/menu/face/rest/rest_003.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "7b44888db169af27dc66c92318ce1c721a3358b2",
-"round": 2,
 "kind": "gim",
-"english": [
-"BOOSTED MAN"
-]
+"path": "data/ark/mission_result/2d_rslt_005.gim",
+"round": 2,
+"sha1": "d6dfa9ac3fa0bf811b8d03cc7ba916a2dcb1a846"
 },
 {
-"path": "data/menu/face/rest/rest_004.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "1e12b0f58b8963f3c9bf83ae171a13d24fd1d4c1",
-"round": 2,
 "kind": "gim",
-"english": [
-"GUNDAM MEISTER"
-]
+"path": "data/ark/mission_result/2d_rslt_007.gim",
+"round": 2,
+"sha1": "7ac36fa47d5d7bf7188d4eb97a453dbba7f2d33d"
 },
 {
-"path": "data/menu/face/rest/rest_005.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "ddad9dd2ad9e25ec101e6f4dec3646682c494ccc",
-"round": 2,
 "kind": "gim",
-"english": [
-"ALL UNITS OK"
-]
+"path": "data/ark/mission_result/2d_rslt_003.gim",
+"round": 2,
+"sha1": "1d7fce5d843e37945b01b593fe90eb35d71254ef"
 },
 {
-"path": "data/menu/face/rest/rest_100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "5d997df727b6ebcb3cb762ad00096e8928c98ce8",
-"round": 2,
-"kind": "gim",
-"english": [
-"SPACE ONLY"
-]
-},
-{
-"path": "data/menu/face/rest/rest_101.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0b84303ee1b57ee9179e30f80c16e66c3538d064",
-"round": 2,
-"kind": "gim",
-"english": [
-"UNDERWATER ONLY"
-]
-},
-{
-"path": "data/menu/face/rest/rest_102.gim",
-"archives": [
-"fileset"
-],
-"sha1": "17decfe7c19c2257a1d04ce8bafe0072e291cb56",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND ONLY"
-]
-},
-{
-"path": "data/menu/face/rest/rest_103.gim",
-"archives": [
-"fileset"
-],
-"sha1": "cc3c6ff0080f4e0fc6e346233f7ab8d87eb094ef",
-"round": 2,
-"kind": "gim",
-"english": [
-"NT/CYBER-NT ONLY"
-],
-"v0.5.1_sha1": "ad49a9186c7036eb293220feb0e2ce43616a6fd6",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_104.gim",
-"archives": [
-"fileset"
-],
-"sha1": "3ce003ef9e78f1fdc93cffa54231065db0b341d2",
-"round": 2,
-"kind": "gim",
-"english": [
-"NO NT/CYBER-NT"
-],
-"v0.5.1_sha1": "ba9c09817d818fbe2f447bd0ed03032bad2bd7e7",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_105.gim",
-"archives": [
-"fileset"
-],
-"sha1": "14a9d51d8eef6527d8dbb3b5baa5c4c2a2c7e8f6",
-"round": 2,
-"kind": "gim",
-"english": [
-"CD/BM ONLY"
-]
-},
-{
-"path": "data/menu/face/rest/rest_106.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6f75108c643329403cf0f6b9a399cf2d23919921",
-"round": 2,
-"kind": "gim",
-"english": [
-"MEISTER ONLY"
-],
-"v0.5.1_sha1": "840fe3be9d56191f39df14857e9bfef7d41d6117",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_107.gim",
-"archives": [
-"fileset"
-],
-"sha1": "5d9a75d415ebc48232bea166598caa2ba0dbdbe8",
-"round": 2,
-"kind": "gim",
-"english": [
-"SPACE, NT/CYBER-NT"
-],
-"v0.5.1_sha1": "f6db9ab0b2eb48584595fb5210969d7925347dc7",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_108.gim",
-"archives": [
-"fileset"
-],
-"sha1": "07c1520197a6d717101848b8fbcbcf6fd23843f3",
-"round": 2,
-"kind": "gim",
-"english": [
-"SPACE, CD/BM ONLY"
-]
-},
-{
-"path": "data/menu/face/rest/rest_109.gim",
-"archives": [
-"fileset"
-],
-"sha1": "aab3dbdfb0ade8217602222387af1cc4eeb0169c",
-"round": 2,
-"kind": "gim",
-"english": [
-"SPACE, MEISTER ONLY"
-],
-"v0.5.1_sha1": "89ec91603d40ba1ecab4b7e6e52a58fa275b02a4",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_110.gim",
-"archives": [
-"fileset"
-],
-"sha1": "57dd0a12fb9fa9111181584aaacea37cd9a3df34",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND, NT/CYBER-NT"
-],
-"v0.5.1_sha1": "933efb6f3ff9e13ef41093d22f1338e42792392d",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_111.gim",
-"archives": [
-"fileset"
-],
-"sha1": "a8baa4101d5c7e37d10ced9c67474d39aaba5dfd",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND, CD/BM ONLY"
-]
-},
-{
-"path": "data/menu/face/rest/rest_112.gim",
-"archives": [
-"fileset"
-],
-"sha1": "53f6be79b277c7f57c19d4cf7cfd9c583a367014",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND, MEISTER ONLY"
-],
-"v0.5.1_sha1": "fda49938abf635735c63cefab547173a793e6675",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_113.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ad624d17392f187ebe7b1715dcc93f0429b78d5b",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND ONLY",
-"NO NT/CYBER-NT"
-],
-"v0.5.1_sha1": "3f825bf2b859766efece1f7cf90d59d296865d44",
-"note": "spec changed after v0.5.1 (v0.6 polish in progress)"
-},
-{
-"path": "data/menu/face/rest/rest_114.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b83385c034552efd66f09a703874d8402f5a8615",
-"round": 2,
-"kind": "gim",
-"english": [
-"AMPHIBIOUS"
-]
-},
-{
-"path": "data/menu/face/rest/rest_115.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b6c9072267663f43f4105c764c6890c2016d119e",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND, DESERT"
-]
-},
-{
-"path": "data/menu/face/rest/rest_116.gim",
-"archives": [
-"fileset"
-],
-"sha1": "361230774d5c6542fae8eac5d19d7442d8df9ba2",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND, DESERT",
-"CD/BM ONLY"
-]
-},
-{
-"path": "data/menu/face/rest/rest_117.gim",
-"archives": [
-"fileset"
-],
-"sha1": "3996fef32d9ba6dfd1ab1b2c93bacdf3126eb4cc",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND, ARCTIC"
-]
-},
-{
-"path": "data/menu/face/rest/rest_118.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6ae1bf42bc2b9354676ed58a1d3f3ba7f27e2b7b",
-"round": 2,
-"kind": "gim",
-"english": [
-"GROUND, NO WATER"
-]
-},
-{
-"path": "data/menu/face/rest/rest_200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "56138ab253ef70e3897b6669fc4f5a7b8360cf94",
-"round": 2,
-"kind": "gim",
-"english": [
-"CAN'T SORTIE"
-]
-},
-{
-"path": "data/menu/face/rest/rest_201.gim",
-"archives": [
-"fileset"
-],
-"sha1": "14e8901e2605ad79e3397cf2c8612cd3fddc2c97",
-"round": 2,
-"kind": "gim",
-"english": [
-"CAN'T BOARD"
-]
-},
-{
-"path": "data/menu/face/rest/rest_202.gim",
-"archives": [
-"fileset"
-],
-"sha1": "57de6b8411f612cccb20cc0e946a9b00f7a589e4",
-"round": 2,
-"kind": "gim",
-"english": [
-"DUPLICATE"
-]
-},
-{
-"path": "data/menu/face/rest/rest_203.gim",
-"archives": [
-"fileset"
-],
-"sha1": "e2cd2bce77c69d1a32fae2f97c2f847ef4f338b2",
-"round": 2,
-"kind": "gim",
-"english": [
-"FACTION LOCK"
-]
-},
-{
-"path": "data/menu/face/rest/rest_204.gim",
-"archives": [
-"fileset"
-],
-"sha1": "a925966d6edbdd15305157f5c5653ff7ab7b34e0",
-"round": 2,
-"kind": "gim",
-"english": [
-"RANK LOCK"
-]
-},
-{
-"path": "data/menu/main_menu/2d_myroom_00.gim",
 "archives": [
 "fileset",
 "gundam.dat"
 ],
-"sha1": "c0a2e3db085faf69546713833f09ab473f758f3f",
-"round": 3,
 "kind": "gim",
-"english": [
-"Noel Anderson",
-"Hoa Blanchette",
-"Yuki Nakasato",
-"Ann Freeberg",
-"Ellen Rochefil",
-"Miyu Takizawa",
-"Female Soldier",
-"Maureen Kitamura",
-"Charlotte Hebner"
-]
-},
-{
-"path": "data/menu/main_menu/2d_myroom_01.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "1532df174ece900860826f07f47771858446ff3b",
-"round": 3,
-"kind": "gim",
-"english": [
-"Sorties",
-"Kills",
-"Parts",
-"Downed",
-"Funds",
-"Pilots",
-"Play Time",
-"Missions"
-]
-},
-{
-"path": "data/menu/main_menu/2d_myroom_04.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "570ea6e1a2c7885ff3399883ae09413c25f1376a",
-"round": 2,
-"kind": "gim",
-"english": [
-"SELECT  VS BATTLE",
-"SELECT  SITUATION"
-]
-},
-{
 "path": "data/menu/mission/operator/opesel_moji.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "19c9aafdb14f2ecf01542166c59167e8f07a39d5",
 "round": 2,
-"kind": "gim",
-"english": [
-"SORTIES"
-]
+"sha1": "19c9aafdb14f2ecf01542166c59167e8f07a39d5"
 },
 {
-"path": "data/menu/mission/platoon/2d_hensei_03.gim",
 "archives": [
 "fileset",
 "gundam.dat"
 ],
-"sha1": "c6929a2b9c33d8d934648fba61209b6aca288011",
-"round": 3,
 "kind": "gim",
-"english": [
-"SQUAD READY"
-]
+"path": "data/menu/main_menu/2d_myroom_04.gim",
+"round": 2,
+"sha1": "570ea6e1a2c7885ff3399883ae09413c25f1376a"
 },
 {
-"path": "data/menu/mission/platoon/2d_hensei_name.gim",
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/2d_setng_26.gim",
+"round": 2,
+"sha1": "142a86edf17758ab9a18e0eb1b674f56113a9c66"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/2d_setng_27.gim",
+"round": 2,
+"sha1": "b6017a0f8d5b8107facddd0785ecacac090783de"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/2d_setng_28.gim",
+"round": 2,
+"sha1": "8b6bc5057b62304a765136646b4ff87f5ba2a373"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/taisen_07.gim",
+"round": 2,
+"sha1": "cb12dd59a05b1817866c19ff32f0aa98aefc56d6"
+},
+{
 "archives": [
 "fileset",
 "gundam.dat"
 ],
-"sha1": "4b56c8123919ff440aced925ad2cb8608c241365",
-"round": 3,
 "kind": "gim",
-"english": [
-"Sortie",
-"Standby",
-"Save",
-"Load",
-"Don't Use",
-"Choose SFS",
-"Done",
-"Sorties",
-"Saved Squads",
-"Sortie",
-"Standby",
-"WAITING"
-]
-},
-{
 "path": "data/menu/mission/platoon/taisen_07.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "cb12dd59a05b1817866c19ff32f0aa98aefc56d6",
 "round": 2,
-"kind": "gim",
-"english": [
-"READY!"
-]
+"sha1": "cb12dd59a05b1817866c19ff32f0aa98aefc56d6"
 },
 {
-"path": "data/menu/mission/tune/sel_icon.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "6ca209df7eb96be517660a4de28f3b6618c6bc00",
-"round": 3,
-"kind": "gim",
-"english": [
-"TRANS- / FORM",
-"TRACKS",
-"HOVER",
-"THRUST",
-"FLIGHT",
-"UNDER- / WATER"
-]
-},
-{
-"path": "data/menu/mission/tune/sel_paramoji.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "5e71bd7dd19dd137f4686f19dcfa4d68bc9fe524",
-"round": 3,
-"kind": "gim",
-"english": [
-"Points Left",
-"Charge Power",
-"Physical Defense",
-"Accuracy",
-"Beam Defense",
-"Rapid Fire",
-"Mobility",
-"Ti",
-"tle",
-"Power",
-"Thruster Output",
-"Velocity",
-"Ammo",
-"Thruster Speed",
-"Radar",
-"Balancer",
-"Turn Speed",
-"Reload",
-"Funds",
-"Durability",
-"STA",
-"SHT",
-"MEL",
-"ACC",
-"DEF",
-"REA",
-"AGI",
-"SKL",
-"SEN",
-"SP"
-]
-},
-{
-"path": "data/menu/mission/tune/tune_icon.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "36c9a1b742b2c9bae6eb5abc19914d5b4a01ca0e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Funds",
-"Durability"
-]
-},
-{
-"path": "data/menu/mission/tune/tune_tuika.gim",
-"archives": [
-"fileset",
-"gundam.dat"
-],
-"sha1": "81b9b093bf861edfff27ad2325ce28ee6935e901",
-"round": 3,
-"kind": "gim",
-"english": [
-"ABC",
-"Other",
-"A-SA",
-"TA-HA",
-"MA-WA"
-]
-},
-{
-"path": "data/script/fesark/2d_fude_kai.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "90c80b8e2d6544384c262cba2dab2f2c2a6b053a",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_000.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"START"
-]
+"sha1": "30d73d3444a5c847747e4a6c066e9533e7ccb539"
 },
 {
-"path": "data/script/fesark/2d_fude_kan.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "56cb60b82607937b87b31cd73e6a83aa4fcab99e",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_001.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"COMPLETE"
-]
+"sha1": "80f5d45c83bad66bde9a21eb6a62cccc5fbe8018"
 },
 {
-"path": "data/script/fesark/2d_fude_kei.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "3c85969452dee3d16e54cd3ab1d9b5edf1253bb5",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_002.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"NEXT"
-]
+"sha1": "7b547f7d0c5e4f8e2cd89f0ac2772b6a480d4c3c"
 },
 {
-"path": "data/script/fesark/2d_fude_kou.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "62106c0f06bdf7297957a816d7ad098d87a2a709",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_003.gim",
 "round": 2,
-"kind": "gim",
-"english": []
+"sha1": "7b44888db169af27dc66c92318ce1c721a3358b2"
 },
 {
-"path": "data/script/fesark/2d_fude_pai.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "d51ff06a2f7c7d99b4a975f22c8543c9be7796ac",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_004.gim",
 "round": 2,
-"kind": "gim",
-"english": []
+"sha1": "1e12b0f58b8963f3c9bf83ae171a13d24fd1d4c1"
 },
 {
-"path": "data/script/fesark/2d_fude_ryou.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "122eea1a2e8f910d1bcf2c2bce3ca325476c95a4",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_005.gim",
 "round": 2,
-"kind": "gim",
-"english": []
+"sha1": "ddad9dd2ad9e25ec101e6f4dec3646682c494ccc"
 },
 {
-"path": "data/script/fesark/2d_fude_saku.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "ec3814aaba17bdb85f6fab6475f54d4ff20e1706",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_100.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"MISSION"
-]
+"sha1": "5d997df727b6ebcb3cb762ad00096e8928c98ce8"
 },
 {
-"path": "data/script/fesark/2d_fude_sei.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "69efa573e73d8ccc4f94e2d34348d912f775997c",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_101.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"SUCCESS"
-]
+"sha1": "0b84303ee1b57ee9179e30f80c16e66c3538d064"
 },
 {
-"path": "data/script/fesark/2d_fude_sen.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "3030e9f0b38827e70fa05d53b873cf10f16518c9",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_102.gim",
 "round": 2,
-"kind": "gim",
-"english": []
+"sha1": "17decfe7c19c2257a1d04ce8bafe0072e291cb56"
 },
 {
-"path": "data/script/fesark/2d_fude_shuu.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "89e0d1264758346a5c9079ee6bf2d8423e0509e7",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_103.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"END"
-]
+"sha1": "cc3c6ff0080f4e0fc6e346233f7ab8d87eb094ef"
 },
 {
-"path": "data/script/fesark/2d_fude_si.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "cd453df26466d299526b956d57258a503dce5449",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_104.gim",
 "round": 2,
-"kind": "gim",
-"english": []
+"sha1": "3ce003ef9e78f1fdc93cffa54231065db0b341d2"
 },
 {
-"path": "data/script/fesark/2d_fude_situ.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "c630167b736ec6667313aec690ffe7d34ba5a1bf",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_105.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"FAILED"
-]
+"sha1": "14a9d51d8eef6527d8dbb3b5baa5c4c2a2c7e8f6"
 },
 {
-"path": "data/script/fesark/2d_fude_tai.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "2440e8fc9bd98adb9efe857de1a54976cd38b942",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_106.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"BATTLE"
-]
+"sha1": "6f75108c643329403cf0f6b9a399cf2d23919921"
 },
 {
-"path": "data/script/fesark/2d_fude_zoku.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "3df035ad617160af80e379d13f2295bf0ed8c8d7",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_107.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"PHASE"
-]
+"sha1": "5d9a75d415ebc48232bea166598caa2ba0dbdbe8"
 },
 {
-"path": "data/script/fesark/2d_ope151_0.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "f6ffcf121bc441dbc06ef2ec6d6563ff64a390dc",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_108.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"L / I",
-"M / I",
-"T",
-"E / R",
-"OFF"
-]
+"sha1": "07c1520197a6d717101848b8fbcbcf6fd23843f3"
 },
 {
-"path": "data/script/fesark/2d_ope200_0.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "3b75c559e3f3a1616de42bf9f70fcf194dc2ee66",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_109.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"ENEMY AWAKENED",
-"ENEMY AWAKENED"
-]
+"sha1": "aab3dbdfb0ade8217602222387af1cc4eeb0169c"
 },
 {
-"path": "data/script/fesark/2d_ope_028.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "2b8a077836ae1f700492654a65fcb1e7646b7014",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_110.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"ACT",
-"IVE"
-]
+"sha1": "57dd0a12fb9fa9111181584aaacea37cd9a3df34"
 },
 {
-"path": "data/script/fesark/demo_bouei.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "fa2b715ec2a7debf8a91a6de7877ddda691b362d",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_111.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"DEFENSE"
-]
+"sha1": "a8baa4101d5c7e37d10ced9c67474d39aaba5dfd"
 },
 {
-"path": "data/script/fesark/demo_butai.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "ac793bd26b4e00e5cf64d36ae5f8a5bafcaffeb8",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_112.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"SQUAD"
-]
+"sha1": "53f6be79b277c7f57c19d4cf7cfd9c583a367014"
 },
 {
-"path": "data/script/fesark/demo_butusi.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "3e92116409b6e291e47128c66f4e99dc9d9f38ee",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_113.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"SUPPLY"
-]
+"sha1": "ad624d17392f187ebe7b1715dcc93f0429b78d5b"
 },
 {
-"path": "data/script/fesark/demo_datu.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "6f12e9590bb09118e39e1afa64a47cd1ed32da77",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_114.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"ESCAPED"
-]
+"sha1": "b83385c034552efd66f09a703874d8402f5a8615"
 },
 {
-"path": "data/script/fesark/demo_gen.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "62d3a81294d221e91b443774ddb14a7c74bc109a",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_115.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"APPEARED"
-]
+"sha1": "b6c9072267663f43f4105c764c6890c2016d119e"
 },
 {
-"path": "data/script/fesark/demo_hakai.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "0debe249e7b37fd4e40afd79ea85f65f06730880",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_116.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"DESTROYED"
-]
+"sha1": "361230774d5c6542fae8eac5d19d7442d8df9ba2"
 },
 {
-"path": "data/script/fesark/demo_hokyu.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "892af8a905c95d179883cc725d118bb0a9ceebc4",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_117.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"SUPPLY"
-]
+"sha1": "3996fef32d9ba6dfd1ab1b2c93bacdf3126eb4cc"
 },
 {
-"path": "data/script/fesark/demo_iki.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "5e6d4a02d4d25448478d410630772dfb01441d1c",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_118.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"AREA"
-]
+"sha1": "6ae1bf42bc2b9354676ed58a1d3f3ba7f27e2b7b"
 },
 {
-"path": "data/script/fesark/demo_ikusa.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "a2034388e74db5d3d6bf09541ae224c1196434ae",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_200.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"MISSION"
-]
+"sha1": "56138ab253ef70e3897b6669fc4f5a7b8360cf94"
 },
 {
-"path": "data/script/fesark/demo_jikantyou.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "00de6d2175fd1cfcdc3588e60c5c3777eb07a119",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_201.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"TIME UP"
-]
+"sha1": "14e8901e2605ad79e3397cf2c8612cd3fddc2c97"
 },
 {
-"path": "data/script/fesark/demo_kaisyu.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "0605d57ff3eb11b335c1215f9a221216427521e0",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_202.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"PICKUP"
-]
+"sha1": "57de6b8411f612cccb20cc0e946a9b00f7a589e4"
 },
 {
-"path": "data/script/fesark/demo_kakunin.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "fee20feff7161e115662e678aa1de01be4fefc03",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_203.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"SIGHTED"
-]
+"sha1": "e2cd2bce77c69d1a32fae2f97c2f847ef4f338b2"
 },
 {
-"path": "data/script/fesark/demo_kana.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "fee0d56ce4d90a3f0ad36e2ce09c6f8c6010bd75",
+"kind": "gim",
+"path": "data/menu/face/rest/rest_204.gim",
 "round": 2,
-"kind": "gim",
-"english": [
-"I",
-"A",
-"E",
-"E",
-"S",
-"T",
-"C"
-]
-},
-{
-"path": "data/script/fesark/demo_kanryou.gim",
-"archives": [
-"fileset"
-],
-"sha1": "246e0b7997042a5545084aa63949ae2ef7978a7c",
-"round": 2,
-"kind": "gim",
-"english": [
-"COMPLETE"
-]
-},
-{
-"path": "data/script/fesark/demo_ki.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9bd50b1d1d517ceefcbc9f08089927bdd0b62440",
-"round": 2,
-"kind": "gim",
-"english": [
-"UNIT"
-]
-},
-{
-"path": "data/script/fesark/demo_kougeki.gim",
-"archives": [
-"fileset"
-],
-"sha1": "079df7eadd708f53f75401e46100c412c3ac76ee",
-"round": 2,
-"kind": "gim",
-"english": [
-"ATTACK"
-]
-},
-{
-"path": "data/script/fesark/demo_metu.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f70ab2827a5a03092c8ee1d62d0d527f2c9eafd9",
-"round": 2,
-"kind": "gim",
-"english": [
-"OUT"
-]
-},
-{
-"path": "data/script/fesark/demo_mokuhyou.gim",
-"archives": [
-"fileset"
-],
-"sha1": "bfd33cb023cd2e8f92cd94d9c61b47cb201ccbfc",
-"round": 2,
-"kind": "gim",
-"english": [
-"TARGET"
-]
-},
-{
-"path": "data/script/fesark/demo_ninmuta.gim",
-"archives": [
-"fileset"
-],
-"sha1": "314e146bcb246a527c38b03f7a522c2a824926e5",
-"round": 2,
-"kind": "gim",
-"english": [
-"MISSION COMPLETE"
-]
-},
-{
-"path": "data/script/fesark/demo_ri.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6a9a18d43be3a2fdd50ca3c93577d48908c299a5",
-"round": 2,
-"kind": "gim",
-"english": []
-},
-{
-"path": "data/script/fesark/demo_saku.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2949eec89e09bc84898c2df62581d6eebac705f6",
-"round": 2,
-"kind": "gim",
-"english": []
-},
-{
-"path": "data/script/fesark/demo_seikou.gim",
-"archives": [
-"fileset"
-],
-"sha1": "35d26a9adf034f0a3a5ef503674e57371d3ebe4f",
-"round": 2,
-"kind": "gim",
-"english": [
-"SUCCESS"
-]
-},
-{
-"path": "data/script/fesark/demo_sen.gim",
-"archives": [
-"fileset"
-],
-"sha1": "14ec741db812aad59fcac898b168f509f4336cac",
-"round": 2,
-"kind": "gim",
-"english": [
-"WIPED"
-]
-},
-{
-"path": "data/script/fesark/demo_situpai.gim",
-"archives": [
-"fileset"
-],
-"sha1": "3782bf40aa7373a3f00b75e4421cf7cef6ce198b",
-"round": 2,
-"kind": "gim",
-"english": [
-"FAILED"
-]
-},
-{
-"path": "data/script/fesark/demo_syourij.gim",
-"archives": [
-"fileset"
-],
-"sha1": "95aecdb0174f0ba0a35eb5c512ed82c04252e1d3",
-"round": 2,
-"kind": "gim",
-"english": [
-"VICTORY TERMS CHANGED"
-]
-},
-{
-"path": "data/script/fesark/demo_syutu.gim",
-"archives": [
-"fileset"
-],
-"sha1": "19e3e09245f675bc860758c9c27ef5cf2971ed98",
-"round": 2,
-"kind": "gim",
-"english": []
-},
-{
-"path": "data/script/fesark/demo_tatu.gim",
-"archives": [
-"fileset"
-],
-"sha1": "362093d1e742982eda400f30486806beb1baa2d9",
-"round": 2,
-"kind": "gim",
-"english": [
-"REACHED"
-]
-},
-{
-"path": "data/script/fesark/demo_teki.gim",
-"archives": [
-"fileset"
-],
-"sha1": "578391b41e091cc37997a680bb94ebe86479dd41",
-"round": 2,
-"kind": "gim",
-"english": [
-"ENEMY"
-]
-},
-{
-"path": "data/script/fesark/demo_tetutai.gim",
-"archives": [
-"fileset"
-],
-"sha1": "853f14371689f3c6a7e797fd2c0c33412184d600",
-"round": 2,
-"kind": "gim",
-"english": [
-"RETREATED"
-]
-},
-{
-"path": "data/script/fesark/demo_titen.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6db4b7f95e583797fc491fc6c09a721df0f7b8ff",
-"round": 2,
-"kind": "gim",
-"english": [
-"POINT"
-]
-},
-{
-"path": "data/script/fesark/demo_tou.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ac88a4840cb3fb3044b40b9433a14b139d10cd6f",
-"round": 2,
-"kind": "gim",
-"english": []
-},
-{
-"path": "data/script/fesark/demo_tyaku.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0a452add708abecf0d2e5c9b615c53a4d40e4160",
-"round": 2,
-"kind": "gim",
-"english": [
-"ARRIVED"
-]
-},
-{
-"path": "data/script/fesark/demo_yugun.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ae8d8029491114fd77fcdf386a5d0856c60ba2e9",
-"round": 2,
-"kind": "gim",
-"english": [
-"ALLIED"
-]
-},
-{
-"path": "data/script/fesark/demo_zen.gim",
-"archives": [
-"fileset"
-],
-"sha1": "37de2542580c8e796349b1dcbccdd11016e51bd5",
-"round": 2,
-"kind": "gim",
-"english": [
-"WIPED"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "82d2c7b7854a37fccefc870b2a0aa2a917f0f44c",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Black Gundam"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "dfdbe049d679c6a1f0c2794f3639ec1a20d335c0",
-"round": 3,
-"kind": "gim",
-"english": [
-"Entering the Atmosphere"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "c5ea5598e48c055f16239e6badafd1fe06916eae",
-"round": 3,
-"kind": "gim",
-"english": [
-"Through the Haze of Darkness"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0250.gim",
-"archives": [
-"fileset"
-],
-"sha1": "bab7d9fc04dd1d0031f3bed3d9acb4068917658e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Jerid's Desperate Attack"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "a8007facec595e400d3029b236e9b8a981540318",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Messenger from Axis"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "cc5766532edefd7a2d75a5757da57f255903eb64",
-"round": 3,
-"kind": "gim",
-"english": [
-"Storm over Kilimanjaro"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "473f3c22ef10eb109b83dfec70dfa644a839f926",
-"round": 3,
-"kind": "gim",
-"english": [
-"Operation Maelstrom"
-]
-},
-{
-"path": "data/script/fesark/intro_ma_0550.gim",
-"archives": [
-"fileset"
-],
-"sha1": "93e95e550d84fb449f21f2b5ff60691e2d959298",
-"round": 3,
-"kind": "gim",
-"english": [
-"Riders in the Skies"
-]
-},
-{
-"path": "data/script/fesark/intro_mb_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b5ceb128c50e90bab2fd54e8cf6266abdfa3162c",
-"round": 3,
-"kind": "gim",
-"english": [
-"Raid on Frontier IV"
-]
-},
-{
-"path": "data/script/fesark/intro_mb_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "227a13db13e4488204d3047fbe41a34194767f76",
-"round": 3,
-"kind": "gim",
-"english": [
-"A New Threat"
-]
-},
-{
-"path": "data/script/fesark/intro_mb_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "77ac6083f880dec05885a069bba079f008c45787",
-"round": 3,
-"kind": "gim",
-"english": [
-"Seizing Frontier I"
-]
-},
-{
-"path": "data/script/fesark/intro_mb_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "dd16dc21ac2cd5916ac8f352bfc6d3816f2c12ba",
-"round": 3,
-"kind": "gim",
-"english": [
-"Rafflesia Project"
-]
-},
-{
-"path": "data/script/fesark/intro_md_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "a8767855c33ae8cd59ad705d14a202fca70f0bce",
-"round": 3,
-"kind": "gim",
-"english": [
-"Raid on Torrington"
-]
-},
-{
-"path": "data/script/fesark/intro_md_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "3442fd8138ba8c68609f543a0fb47d6e25681e49",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Afterglow of Zeon"
-]
-},
-{
-"path": "data/script/fesark/intro_md_0150.gim",
-"archives": [
-"fileset"
-],
-"sha1": "58e7121b60adc9aae287f6453bbaacb228fc718f",
-"round": 3,
-"kind": "gim",
-"english": [
-"A True Warrior"
-]
-},
-{
-"path": "data/script/fesark/intro_md_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4b2fdcf87b485914b0ad71b71aa6a8f6027c0d51",
-"round": 3,
-"kind": "gim",
-"english": [
-"Dragonfly in Space"
-]
-},
-{
-"path": "data/script/fesark/intro_md_0250.gim",
-"archives": [
-"fileset"
-],
-"sha1": "a30db2e1d5f3721c370420524f2f3855c1ce52db",
-"round": 3,
-"kind": "gim",
-"english": [
-"Fleet Review Assault"
-]
-},
-{
-"path": "data/script/fesark/intro_md_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "efa99a9972a535da82c694766f48cd5e4b526591",
-"round": 3,
-"kind": "gim",
-"english": [
-"Operation Stardust"
-]
-},
-{
-"path": "data/script/fesark/intro_me_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "44bb7d10990f207e81ec9ed16d934eaef8cfceff",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Canyon Where It Began"
-]
-},
-{
-"path": "data/script/fesark/intro_me_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0c29d5e93c22a6fa969ecfd052b0a3c3b6d1b81e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Ramba Ral's Attack"
-]
-},
-{
-"path": "data/script/fesark/intro_me_0150.gim",
-"archives": [
-"fileset"
-],
-"sha1": "e980a480c8bc8111ce3353b9b38738d0137867cd",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Battle of Odessa"
-]
-},
-{
-"path": "data/script/fesark/intro_me_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2d8dacb1cde88421cc8ae4aa92fef336f5e6d1e4",
-"round": 3,
-"kind": "gim",
-"english": [
-"Tragedy in Jaburo"
-]
-},
-{
-"path": "data/script/fesark/intro_me_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f1d9430e46e1ef5b4babb601781adc3b6640052a",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Glory of Solomon"
-]
-},
-{
-"path": "data/script/fesark/intro_me_0400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d875d70e191c379909cf6bc64e8e7ffb7d859082",
-"round": 3,
-"kind": "gim",
-"english": [
-"Lalah's Dilemma"
-]
-},
-{
-"path": "data/script/fesark/intro_me_0450.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ee92662b0f075ed3216cb2a5e27ad358a181d787",
-"round": 3,
-"kind": "gim",
-"english": [
-"Operation Star One"
-]
-},
-{
-"path": "data/script/fesark/intro_me_1000.gim",
-"archives": [
-"fileset"
-],
-"sha1": "42335a863da9532f3431d295f9f2ef333d94b349",
-"round": 3,
-"kind": "gim",
-"english": [
-"Shining in the Storm"
-]
-},
-{
-"path": "data/script/fesark/intro_me_1100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9a9fcfa8b192984d02bbe06789252c30566d98c8",
-"round": 3,
-"kind": "gim",
-"english": [
-"War in the Pocket"
-]
-},
-{
-"path": "data/script/fesark/intro_me_1200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "27763deece9e2f4860e96d14914ac0fec400fe44",
-"round": 3,
-"kind": "gim",
-"english": [
-"Lurking in the Deep"
-]
-},
-{
-"path": "data/script/fesark/intro_mf_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "cb926b620e161dde7abe043d4f81a97adc7976dc",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Stolen Gundam"
-]
-},
-{
-"path": "data/script/fesark/intro_mf_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0228fcb59946d6e14bf88a9e3ed08e6966d31d85",
-"round": 3,
-"kind": "gim",
-"english": [
-"Endless Pursuit"
-]
-},
-{
-"path": "data/script/fesark/intro_mf_0150.gim",
-"archives": [
-"fileset"
-],
-"sha1": "1686c6865a5347544e900d12ab6f5732bf2e3ddc",
-"round": 3,
-"kind": "gim",
-"english": [
-"Battle in the Burning Sands"
-]
-},
-{
-"path": "data/script/fesark/intro_mf_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b83c2fc2efae317df1f853286fef20081c82e188",
-"round": 3,
-"kind": "gim",
-"english": [
-"Space of Intrigue"
-]
-},
-{
-"path": "data/script/fesark/intro_mf_0250.gim",
-"archives": [
-"fileset"
-],
-"sha1": "80f9a648615a7bfaa94c8ea450caf03b4e21a0d7",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Nightmare of Solomon"
-]
-},
-{
-"path": "data/script/fesark/intro_mf_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "607cd20122f5503372c555f7ba572227701e94c7",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Storm Rushes Past"
-]
-},
-{
-"path": "data/script/fesark/intro_mg_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4e13c2970afc9f7acdcdb0609572fb5fcf0c3806",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Funeral Bell Tolls Twice"
-]
-},
-{
-"path": "data/script/fesark/intro_mg_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d2c374e284fe8f98f720fff99bdf586868affb4f",
-"round": 3,
-"kind": "gim",
-"english": [
-"Activate! Double Zeta"
-]
-},
-{
-"path": "data/script/fesark/intro_mg_0150.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b470f6460ac24062e3258fdfc661aa050406accb",
-"round": 3,
-"kind": "gim",
-"english": [
-"Haman's Black Shadow"
-]
-},
-{
-"path": "data/script/fesark/intro_mg_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "48bdd11f4171baad0d601406d8502fdf0d9cfe7e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Judau, Launch!"
-]
-},
-{
-"path": "data/script/fesark/intro_mg_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9d3dc00bceb3f7e86c2ba7c23815d6f4daa13011",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Blue Team"
-]
-},
-{
-"path": "data/script/fesark/intro_mg_0400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "22b9dfd26dff3ac7913e4da0e02929ec6aedb074",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Sky is Falling"
-]
-},
-{
-"path": "data/script/fesark/intro_mg_0500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "461c8c9cf16888c37e117051eea06fe0734bfab9",
-"round": 3,
-"kind": "gim",
-"english": [
-"Warrior, Once More..."
-]
-},
-{
-"path": "data/script/fesark/intro_mh_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9948b03ed7ab74f6ce87462937bb9d3c7b65da9e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Homecoming"
-]
-},
-{
-"path": "data/script/fesark/intro_mh_0150.gim",
-"archives": [
-"fileset"
-],
-"sha1": "5f74f737f9b26bfa439935b0cc1b53cc66867d10",
-"round": 3,
-"kind": "gim",
-"english": [
-"Blade of Malice"
-]
-},
-{
-"path": "data/script/fesark/intro_mh_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "fbf19518e13f7e414aac2623a3d68e4d449ffcb9",
-"round": 3,
-"kind": "gim",
-"english": [
-"A Descent into the Maelstrom"
-]
-},
-{
-"path": "data/script/fesark/intro_mh_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "66cc4d73585c068d20bb6f9fc28e73fbc85d87ae",
-"round": 3,
-"kind": "gim",
-"english": [
-"Earth Ablaze"
-]
-},
-{
-"path": "data/script/fesark/intro_mh_0400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "31eb7383a1e9fd82c2444c0efad6ea4917db82d5",
-"round": 3,
-"kind": "gim",
-"english": [
-"Night in Dakar"
-]
-},
-{
-"path": "data/script/fesark/intro_mh_0450.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4ff1ddd13e342997bc253f1dfe36f87667240c39",
-"round": 3,
-"kind": "gim",
-"english": [
-"Tigerbaum's Dream"
-]
-},
-{
-"path": "data/script/fesark/intro_mh_0500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "775474db6974414d2a3ea41e099e3b0098c43c2d",
-"round": 3,
-"kind": "gim",
-"english": [
-"Strong Will"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0210.gim",
-"archives": [
-"fileset"
-],
-"sha1": "fa9147719847486add5d87ca83a5dc9a18169984",
-"round": 3,
-"kind": "gim",
-"english": [
-"Wavering Heart"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0215.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6dc037f567fcf230ec2df580d14f12f0994e12a0",
-"round": 3,
-"kind": "gim",
-"english": [
-"Wavering Heart_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0310.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ce6fe426a8354068e14ae41af7834b4d3ca9cb37",
-"round": 3,
-"kind": "gim",
-"english": [
-"Stars Falling in Space"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0315.gim",
-"archives": [
-"fileset"
-],
-"sha1": "df29d8094205621ca63dc1dbd1ff7bd9bc3066b0",
-"round": 3,
-"kind": "gim",
-"english": [
-"Stars Falling in Space_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0610.gim",
-"archives": [
-"fileset"
-],
-"sha1": "dc204d975e0054cda2d851f93cc023b2d9e7268a",
-"round": 3,
-"kind": "gim",
-"english": [
-"In the Name of Justice"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0615.gim",
-"archives": [
-"fileset"
-],
-"sha1": "3e5946d99a9a858a344e1cbff21c77a014ac74a8",
-"round": 3,
-"kind": "gim",
-"english": [
-"In the Name of Justice_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0830.gim",
-"archives": [
-"fileset"
-],
-"sha1": "c7057b6491ea194a4172569766cc8e21b2e3c172",
-"round": 3,
-"kind": "gim",
-"english": [
-"Space of Hatred"
-]
-},
-{
-"path": "data/script/fesark/intro_mi_0835.gim",
-"archives": [
-"fileset"
-],
-"sha1": "167cf511caf5916da6f12ee88d6f571379eb9c21",
-"round": 3,
-"kind": "gim",
-"english": [
-"Space of Hatred_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "14600fb676a8bd1082a02e9a20c846b9a91bf6ab",
-"round": 3,
-"kind": "gim",
-"english": [
-"False Peace"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0105.gim",
-"archives": [
-"fileset"
-],
-"sha1": "fd1873f52a3fe88c1b539664772975e1ac429a7e",
-"round": 3,
-"kind": "gim",
-"english": [
-"False Peace_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "87b3671f54af4060dddc1007cecae5448973a7d1",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Path to Walk"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0205.gim",
-"archives": [
-"fileset"
-],
-"sha1": "954decb8e392ceb6060176e8f6b4980aa71883c9",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Path to Walk_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "82765e04f3670a6984a075b759f22de2c33dff60",
-"round": 3,
-"kind": "gim",
-"english": [
-"Beyond the Clouds of Sand"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0405.gim",
-"archives": [
-"fileset"
-],
-"sha1": "35695b6a7f10c80936f9eefbd9f0151c0b26f3c8",
-"round": 3,
-"kind": "gim",
-"english": [
-"Beyond the Clouds of Sand_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "a347f6eb3f0c6c01d185daa5d48de01782772833",
-"round": 3,
-"kind": "gim",
-"english": [
-"Flashing Blades"
-]
-},
-{
-"path": "data/script/fesark/intro_mj_0505.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6ec6f60c78da10dd3462b5a2f7ed5e7709d46252",
-"round": 3,
-"kind": "gim",
-"english": [
-"Flashing Blades_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0600.gim",
-"archives": [
-"fileset"
-],
-"sha1": "40dead253cb6a1e86776b70ef65eadbb9e595f85",
-"round": 3,
-"kind": "gim",
-"english": [
-"Decisive Fire"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0605.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ba4a778b7bc3f4c5c22d2653e69768558650c88e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Decisive Fire_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0710.gim",
-"archives": [
-"fileset"
-],
-"sha1": "533f5290755a186e8538ace0b948102a1dd52dd4",
-"round": 3,
-"kind": "gim",
-"english": [
-"What Stands in the Way"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0715.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7acc6da7e0c7e752eabc969ab9dcaaf23e2f9ae8",
-"round": 3,
-"kind": "gim",
-"english": [
-"What Stands in the Way_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0800.gim",
-"archives": [
-"fileset"
-],
-"sha1": "703d9f6a1d58fefeb5b3880a49e5ce54dec06d6d",
-"round": 3,
-"kind": "gim",
-"english": [
-"To a Future that Never Ends"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0805.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f9a6ddcc2cdb9782338be4995f07d860f8c35863",
-"round": 3,
-"kind": "gim",
-"english": [
-"To a Future that Never Ends_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0820.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7069e3e8fdb73b25ec66e8ffd2440c9469135ab9",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Final Light"
-]
-},
-{
-"path": "data/script/fesark/intro_mk_0825.gim",
-"archives": [
-"fileset"
-],
-"sha1": "af047374a8695098425fe72150404607f07cead0",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Final Light_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "8ea2cc333d343e3306f6487f581ae5ee33cbff3a",
-"round": 3,
-"kind": "gim",
-"english": [
-"Celestial Being"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0105.gim",
-"archives": [
-"fileset"
-],
-"sha1": "474e410600f803a0f202a17003c4815be22c1976",
-"round": 3,
-"kind": "gim",
-"english": [
-"Celestial Being_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "99c923482a081448ee74322dde6e8b4909c88add",
-"round": 3,
-"kind": "gim",
-"english": [
-"Gundam Meisters"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0205.gim",
-"archives": [
-"fileset"
-],
-"sha1": "44c21ad07fcebef52c2a97d84758cac1b9c5bb8a",
-"round": 3,
-"kind": "gim",
-"english": [
-"Gundam Meisters_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ff481074e0e802938016ab405f0c5c74a53f0425",
-"round": 3,
-"kind": "gim",
-"english": [
-"Seven Swords"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0305.gim",
-"archives": [
-"fileset"
-],
-"sha1": "82e687d0c4957531f6b3928408f4c695571f3944",
-"round": 3,
-"kind": "gim",
-"english": [
-"Seven Swords_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0420.gim",
-"archives": [
-"fileset"
-],
-"sha1": "62ed9c97ae9575feaf07f9a055f0d19b3ce7d794",
-"round": 3,
-"kind": "gim",
-"english": [
-"Power Exposed"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0425.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d3aab15015056fd02694a5ecf58bb04ef8fe642e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Power Exposed_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0430.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4adcecbe044d98904c32dc80a33192397f11807a",
-"round": 3,
-"kind": "gim",
-"english": [
-"Those Who Resonate"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0435.gim",
-"archives": [
-"fileset"
-],
-"sha1": "72919eb75c6c2acfc619d97278aade0886d28da2",
-"round": 3,
-"kind": "gim",
-"english": [
-"Those Who Resonate_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4abfa9d2bd2a606cf703de75f96fb00fc3ba4e35",
-"round": 3,
-"kind": "gim",
-"english": [
-"Broken Wings"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0505.gim",
-"archives": [
-"fileset"
-],
-"sha1": "00422862e47cc62d0884cb13738fd0a94b57c696",
-"round": 3,
-"kind": "gim",
-"english": [
-"Broken Wings_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0510.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d24762fbd5667e56f5aab2b5dfc1b9fba732f6f9",
-"round": 3,
-"kind": "gim",
-"english": [
-"Chains of Despair"
-]
+"sha1": "a925966d6edbdd15305157f5c5653ff7ab7b34e0"
 },
 {
-"path": "data/script/fesark/intro_mm_0515.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "4c16851bdb23631c7f63ea15f865dbfc0aebf3ba",
-"round": 3,
 "kind": "gim",
-"english": [
-"Chains of Despair_EX"
-]
-},
-{
 "path": "data/script/fesark/intro_mm_0600.gim",
+"round": 2,
+"sha1": "3addce269620561dd727198b52e7884496bdedc2"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "3addce269620561dd727198b52e7884496bdedc2",
-"round": 2,
 "kind": "gim",
-"english": [
-"Setsuna"
-]
-},
-{
 "path": "data/script/fesark/intro_mm_0605.gim",
-"archives": [
-"fileset"
-],
-"sha1": "718bb2b8a908129663ae7781697c26088e8bbb21",
 "round": 2,
-"kind": "gim",
-"english": [
-"Setsuna_EX"
-]
+"sha1": "718bb2b8a908129663ae7781697c26088e8bbb21"
 },
 {
-"path": "data/script/fesark/intro_mm_0610.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "b5aa89026231cdbfd909b55b72f0bb5ef7524ce3",
-"round": 3,
 "kind": "gim",
-"english": [
-"Stop the World"
-]
-},
-{
-"path": "data/script/fesark/intro_mm_0615.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6fc4a7946f1717b357c528ad3b2db211ef16c971",
-"round": 3,
-"kind": "gim",
-"english": [
-"Stop the World_EX"
-]
-},
-{
 "path": "data/script/fesark/intro_mm_0620.gim",
+"round": 2,
+"sha1": "5af5131007346592a8b78b014dc27a8185e6682e"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "5af5131007346592a8b78b014dc27a8185e6682e",
-"round": 2,
 "kind": "gim",
-"english": [
-"Endless Poem"
-]
-},
-{
 "path": "data/script/fesark/intro_mm_0625.gim",
+"round": 2,
+"sha1": "268c48d075a2fbad071e0d58666296b9367ed5b7"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "268c48d075a2fbad071e0d58666296b9367ed5b7",
-"round": 2,
 "kind": "gim",
-"english": [
-"Endless Poem_EX"
-]
-},
-{
 "path": "data/script/fesark/intro_mm_0630.gim",
+"round": 2,
+"sha1": "dce2267a3511a2dc6351bc4a1e68771a9d577f2c"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "dce2267a3511a2dc6351bc4a1e68771a9d577f2c",
-"round": 2,
 "kind": "gim",
-"english": [
-"Two Hearts"
-]
-},
-{
 "path": "data/script/fesark/intro_mm_0635.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b23abf7a64b533dc469ebf42a3b7f593e51772fa",
 "round": 2,
-"kind": "gim",
-"english": [
-"Two Hearts_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mn_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "cf055f2a4440cd7d6db32bc0bfb0df6a92470040",
-"round": 3,
-"kind": "gim",
-"english": [
-"Crossbone Vanguard"
-]
-},
-{
-"path": "data/script/fesark/intro_mn_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "c0303af6ce93e6aeb1d38ac06b8f439fcad0de9d",
-"round": 3,
-"kind": "gim",
-"english": [
-"F91, Launch!"
-]
-},
-{
-"path": "data/script/fesark/intro_mn_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "65829301751ee78114a8a7e992ba392aed400d76",
-"round": 3,
-"kind": "gim",
-"english": [
-"Reunion on the Battlefield"
-]
-},
-{
-"path": "data/script/fesark/intro_mn_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "31a9918ab1b272d28fe15bac438890990906575a",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Flower That Lures to Death"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0762c4a3ed8ec021c70923e17350ee24f1dd5ce8",
-"round": 3,
-"kind": "gim",
-"english": [
-"Wings of Light"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ddfb40050d619d813cc515caff5325cd0283f471",
-"round": 3,
-"kind": "gim",
-"english": [
-"A Showdown Called by Hate"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "5c622a9fb8aef4d11397e1de096a343bfa6593ab",
-"round": 3,
-"kind": "gim",
-"english": [
-"Battle for Ayers City"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2aae28ee6ebc7f17dd7c1bdb44fc6d1c1dc2adb4",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Pezun Rebellion"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ee516e668b09e197c4af72ac6521cbd4ffdc6c47",
-"round": 3,
-"kind": "gim",
-"english": [
-"A Howl Dyed by the Setting Sun"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0600.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ec2f600da1b115b53e2df171aeec58491ea14053",
-"round": 3,
-"kind": "gim",
-"english": [
-"I Saw an Ocean over Jaburo"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0700.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7be6e53dbed78f6227fe441c768f7aad508d30f5",
-"round": 3,
-"kind": "gim",
-"english": [
-"Souls Return to the Thunder"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0800.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d591fd456dab168a845a54bd4a7e62d5f8ee165d",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Giant Bird and the Pegasus"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_0900.gim",
-"archives": [
-"fileset"
-],
-"sha1": "e63af10a2565ffca84afb7ae1f765f5a530d9aa8",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Lightless Seabed"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1000.gim",
-"archives": [
-"fileset"
-],
-"sha1": "e9282857098cdfb8669a99baa82ff3ffb73a243b",
-"round": 3,
-"kind": "gim",
-"english": [
-"Star Fleet"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "41115d618ebbf2b7a27d2c4178b778551bd01a0f",
-"round": 3,
-"kind": "gim",
-"english": [
-"Lunar Fleet"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "80950e6f839e5fd9c7b4eab257ffb25e46205c41",
-"round": 3,
-"kind": "gim",
-"english": [
-"March Across the Sky"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d181594079143d6a6bfbaf42d8d472df52d85528",
-"round": 3,
-"kind": "gim",
-"english": [
-"Death Match on the Asteroid"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9cba5f5f61b4ae0b6a6f5a97f0ddcc84b865383e",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Sea Dyed Red"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "edf83453f4a920ef276837b5bf10a6af8593bf5e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Space at Dawn"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1600.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ddff73844c84f127e97062c9cd2aecf9e03ab3b7",
-"round": 3,
-"kind": "gim",
-"english": [
-"Asteroid Attack"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1700.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2343e1a90f661e9f452b2c1ff5e3941dd61c63d0",
-"round": 3,
-"kind": "gim",
-"english": [
-"Operation V"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1800.gim",
-"archives": [
-"fileset"
-],
-"sha1": "15dd87db203a9fc9d8d2091cb9ab788a360f4e35",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Ghost of Solomon"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_1900.gim",
-"archives": [
-"fileset"
-],
-"sha1": "229cc3a014a07aa7601986774369d612d393fcb9",
-"round": 3,
-"kind": "gim",
-"english": [
-"Big-Zam's Last Stand"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2000.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b015495524a64c028d691b2a77ed5c9bf2acd069",
-"round": 3,
-"kind": "gim",
-"english": [
-"Project Apsalus"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "dac86ee2920b267128f2e56e6339a532a4232f1d",
-"round": 3,
-"kind": "gim",
-"english": [
-"Complete! Perfect Zeong"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "613183ed4d4a61a9e6d88de7443083cfec04a7b0",
-"round": 3,
-"kind": "gim",
-"english": [
-"Gundam Development Project"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "37eb7e32872205880866973ec6cfd7b9db83e5a3",
-"round": 3,
-"kind": "gim",
-"english": [
-"Dendrobium"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "3b3f7f2e9f6f96645130c20e440dd2ec1bbe8c12",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Spirit of Zeon"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "742a8b17f36b9be45e5505d996b0e4de6de43dce",
-"round": 3,
-"kind": "gim",
-"english": [
-"Project Zeta"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2600.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7aa3f33a6f8f9d922de364109e0722f7f83293e1",
-"round": 3,
-"kind": "gim",
-"english": [
-"Assassin from Jupiter"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2700.gim",
-"archives": [
-"fileset"
-],
-"sha1": "fa155243d36031a54973b2c957f8e69a7831e310",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Jet-Black Giant"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2800.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4bd007c3756a5de80904a2da212d3248cc9d801e",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Violet Giant"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_2900.gim",
-"archives": [
-"fileset"
-],
-"sha1": "75e019db5f83d8f193926beaf10d35d83f9e3e8e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Gundam Team"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3000.gim",
-"archives": [
-"fileset"
-],
-"sha1": "e7e2147631bad3158bc9a5a2d2076178d0cb1e49",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Three Goddesses of Axis"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "1e79c53d540ef1bc01b9253777d8c4c9209e1ed3",
-"round": 3,
-"kind": "gim",
-"english": [
-"Symbol of Neo Zeon"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2a5ec685465780f9ccbe15ddefc79d3b835b1184",
-"round": 3,
-"kind": "gim",
-"english": [
-"Nightmare on the Moon"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "5d9af61f41c6b442b267be378aa31f2b1c244fd6",
-"round": 3,
-"kind": "gim",
-"english": [
-"ALICE Evolves"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b95d502b867123d92ac8341706f07002c70b8f85",
-"round": 3,
-"kind": "gim",
-"english": [
-"A Fated Pair"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "54e6dfe3e5fc7f60cd8b226aca11251d5859c3c1",
-"round": 3,
-"kind": "gim",
-"english": [
-"Guardian of the Sanctuary"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3600.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0de7dc8d0a82733065095b3f3764ccf01bade45e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Beyond the Nu"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3700.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f19c51e56b81009f6663b5867523dd5ea8b7ba0b",
-"round": 3,
-"kind": "gim",
-"english": [
-"Heir to the Nu"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3800.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7bf8d7be0d5994903d899a92c24f79a6d7d655c1",
-"round": 3,
-"kind": "gim",
-"english": [
-"Odyssey"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_3900.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7d3fd7269ce5bc291004ba8bf4bee84f02dbddc5",
-"round": 3,
-"kind": "gim",
-"english": [
-"Signpost to the Next Era"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4000.gim",
-"archives": [
-"fileset"
-],
-"sha1": "e7b985fd95a0929fe6cb778a32a07455862d6459",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Specter That Haunts Space"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b3af090a6d8beb0bda790b7ba7937fc69d31243d",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Best Partner"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0c75cd3fc8947a32801940d8da76eb2b0cedd44a",
-"round": 3,
-"kind": "gim",
-"english": [
-"Boosted Men"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "30645071f682c33b98e4d149ef640419b3977b61",
-"round": 3,
-"kind": "gim",
-"english": [
-"Perfect Harmony"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "85dcd314e7c584d1556161a3588c37949825f2c1",
-"round": 3,
-"kind": "gim",
-"english": [
-"Dissonance"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "a420b91cfc146ab4ecc8a774fdbf8f7a97ec56d7",
-"round": 3,
-"kind": "gim",
-"english": [
-"Meisters"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4600.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9edd71ee810ce1e8956ae532e5c801697784d607",
-"round": 3,
-"kind": "gim",
-"english": [
-"Trinity"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4700.gim",
-"archives": [
-"fileset"
-],
-"sha1": "cc5c075552388c031b794b66ed7d5c5fddf28327",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Sniper and the Swordsman"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4800.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b88c44d1b4682a89fd3e03afc1bb5d80ac392a48",
-"round": 3,
-"kind": "gim",
-"english": [
-"War Incarnate"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_4900.gim",
-"archives": [
-"fileset"
-],
-"sha1": "7c06289a916722f9115363c26e60f41032bcc4aa",
-"round": 3,
-"kind": "gim",
-"english": [
-"To a New World"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_5000.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ac5bc18a49c946c43df854fa778da267c1843f79",
-"round": 3,
-"kind": "gim",
-"english": [
-"Symbol of Freedom"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_5100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9a0b354d255c6b704007a7b2aa7536e81b41aafc",
-"round": 3,
-"kind": "gim",
-"english": [
-"Apocalypse"
-]
-},
-{
-"path": "data/script/fesark/intro_mo_5200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ce13a0445d3ed172fde86aad9fc0b92ee49de51e",
-"round": 3,
-"kind": "gim",
-"english": [
-"Smash the Famitsu Fortress"
-]
-},
-{
-"path": "data/script/fesark/intro_mq_0660.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f1efe1d7387241b82d6452a83ad9961f3a5cd802",
-"round": 3,
-"kind": "gim",
-"english": [
-"Distortion of the World"
-]
-},
-{
-"path": "data/script/fesark/intro_mq_0665.gim",
-"archives": [
-"fileset"
-],
-"sha1": "df10bcaedf1c0e371f49006eb84912dda88bfb91",
-"round": 3,
-"kind": "gim",
-"english": [
-"Distortion of the World_EX"
-]
-},
-{
-"path": "data/script/fesark/intro_mr_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "f5b66cbd8a6c20a4fab3a90116e5b4c6807f513b",
-"round": 3,
-"kind": "gim",
-"english": [
-"5th Luna"
-]
-},
-{
-"path": "data/script/fesark/intro_mr_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "d907288512e3e11d2c151c904b47a604b1714727",
-"round": 3,
-"kind": "gim",
-"english": [
-"Pursuit of Neo Zeon"
-]
-},
-{
-"path": "data/script/fesark/intro_mr_0150.gim",
-"archives": [
-"fileset"
-],
-"sha1": "edd5b4d0156775bc83783b0ea9198e7cda800226",
-"round": 3,
-"kind": "gim",
-"english": [
-"Defense of Luna II"
-]
-},
-{
-"path": "data/script/fesark/intro_mr_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "4294350facecd209a27ba14a80f073a84363c6d0",
-"round": 3,
-"kind": "gim",
-"english": [
-"Rainbow in Space"
-]
-},
-{
-"path": "data/script/fesark/intro_ms_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "ad70b6ee7912dff91e78fccb6dd70179720add05",
-"round": 3,
-"kind": "gim",
-"english": [
-"Operation Earth Freeze"
-]
-},
-{
-"path": "data/script/fesark/intro_ms_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "1a4319bbcddf22dc95e44c9aa68f278b1152d473",
-"round": 3,
-"kind": "gim",
-"english": [
-"Diversion"
-]
+"sha1": "b23abf7a64b533dc469ebf42a3b7f593e51772fa"
 },
 {
-"path": "data/script/fesark/intro_ms_0150.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "a77925b75c31729cbc790358ecd0a1b3586f7c11",
-"round": 3,
 "kind": "gim",
-"english": [
-"Seizing Luna II"
-]
-},
-{
-"path": "data/script/fesark/intro_ms_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "01942a26bad580d72310f7fe492c7cca0aa6a77e",
-"round": 3,
-"kind": "gim",
-"english": [
-"With Cursed Memories"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0050.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0cb90237e70330ba5d4200416fb5354c174aa678",
-"round": 3,
-"kind": "gim",
-"english": [
-"Green Noa"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0100.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b3f4d45fdef776225bda0891ada0b7d18ae40166",
-"round": 3,
-"kind": "gim",
-"english": [
-"Father and Son"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0200.gim",
-"archives": [
-"fileset"
-],
-"sha1": "6037a34fc151d6cfe6178d89987646341ea498d2",
-"round": 3,
-"kind": "gim",
-"english": [
-"Cinderella Four"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0250.gim",
-"archives": [
-"fileset"
-],
-"sha1": "08034c2183fe5872d4abc8f2fa7d6f280bc21bb6",
-"round": 3,
-"kind": "gim",
-"english": [
-"Moon Attack"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0300.gim",
-"archives": [
-"fileset"
-],
-"sha1": "64e53b92cce39fc4e74e1da7a95e3a82b5c53d03",
-"round": 3,
-"kind": "gim",
-"english": [
-"Unidentified Mobile Suits"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0400.gim",
-"archives": [
-"fileset"
-],
-"sha1": "b01feb1271ae1e34569345b5cdf6ae74b34a618d",
-"round": 3,
-"kind": "gim",
-"english": [
-"The Day of Dakar"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0500.gim",
-"archives": [
-"fileset"
-],
-"sha1": "58cd9f3960802ddbf0ee03d0cfeb9ba18433dd81",
-"round": 3,
-"kind": "gim",
-"english": [
-"Jamitov's Assassination"
-]
-},
-{
-"path": "data/script/fesark/intro_mt_0550.gim",
-"archives": [
-"fileset"
-],
-"sha1": "fb22d3fc36fdae5b865c61b680d85214e25404ec",
-"round": 3,
-"kind": "gim",
-"english": [
-"Casualties of War"
-]
-},
-{
 "path": "data/script/fesark/intro_mu_0540.gim",
+"round": 2,
+"sha1": "f271fd8018126f8c53e268199c149d9b8195c794"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "f271fd8018126f8c53e268199c149d9b8195c794",
-"round": 2,
 "kind": "gim",
-"english": [
-"I Want to Hold You, Gundam"
-]
-},
-{
 "path": "data/script/fesark/intro_mu_0545.gim",
+"round": 2,
+"sha1": "8ed2f53de68d4d804a3d1dbc00d7b1567d789b18"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "8ed2f53de68d4d804a3d1dbc00d7b1567d789b18",
-"round": 2,
 "kind": "gim",
-"english": [
-"I Want to Hold You, Gundam_EX"
-]
-},
-{
 "path": "data/script/fesark/intro_mw_0450.gim",
+"round": 2,
+"sha1": "314eb99a299a1466bbda6d25a543e9c3dd671f20"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "314eb99a299a1466bbda6d25a543e9c3dd671f20",
-"round": 2,
 "kind": "gim",
-"english": [
-"Operation Gundam Capture"
-]
-},
-{
 "path": "data/script/fesark/intro_mw_0455.gim",
-"archives": [
-"fileset"
-],
-"sha1": "8262bfc343d02adbb6975e33a19918098a33c8f5",
 "round": 2,
-"kind": "gim",
-"english": [
-"Operation Gundam Capture_EX"
-]
+"sha1": "8262bfc343d02adbb6975e33a19918098a33c8f5"
 },
 {
-"path": "data/script/fesark/intro_mz_0050.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "c40d5fe98c524c95849cb0b6817c1aa26eadc67a",
-"round": 3,
 "kind": "gim",
-"english": [
-"Recon Unit Sweep"
-]
+"path": "data/script/fesark/2d_fude_saku.gim",
+"round": 2,
+"sha1": "ec3814aaba17bdb85f6fab6475f54d4ff20e1706"
 },
 {
-"path": "data/script/fesark/intro_mz_0100.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "1fba248650798a12fc82c348c0e014dadce4f487",
-"round": 3,
 "kind": "gim",
-"english": [
-"The Blue Giant"
-]
+"path": "data/script/fesark/2d_fude_sen.gim",
+"round": 2,
+"sha1": "3030e9f0b38827e70fa05d53b873cf10f16518c9"
 },
 {
-"path": "data/script/fesark/intro_mz_0150.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "69b4a857f880179f9f660de1ee2afbd2770447b7",
-"round": 3,
 "kind": "gim",
-"english": [
-"Defense of Odessa"
-]
+"path": "data/script/fesark/2d_fude_kai.gim",
+"round": 2,
+"sha1": "90c80b8e2d6544384c262cba2dab2f2c2a6b053a"
 },
 {
-"path": "data/script/fesark/intro_mz_0200.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "109507978295e19d2600dd09f6c8bfc105219b5b",
-"round": 3,
 "kind": "gim",
-"english": [
-"Operation Jaburo"
-]
+"path": "data/script/fesark/2d_fude_si.gim",
+"round": 2,
+"sha1": "cd453df26466d299526b956d57258a503dce5449"
 },
 {
-"path": "data/script/fesark/intro_mz_0300.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "8f7da790ebfd05cdcfb2f150a47a50d4ff113b77",
-"round": 3,
 "kind": "gim",
-"english": [
-"Retreat from Solomon"
-]
+"path": "data/script/fesark/2d_fude_sei.gim",
+"round": 2,
+"sha1": "69efa573e73d8ccc4f94e2d34348d912f775997c"
 },
 {
-"path": "data/script/fesark/intro_mz_0400.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "80c6e6efb190fce33feb5dc960c1cbb70d179732",
-"round": 3,
 "kind": "gim",
-"english": [
-"The Newtype Threat"
-]
+"path": "data/script/fesark/2d_fude_kou.gim",
+"round": 2,
+"sha1": "62106c0f06bdf7297957a816d7ad098d87a2a709"
 },
 {
-"path": "data/script/fesark/intro_mz_0450.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "cc964f56c1fc45535eb7315100a036ab93c0f334",
-"round": 3,
 "kind": "gim",
-"english": [
-"Space Fortress: A Baoa Qu"
-]
+"path": "data/script/fesark/2d_fude_situ.gim",
+"round": 2,
+"sha1": "c630167b736ec6667313aec690ffe7d34ba5a1bf"
 },
 {
-"path": "data/script/fesark/intro_mz_1000.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "4eede3e119f8a8fa9baff1b7a27759339705c712",
-"round": 3,
 "kind": "gim",
-"english": [
-"The Shuddering Mountain"
-]
+"path": "data/script/fesark/2d_fude_pai.gim",
+"round": 2,
+"sha1": "d51ff06a2f7c7d99b4a975f22c8543c9be7796ac"
 },
 {
-"path": "data/script/fesark/intro_mz_1100.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "d2ad61b63c22eb0f7c8d7de09a7b5954c6b360dc",
-"round": 3,
 "kind": "gim",
-"english": [
-"Operation Rubicon"
-]
+"path": "data/script/fesark/2d_fude_kan.gim",
+"round": 2,
+"sha1": "56cb60b82607937b87b31cd73e6a83aa4fcab99e"
 },
 {
-"path": "data/script/fesark/intro_mz_1200.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "aa52bbc983b8fcf81eb019f214234bb4e3a5c1cd",
-"round": 3,
 "kind": "gim",
-"english": [
-"Those Who Walk the Seabed"
-]
+"path": "data/script/fesark/2d_fude_ryou.gim",
+"round": 2,
+"sha1": "122eea1a2e8f910d1bcf2c2bce3ca325476c95a4"
 },
 {
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/2d_fude_kei.gim",
+"round": 2,
+"sha1": "3c85969452dee3d16e54cd3ab1d9b5edf1253bb5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/2d_fude_zoku.gim",
+"round": 2,
+"sha1": "3df035ad617160af80e379d13f2295bf0ed8c8d7"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/2d_fude_tai.gim",
+"round": 2,
+"sha1": "2440e8fc9bd98adb9efe857de1a54976cd38b942"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/2d_fude_shuu.gim",
+"round": 2,
+"sha1": "89e0d1264758346a5c9079ee6bf2d8423e0509e7"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_bouei.gim",
+"round": 2,
+"sha1": "fa2b715ec2a7debf8a91a6de7877ddda691b362d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_butai.gim",
+"round": 2,
+"sha1": "ac793bd26b4e00e5cf64d36ae5f8a5bafcaffeb8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_butusi.gim",
+"round": 2,
+"sha1": "3e92116409b6e291e47128c66f4e99dc9d9f38ee"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_hakai.gim",
+"round": 2,
+"sha1": "0debe249e7b37fd4e40afd79ea85f65f06730880"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_hokyu.gim",
+"round": 2,
+"sha1": "892af8a905c95d179883cc725d118bb0a9ceebc4"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_kaisyu.gim",
+"round": 2,
+"sha1": "0605d57ff3eb11b335c1215f9a221216427521e0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_kakunin.gim",
+"round": 2,
+"sha1": "fee20feff7161e115662e678aa1de01be4fefc03"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_kanryou.gim",
+"round": 2,
+"sha1": "246e0b7997042a5545084aa63949ae2ef7978a7c"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_kougeki.gim",
+"round": 2,
+"sha1": "079df7eadd708f53f75401e46100c412c3ac76ee"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_mokuhyou.gim",
+"round": 2,
+"sha1": "bfd33cb023cd2e8f92cd94d9c61b47cb201ccbfc"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_seikou.gim",
+"round": 2,
+"sha1": "35d26a9adf034f0a3a5ef503674e57371d3ebe4f"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_situpai.gim",
+"round": 2,
+"sha1": "3782bf40aa7373a3f00b75e4421cf7cef6ce198b"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_tetutai.gim",
+"round": 2,
+"sha1": "853f14371689f3c6a7e797fd2c0c33412184d600"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_titen.gim",
+"round": 2,
+"sha1": "6db4b7f95e583797fc491fc6c09a721df0f7b8ff"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_yugun.gim",
+"round": 2,
+"sha1": "ae8d8029491114fd77fcdf386a5d0856c60ba2e9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_jikantyou.gim",
+"round": 2,
+"sha1": "00de6d2175fd1cfcdc3588e60c5c3777eb07a119"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_ninmuta.gim",
+"round": 2,
+"sha1": "314e146bcb246a527c38b03f7a522c2a824926e5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_syourij.gim",
+"round": 2,
+"sha1": "95aecdb0174f0ba0a35eb5c512ed82c04252e1d3"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_datu.gim",
+"round": 2,
+"sha1": "6f12e9590bb09118e39e1afa64a47cd1ed32da77"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_gen.gim",
+"round": 2,
+"sha1": "62d3a81294d221e91b443774ddb14a7c74bc109a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_iki.gim",
+"round": 2,
+"sha1": "5e6d4a02d4d25448478d410630772dfb01441d1c"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_ikusa.gim",
+"round": 2,
+"sha1": "a2034388e74db5d3d6bf09541ae224c1196434ae"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_ki.gim",
+"round": 2,
+"sha1": "9bd50b1d1d517ceefcbc9f08089927bdd0b62440"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_metu.gim",
+"round": 2,
+"sha1": "f70ab2827a5a03092c8ee1d62d0d527f2c9eafd9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_ri.gim",
+"round": 2,
+"sha1": "6a9a18d43be3a2fdd50ca3c93577d48908c299a5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_saku.gim",
+"round": 2,
+"sha1": "2949eec89e09bc84898c2df62581d6eebac705f6"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_sen.gim",
+"round": 2,
+"sha1": "14ec741db812aad59fcac898b168f509f4336cac"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_syutu.gim",
+"round": 2,
+"sha1": "19e3e09245f675bc860758c9c27ef5cf2971ed98"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_tatu.gim",
+"round": 2,
+"sha1": "362093d1e742982eda400f30486806beb1baa2d9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_teki.gim",
+"round": 2,
+"sha1": "578391b41e091cc37997a680bb94ebe86479dd41"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_tou.gim",
+"round": 2,
+"sha1": "ac88a4840cb3fb3044b40b9433a14b139d10cd6f"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_tyaku.gim",
+"round": 2,
+"sha1": "0a452add708abecf0d2e5c9b615c53a4d40e4160"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_zen.gim",
+"round": 2,
+"sha1": "37de2542580c8e796349b1dcbccdd11016e51bd5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/demo_kana.gim",
+"round": 2,
+"sha1": "fee0d56ce4d90a3f0ad36e2ce09c6f8c6010bd75"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
 "path": "data/script/fesark/ope_i300.gim",
+"round": 2,
+"sha1": "a63c86599f55ceba0b3b18028fbee5ca434bcda9"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "a63c86599f55ceba0b3b18028fbee5ca434bcda9",
-"round": 2,
 "kind": "gim",
-"english": [
-"DEFENSE TARGET SIGHTED"
-]
-},
-{
 "path": "data/script/fesark/ope_i301.gim",
+"round": 2,
+"sha1": "615fa6e5051405150d112502eae019e3ec19d2a8"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "615fa6e5051405150d112502eae019e3ec19d2a8",
-"round": 2,
 "kind": "gim",
-"english": [
-"DEFENSE TARGET LEAVING"
-]
-},
-{
 "path": "data/script/fesark/ope_i302.gim",
+"round": 2,
+"sha1": "ebd14252a58db472d993738c9572a65e4e54eb0f"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "ebd14252a58db472d993738c9572a65e4e54eb0f",
-"round": 2,
 "kind": "gim",
-"english": [
-"DEFENSE TARGET ESCAPED"
-]
-},
-{
 "path": "data/script/fesark/ope_i303.gim",
+"round": 2,
+"sha1": "b9ee80314ca0653b7da99de5d615a3bb7ca905d2"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "b9ee80314ca0653b7da99de5d615a3bb7ca905d2",
-"round": 2,
 "kind": "gim",
-"english": [
-"DEFENSE TARGET CRITICAL"
-]
-},
-{
 "path": "data/script/fesark/ope_i304.gim",
+"round": 2,
+"sha1": "017b1fd6b281cec8c592f97a38e5115f768fbbd1"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "017b1fd6b281cec8c592f97a38e5115f768fbbd1",
-"round": 2,
 "kind": "gim",
-"english": [
-"DEFENSE TARGET DESTROYED"
-]
-},
-{
 "path": "data/script/fesark/ope_i305.gim",
+"round": 2,
+"sha1": "a68d60a2c3672b372e98b8c65faf04c15ef6eeeb"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "a68d60a2c3672b372e98b8c65faf04c15ef6eeeb",
-"round": 2,
 "kind": "gim",
-"english": [
-"ALLIES SIGHTED"
-]
-},
-{
 "path": "data/script/fesark/ope_i306.gim",
+"round": 2,
+"sha1": "6a1466c499a8e8b610c5f76d75dd689e6ade7505"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "6a1466c499a8e8b610c5f76d75dd689e6ade7505",
-"round": 2,
 "kind": "gim",
-"english": [
-"ALLIES MOVING"
-]
-},
-{
 "path": "data/script/fesark/ope_i307.gim",
+"round": 2,
+"sha1": "88e00d5c4f7ed27b4a5729591c9c0629111b0fc7"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "88e00d5c4f7ed27b4a5729591c9c0629111b0fc7",
-"round": 2,
 "kind": "gim",
-"english": [
-"ALLIES CRITICAL"
-]
-},
-{
 "path": "data/script/fesark/ope_i308.gim",
+"round": 2,
+"sha1": "459a4007d7b13ac407ec7a39a5c9422c446cb869"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "459a4007d7b13ac407ec7a39a5c9422c446cb869",
-"round": 2,
 "kind": "gim",
-"english": [
-"ALLIES DESTROYED"
-]
-},
-{
 "path": "data/script/fesark/ope_i309.gim",
+"round": 2,
+"sha1": "a5fdba363d90ead4a847e4050491ee8916eaa1e4"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "a5fdba363d90ead4a847e4050491ee8916eaa1e4",
-"round": 2,
 "kind": "gim",
-"english": [
-"ALLIES WITHDREW"
-]
-},
-{
 "path": "data/script/fesark/ope_i310.gim",
+"round": 2,
+"sha1": "67c15ce464b98467cba7fe6b28be5571c12628dd"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "67c15ce464b98467cba7fe6b28be5571c12628dd",
-"round": 2,
 "kind": "gim",
-"english": [
-"ROUTE SECURED"
-]
-},
-{
-"path": "data/script/fesark/ope_i311.gim",
-"archives": [
-"fileset"
-],
-"sha1": "9888a8b2f694b173ceed2a1a46d2eb3a7a7c79c0",
-"round": 2,
-"kind": "gim",
-"english": [
-"LEFT",
-"MIN"
-]
-},
-{
-"path": "data/script/fesark/ope_i312.gim",
-"archives": [
-"fileset"
-],
-"sha1": "0203de722fc40cfd7eb1a8dc20c727376020c15f",
-"round": 2,
-"kind": "gim",
-"english": [
-"LEFT",
-"SEC"
-]
-},
-{
-"path": "data/script/fesark/ope_i313.gim",
-"archives": [
-"fileset"
-],
-"sha1": "777f089bd6ddf092a69a75ef0f683a68b25bc721",
-"round": 2,
-"kind": "gim",
-"english": [
-"LEFT",
-"TARGETS"
-]
-},
-{
 "path": "data/script/fesark/ope_i314.gim",
+"round": 2,
+"sha1": "a0a5f1ac2614761647bd21f6abc4d80ec75a8677"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "a0a5f1ac2614761647bd21f6abc4d80ec75a8677",
-"round": 2,
 "kind": "gim",
-"english": [
-"TARGET POINT SIGHTED"
-]
-},
-{
 "path": "data/script/fesark/ope_w200.gim",
+"round": 2,
+"sha1": "7a976fec1922004a4222d4d2378efea9b0360816"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "7a976fec1922004a4222d4d2378efea9b0360816",
-"round": 2,
 "kind": "gim",
-"english": [
-"ENEMY MOVING"
-]
-},
-{
 "path": "data/script/fesark/ope_w201.gim",
+"round": 2,
+"sha1": "3d25efcc9e14ffe8800fd1473c2bcbfbc5fbaf13"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "3d25efcc9e14ffe8800fd1473c2bcbfbc5fbaf13",
-"round": 2,
 "kind": "gim",
-"english": [
-"ENEMY LOST"
-]
-},
-{
 "path": "data/script/fesark/ope_w202.gim",
+"round": 2,
+"sha1": "e71c47526950f9aeab3e861a292b08ed8ac62212"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "e71c47526950f9aeab3e861a292b08ed8ac62212",
-"round": 2,
 "kind": "gim",
-"english": [
-"ENEMY SHIP SIGHTED"
-]
-},
-{
 "path": "data/script/fesark/ope_w203.gim",
+"round": 2,
+"sha1": "378c71a09c3c99cae5eb54b8aa5b597e725c6dd1"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "378c71a09c3c99cae5eb54b8aa5b597e725c6dd1",
-"round": 2,
 "kind": "gim",
-"english": [
-"ENEMY SHIP MOVING"
-]
-},
-{
 "path": "data/script/fesark/ope_w204.gim",
+"round": 2,
+"sha1": "f557619d4adb2ed16b27d8c93834402bdb1ed696"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "f557619d4adb2ed16b27d8c93834402bdb1ed696",
-"round": 2,
 "kind": "gim",
-"english": [
-"ENEMY SHIP LOST"
-]
-},
-{
 "path": "data/script/fesark/ope_w205.gim",
+"round": 2,
+"sha1": "f3ecf475c8816a08090caf7baa0c38cfaeb125d9"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "f3ecf475c8816a08090caf7baa0c38cfaeb125d9",
-"round": 2,
 "kind": "gim",
-"english": [
-"ENEMY ACE SIGHTED"
-]
-},
-{
 "path": "data/script/fesark/ope_w206.gim",
+"round": 2,
+"sha1": "9aa9702c741279aba590e468dd7577dab2c7b7f7"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "9aa9702c741279aba590e468dd7577dab2c7b7f7",
-"round": 2,
 "kind": "gim",
-"english": [
-"ENEMY ACE DOWNED"
-]
-},
-{
 "path": "data/script/fesark/ope_w207.gim",
+"round": 2,
+"sha1": "70d118a215faf3f86d0570b9c184c3afdf568043"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "70d118a215faf3f86d0570b9c184c3afdf568043",
-"round": 2,
 "kind": "gim",
-"english": [
-"ATTACK TARGET SIGHTED"
-]
-},
-{
 "path": "data/script/fesark/ope_w208.gim",
+"round": 2,
+"sha1": "d76b8ebbdf2ea77aabe71a12b8f2ce69960e99d7"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "d76b8ebbdf2ea77aabe71a12b8f2ce69960e99d7",
-"round": 2,
 "kind": "gim",
-"english": [
-"TARGET ESCAPING"
-]
-},
-{
 "path": "data/script/fesark/ope_w209.gim",
+"round": 2,
+"sha1": "5f8ec9c3887020ab8b42ed236f90a7b3ba30fd9e"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "5f8ec9c3887020ab8b42ed236f90a7b3ba30fd9e",
-"round": 2,
 "kind": "gim",
-"english": [
-"TARGET ESCAPED"
-]
-},
-{
 "path": "data/script/fesark/ope_w210.gim",
+"round": 2,
+"sha1": "4b9dc5b5a63d5df5a77b46db406c471f7a4cc2dc"
+},
+{
 "archives": [
 "fileset"
 ],
-"sha1": "4b9dc5b5a63d5df5a77b46db406c471f7a4cc2dc",
-"round": 2,
 "kind": "gim",
-"english": [
-"TARGET CRITICAL"
-]
-},
-{
 "path": "data/script/fesark/ope_w211.gim",
-"archives": [
-"fileset"
-],
-"sha1": "2cd6e77652a34d863b1c7414fdce988a1f903e2a",
 "round": 2,
-"kind": "gim",
-"english": [
-"TARGET DESTROYED"
-]
+"sha1": "2cd6e77652a34d863b1c7414fdce988a1f903e2a"
 },
 {
-"path": "data/script/fesark/ope_w212.gim",
 "archives": [
 "fileset"
 ],
-"sha1": "fbc127b06cec716091c04eab6bb6036177a1e627",
-"round": 2,
 "kind": "gim",
-"english": [
-"ROUTE CUT OFF"
-]
+"path": "data/script/fesark/ope_w212.gim",
+"round": 2,
+"sha1": "fbc127b06cec716091c04eab6bb6036177a1e627"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/ope_i311.gim",
+"round": 2,
+"sha1": "9888a8b2f694b173ceed2a1a46d2eb3a7a7c79c0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/ope_i312.gim",
+"round": 2,
+"sha1": "0203de722fc40cfd7eb1a8dc20c727376020c15f"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/ope_i313.gim",
+"round": 2,
+"sha1": "777f089bd6ddf092a69a75ef0f683a68b25bc721"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/2d_ope151_0.gim",
+"round": 2,
+"sha1": "f6ffcf121bc441dbc06ef2ec6d6563ff64a390dc"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/2d_ope_028.gim",
+"round": 2,
+"sha1": "2b8a077836ae1f700492654a65fcb1e7646b7014"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/2d_ope200_0.gim",
+"round": 2,
+"sha1": "3b75c559e3f3a1616de42bf9f70fcf194dc2ee66"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/pause_menu/p_menu_iia1.gim",
+"round": 3,
+"sha1": "63fd3c326709b39e3b02dd79bf0289d58c5e9e98"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/shop/shop_moji_0.gim",
+"round": 3,
+"sha1": "ce29acaa678443eda6b9db687bae7eb31ae2901b"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/shop/shop_moji_1.gim",
+"round": 3,
+"sha1": "a20108ebdba12bd71d4d4c6162c50ce25e04b5d4"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/shop/shop_moji_2.gim",
+"round": 3,
+"sha1": "1c37bce286b01b7697124676246749c80595e31d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/shop/shop_moji_3.gim",
+"round": 3,
+"sha1": "5ce82108a6d602ac96693f24903415677d271b85"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/shop/shop_paramoji.gim",
+"round": 3,
+"sha1": "122dd9f5eb5a06dbe540ead6481aa31776f5d119"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/option/opt_02.gim",
+"round": 3,
+"sha1": "f93ab79ae4a042ba858de4f2224780fba05d80cf"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/option/tip_00.gim",
+"round": 3,
+"sha1": "bc7929a58186db9cbffee2e53926aff679c0ee53"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/taisen_01.gim",
+"round": 3,
+"sha1": "423bb48acd1f65003dcb1efa499b989d147884b9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/taisen_02.gim",
+"round": 3,
+"sha1": "a3aaa224026a0ac8bd737f6126ea52156f4e8482"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/taisen_03.gim",
+"round": 3,
+"sha1": "13e28d25349c6930234c88e8753bab2e39ff57d5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/taisen_04.gim",
+"round": 3,
+"sha1": "9215a28f888cd9bb509abd55a93bef5096661c9f"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/ark/vsbattle_set/taisen_fuka1.gim",
+"round": 3,
+"sha1": "5932a999059eba7bc965de24e4358b252b2a1425"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/main_menu/2d_myroom_00.gim",
+"round": 3,
+"sha1": "c0a2e3db085faf69546713833f09ab473f758f3f"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/main_menu/2d_myroom_01.gim",
+"round": 3,
+"sha1": "1532df174ece900860826f07f47771858446ff3b"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/mission/platoon/2d_hensei_03.gim",
+"round": 3,
+"sha1": "c6929a2b9c33d8d934648fba61209b6aca288011"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/mission/platoon/2d_hensei_name.gim",
+"round": 3,
+"sha1": "4b56c8123919ff440aced925ad2cb8608c241365"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/mission/tune/sel_icon.gim",
+"round": 3,
+"sha1": "6ca209df7eb96be517660a4de28f3b6618c6bc00"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/mission/tune/sel_paramoji.gim",
+"round": 3,
+"sha1": "5e71bd7dd19dd137f4686f19dcfa4d68bc9fe524"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/mission/tune/tune_icon.gim",
+"round": 3,
+"sha1": "36c9a1b742b2c9bae6eb5abc19914d5b4a01ca0e"
+},
+{
+"archives": [
+"fileset",
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/menu/mission/tune/tune_tuika.gim",
+"round": 3,
+"sha1": "81b9b093bf861edfff27ad2325ce28ee6935e901"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0050.gim",
+"round": 3,
+"sha1": "82d2c7b7854a37fccefc870b2a0aa2a917f0f44c"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0100.gim",
+"round": 3,
+"sha1": "dfdbe049d679c6a1f0c2794f3639ec1a20d335c0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0200.gim",
+"round": 3,
+"sha1": "c5ea5598e48c055f16239e6badafd1fe06916eae"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0250.gim",
+"round": 3,
+"sha1": "bab7d9fc04dd1d0031f3bed3d9acb4068917658e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0300.gim",
+"round": 3,
+"sha1": "a8007facec595e400d3029b236e9b8a981540318"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0400.gim",
+"round": 3,
+"sha1": "cc5766532edefd7a2d75a5757da57f255903eb64"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0500.gim",
+"round": 3,
+"sha1": "473f3c22ef10eb109b83dfec70dfa644a839f926"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ma_0550.gim",
+"round": 3,
+"sha1": "93e95e550d84fb449f21f2b5ff60691e2d959298"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mb_0050.gim",
+"round": 3,
+"sha1": "b5ceb128c50e90bab2fd54e8cf6266abdfa3162c"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mb_0100.gim",
+"round": 3,
+"sha1": "227a13db13e4488204d3047fbe41a34194767f76"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mb_0200.gim",
+"round": 3,
+"sha1": "77ac6083f880dec05885a069bba079f008c45787"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mb_0300.gim",
+"round": 3,
+"sha1": "dd16dc21ac2cd5916ac8f352bfc6d3816f2c12ba"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_md_0050.gim",
+"round": 3,
+"sha1": "a8767855c33ae8cd59ad705d14a202fca70f0bce"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_md_0100.gim",
+"round": 3,
+"sha1": "3442fd8138ba8c68609f543a0fb47d6e25681e49"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_md_0150.gim",
+"round": 3,
+"sha1": "58e7121b60adc9aae287f6453bbaacb228fc718f"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_md_0200.gim",
+"round": 3,
+"sha1": "4b2fdcf87b485914b0ad71b71aa6a8f6027c0d51"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_md_0250.gim",
+"round": 3,
+"sha1": "a30db2e1d5f3721c370420524f2f3855c1ce52db"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_md_0300.gim",
+"round": 3,
+"sha1": "efa99a9972a535da82c694766f48cd5e4b526591"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_0050.gim",
+"round": 3,
+"sha1": "44bb7d10990f207e81ec9ed16d934eaef8cfceff"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_0100.gim",
+"round": 3,
+"sha1": "0c29d5e93c22a6fa969ecfd052b0a3c3b6d1b81e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_0150.gim",
+"round": 3,
+"sha1": "e980a480c8bc8111ce3353b9b38738d0137867cd"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_0200.gim",
+"round": 3,
+"sha1": "2d8dacb1cde88421cc8ae4aa92fef336f5e6d1e4"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_0300.gim",
+"round": 3,
+"sha1": "f1d9430e46e1ef5b4babb601781adc3b6640052a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_0400.gim",
+"round": 3,
+"sha1": "d875d70e191c379909cf6bc64e8e7ffb7d859082"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_0450.gim",
+"round": 3,
+"sha1": "ee92662b0f075ed3216cb2a5e27ad358a181d787"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_1000.gim",
+"round": 3,
+"sha1": "42335a863da9532f3431d295f9f2ef333d94b349"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_1100.gim",
+"round": 3,
+"sha1": "9a9fcfa8b192984d02bbe06789252c30566d98c8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_me_1200.gim",
+"round": 3,
+"sha1": "27763deece9e2f4860e96d14914ac0fec400fe44"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mf_0050.gim",
+"round": 3,
+"sha1": "cb926b620e161dde7abe043d4f81a97adc7976dc"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mf_0100.gim",
+"round": 3,
+"sha1": "0228fcb59946d6e14bf88a9e3ed08e6966d31d85"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mf_0150.gim",
+"round": 3,
+"sha1": "1686c6865a5347544e900d12ab6f5732bf2e3ddc"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mf_0200.gim",
+"round": 3,
+"sha1": "b83c2fc2efae317df1f853286fef20081c82e188"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mf_0250.gim",
+"round": 3,
+"sha1": "80f9a648615a7bfaa94c8ea450caf03b4e21a0d7"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mf_0300.gim",
+"round": 3,
+"sha1": "607cd20122f5503372c555f7ba572227701e94c7"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mg_0050.gim",
+"round": 3,
+"sha1": "4e13c2970afc9f7acdcdb0609572fb5fcf0c3806"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mg_0100.gim",
+"round": 3,
+"sha1": "d2c374e284fe8f98f720fff99bdf586868affb4f"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mg_0150.gim",
+"round": 3,
+"sha1": "b470f6460ac24062e3258fdfc661aa050406accb"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mg_0200.gim",
+"round": 3,
+"sha1": "48bdd11f4171baad0d601406d8502fdf0d9cfe7e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mg_0300.gim",
+"round": 3,
+"sha1": "9d3dc00bceb3f7e86c2ba7c23815d6f4daa13011"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mg_0400.gim",
+"round": 3,
+"sha1": "22b9dfd26dff3ac7913e4da0e02929ec6aedb074"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mg_0500.gim",
+"round": 3,
+"sha1": "461c8c9cf16888c37e117051eea06fe0734bfab9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mh_0100.gim",
+"round": 3,
+"sha1": "9948b03ed7ab74f6ce87462937bb9d3c7b65da9e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mh_0150.gim",
+"round": 3,
+"sha1": "5f74f737f9b26bfa439935b0cc1b53cc66867d10"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mh_0200.gim",
+"round": 3,
+"sha1": "fbf19518e13f7e414aac2623a3d68e4d449ffcb9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mh_0300.gim",
+"round": 3,
+"sha1": "66cc4d73585c068d20bb6f9fc28e73fbc85d87ae"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mh_0400.gim",
+"round": 3,
+"sha1": "31eb7383a1e9fd82c2444c0efad6ea4917db82d5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mh_0450.gim",
+"round": 3,
+"sha1": "4ff1ddd13e342997bc253f1dfe36f87667240c39"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mh_0500.gim",
+"round": 3,
+"sha1": "775474db6974414d2a3ea41e099e3b0098c43c2d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0210.gim",
+"round": 3,
+"sha1": "fa9147719847486add5d87ca83a5dc9a18169984"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0215.gim",
+"round": 3,
+"sha1": "6dc037f567fcf230ec2df580d14f12f0994e12a0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0310.gim",
+"round": 3,
+"sha1": "ce6fe426a8354068e14ae41af7834b4d3ca9cb37"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0315.gim",
+"round": 3,
+"sha1": "df29d8094205621ca63dc1dbd1ff7bd9bc3066b0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0610.gim",
+"round": 3,
+"sha1": "dc204d975e0054cda2d851f93cc023b2d9e7268a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0615.gim",
+"round": 3,
+"sha1": "3e5946d99a9a858a344e1cbff21c77a014ac74a8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0830.gim",
+"round": 3,
+"sha1": "c7057b6491ea194a4172569766cc8e21b2e3c172"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mi_0835.gim",
+"round": 3,
+"sha1": "167cf511caf5916da6f12ee88d6f571379eb9c21"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0100.gim",
+"round": 3,
+"sha1": "14600fb676a8bd1082a02e9a20c846b9a91bf6ab"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0105.gim",
+"round": 3,
+"sha1": "fd1873f52a3fe88c1b539664772975e1ac429a7e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0200.gim",
+"round": 3,
+"sha1": "87b3671f54af4060dddc1007cecae5448973a7d1"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0205.gim",
+"round": 3,
+"sha1": "954decb8e392ceb6060176e8f6b4980aa71883c9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0400.gim",
+"round": 3,
+"sha1": "82765e04f3670a6984a075b759f22de2c33dff60"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0405.gim",
+"round": 3,
+"sha1": "35695b6a7f10c80936f9eefbd9f0151c0b26f3c8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0500.gim",
+"round": 3,
+"sha1": "a347f6eb3f0c6c01d185daa5d48de01782772833"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mj_0505.gim",
+"round": 3,
+"sha1": "6ec6f60c78da10dd3462b5a2f7ed5e7709d46252"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0600.gim",
+"round": 3,
+"sha1": "40dead253cb6a1e86776b70ef65eadbb9e595f85"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0605.gim",
+"round": 3,
+"sha1": "ba4a778b7bc3f4c5c22d2653e69768558650c88e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0710.gim",
+"round": 3,
+"sha1": "533f5290755a186e8538ace0b948102a1dd52dd4"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0715.gim",
+"round": 3,
+"sha1": "7acc6da7e0c7e752eabc969ab9dcaaf23e2f9ae8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0800.gim",
+"round": 3,
+"sha1": "703d9f6a1d58fefeb5b3880a49e5ce54dec06d6d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0805.gim",
+"round": 3,
+"sha1": "f9a6ddcc2cdb9782338be4995f07d860f8c35863"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0820.gim",
+"round": 3,
+"sha1": "7069e3e8fdb73b25ec66e8ffd2440c9469135ab9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mk_0825.gim",
+"round": 3,
+"sha1": "af047374a8695098425fe72150404607f07cead0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0100.gim",
+"round": 3,
+"sha1": "8ea2cc333d343e3306f6487f581ae5ee33cbff3a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0105.gim",
+"round": 3,
+"sha1": "474e410600f803a0f202a17003c4815be22c1976"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0200.gim",
+"round": 3,
+"sha1": "99c923482a081448ee74322dde6e8b4909c88add"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0205.gim",
+"round": 3,
+"sha1": "44c21ad07fcebef52c2a97d84758cac1b9c5bb8a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0300.gim",
+"round": 3,
+"sha1": "ff481074e0e802938016ab405f0c5c74a53f0425"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0305.gim",
+"round": 3,
+"sha1": "82e687d0c4957531f6b3928408f4c695571f3944"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0420.gim",
+"round": 3,
+"sha1": "62ed9c97ae9575feaf07f9a055f0d19b3ce7d794"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0425.gim",
+"round": 3,
+"sha1": "d3aab15015056fd02694a5ecf58bb04ef8fe642e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0430.gim",
+"round": 3,
+"sha1": "4adcecbe044d98904c32dc80a33192397f11807a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0435.gim",
+"round": 3,
+"sha1": "72919eb75c6c2acfc619d97278aade0886d28da2"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0500.gim",
+"round": 3,
+"sha1": "4abfa9d2bd2a606cf703de75f96fb00fc3ba4e35"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0505.gim",
+"round": 3,
+"sha1": "00422862e47cc62d0884cb13738fd0a94b57c696"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0510.gim",
+"round": 3,
+"sha1": "d24762fbd5667e56f5aab2b5dfc1b9fba732f6f9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0515.gim",
+"round": 3,
+"sha1": "4c16851bdb23631c7f63ea15f865dbfc0aebf3ba"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0610.gim",
+"round": 3,
+"sha1": "b5aa89026231cdbfd909b55b72f0bb5ef7524ce3"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mm_0615.gim",
+"round": 3,
+"sha1": "6fc4a7946f1717b357c528ad3b2db211ef16c971"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mn_0050.gim",
+"round": 3,
+"sha1": "cf055f2a4440cd7d6db32bc0bfb0df6a92470040"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mn_0100.gim",
+"round": 3,
+"sha1": "c0303af6ce93e6aeb1d38ac06b8f439fcad0de9d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mn_0200.gim",
+"round": 3,
+"sha1": "65829301751ee78114a8a7e992ba392aed400d76"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mn_0300.gim",
+"round": 3,
+"sha1": "31a9918ab1b272d28fe15bac438890990906575a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0100.gim",
+"round": 3,
+"sha1": "0762c4a3ed8ec021c70923e17350ee24f1dd5ce8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0200.gim",
+"round": 3,
+"sha1": "ddfb40050d619d813cc515caff5325cd0283f471"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0300.gim",
+"round": 3,
+"sha1": "5c622a9fb8aef4d11397e1de096a343bfa6593ab"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0400.gim",
+"round": 3,
+"sha1": "2aae28ee6ebc7f17dd7c1bdb44fc6d1c1dc2adb4"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0500.gim",
+"round": 3,
+"sha1": "ee516e668b09e197c4af72ac6521cbd4ffdc6c47"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0600.gim",
+"round": 3,
+"sha1": "ec2f600da1b115b53e2df171aeec58491ea14053"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0700.gim",
+"round": 3,
+"sha1": "7be6e53dbed78f6227fe441c768f7aad508d30f5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0800.gim",
+"round": 3,
+"sha1": "d591fd456dab168a845a54bd4a7e62d5f8ee165d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_0900.gim",
+"round": 3,
+"sha1": "e63af10a2565ffca84afb7ae1f765f5a530d9aa8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1000.gim",
+"round": 3,
+"sha1": "e9282857098cdfb8669a99baa82ff3ffb73a243b"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1100.gim",
+"round": 3,
+"sha1": "41115d618ebbf2b7a27d2c4178b778551bd01a0f"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1200.gim",
+"round": 3,
+"sha1": "80950e6f839e5fd9c7b4eab257ffb25e46205c41"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1300.gim",
+"round": 3,
+"sha1": "d181594079143d6a6bfbaf42d8d472df52d85528"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1400.gim",
+"round": 3,
+"sha1": "9cba5f5f61b4ae0b6a6f5a97f0ddcc84b865383e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1500.gim",
+"round": 3,
+"sha1": "edf83453f4a920ef276837b5bf10a6af8593bf5e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1600.gim",
+"round": 3,
+"sha1": "ddff73844c84f127e97062c9cd2aecf9e03ab3b7"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1700.gim",
+"round": 3,
+"sha1": "2343e1a90f661e9f452b2c1ff5e3941dd61c63d0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1800.gim",
+"round": 3,
+"sha1": "15dd87db203a9fc9d8d2091cb9ab788a360f4e35"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_1900.gim",
+"round": 3,
+"sha1": "229cc3a014a07aa7601986774369d612d393fcb9"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2000.gim",
+"round": 3,
+"sha1": "b015495524a64c028d691b2a77ed5c9bf2acd069"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2100.gim",
+"round": 3,
+"sha1": "dac86ee2920b267128f2e56e6339a532a4232f1d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2200.gim",
+"round": 3,
+"sha1": "613183ed4d4a61a9e6d88de7443083cfec04a7b0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2300.gim",
+"round": 3,
+"sha1": "37eb7e32872205880866973ec6cfd7b9db83e5a3"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2400.gim",
+"round": 3,
+"sha1": "3b3f7f2e9f6f96645130c20e440dd2ec1bbe8c12"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2500.gim",
+"round": 3,
+"sha1": "742a8b17f36b9be45e5505d996b0e4de6de43dce"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2600.gim",
+"round": 3,
+"sha1": "7aa3f33a6f8f9d922de364109e0722f7f83293e1"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2700.gim",
+"round": 3,
+"sha1": "fa155243d36031a54973b2c957f8e69a7831e310"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2800.gim",
+"round": 3,
+"sha1": "4bd007c3756a5de80904a2da212d3248cc9d801e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_2900.gim",
+"round": 3,
+"sha1": "75e019db5f83d8f193926beaf10d35d83f9e3e8e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3000.gim",
+"round": 3,
+"sha1": "e7e2147631bad3158bc9a5a2d2076178d0cb1e49"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3100.gim",
+"round": 3,
+"sha1": "1e79c53d540ef1bc01b9253777d8c4c9209e1ed3"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3200.gim",
+"round": 3,
+"sha1": "2a5ec685465780f9ccbe15ddefc79d3b835b1184"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3300.gim",
+"round": 3,
+"sha1": "5d9af61f41c6b442b267be378aa31f2b1c244fd6"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3400.gim",
+"round": 3,
+"sha1": "b95d502b867123d92ac8341706f07002c70b8f85"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3500.gim",
+"round": 3,
+"sha1": "54e6dfe3e5fc7f60cd8b226aca11251d5859c3c1"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3600.gim",
+"round": 3,
+"sha1": "0de7dc8d0a82733065095b3f3764ccf01bade45e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3700.gim",
+"round": 3,
+"sha1": "f19c51e56b81009f6663b5867523dd5ea8b7ba0b"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3800.gim",
+"round": 3,
+"sha1": "7bf8d7be0d5994903d899a92c24f79a6d7d655c1"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_3900.gim",
+"round": 3,
+"sha1": "7d3fd7269ce5bc291004ba8bf4bee84f02dbddc5"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4000.gim",
+"round": 3,
+"sha1": "609638c68213658201db91630a0206489dc030ac"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4100.gim",
+"round": 3,
+"sha1": "b3af090a6d8beb0bda790b7ba7937fc69d31243d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4200.gim",
+"round": 3,
+"sha1": "0c75cd3fc8947a32801940d8da76eb2b0cedd44a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4300.gim",
+"round": 3,
+"sha1": "30645071f682c33b98e4d149ef640419b3977b61"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4400.gim",
+"round": 3,
+"sha1": "85dcd314e7c584d1556161a3588c37949825f2c1"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4500.gim",
+"round": 3,
+"sha1": "a420b91cfc146ab4ecc8a774fdbf8f7a97ec56d7"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4600.gim",
+"round": 3,
+"sha1": "9edd71ee810ce1e8956ae532e5c801697784d607"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4700.gim",
+"round": 3,
+"sha1": "cc5c075552388c031b794b66ed7d5c5fddf28327"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4800.gim",
+"round": 3,
+"sha1": "b88c44d1b4682a89fd3e03afc1bb5d80ac392a48"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_4900.gim",
+"round": 3,
+"sha1": "7c06289a916722f9115363c26e60f41032bcc4aa"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_5000.gim",
+"round": 3,
+"sha1": "ac5bc18a49c946c43df854fa778da267c1843f79"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_5100.gim",
+"round": 3,
+"sha1": "9a0b354d255c6b704007a7b2aa7536e81b41aafc"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mo_5200.gim",
+"round": 3,
+"sha1": "ce13a0445d3ed172fde86aad9fc0b92ee49de51e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mq_0660.gim",
+"round": 3,
+"sha1": "f1efe1d7387241b82d6452a83ad9961f3a5cd802"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mq_0665.gim",
+"round": 3,
+"sha1": "df10bcaedf1c0e371f49006eb84912dda88bfb91"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mr_0050.gim",
+"round": 3,
+"sha1": "f5b66cbd8a6c20a4fab3a90116e5b4c6807f513b"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mr_0100.gim",
+"round": 3,
+"sha1": "d907288512e3e11d2c151c904b47a604b1714727"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mr_0150.gim",
+"round": 3,
+"sha1": "edd5b4d0156775bc83783b0ea9198e7cda800226"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mr_0200.gim",
+"round": 3,
+"sha1": "4294350facecd209a27ba14a80f073a84363c6d0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ms_0050.gim",
+"round": 3,
+"sha1": "ad70b6ee7912dff91e78fccb6dd70179720add05"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ms_0100.gim",
+"round": 3,
+"sha1": "1a4319bbcddf22dc95e44c9aa68f278b1152d473"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ms_0150.gim",
+"round": 3,
+"sha1": "a77925b75c31729cbc790358ecd0a1b3586f7c11"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_ms_0200.gim",
+"round": 3,
+"sha1": "01942a26bad580d72310f7fe492c7cca0aa6a77e"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0050.gim",
+"round": 3,
+"sha1": "0cb90237e70330ba5d4200416fb5354c174aa678"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0100.gim",
+"round": 3,
+"sha1": "b3f4d45fdef776225bda0891ada0b7d18ae40166"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0200.gim",
+"round": 3,
+"sha1": "6037a34fc151d6cfe6178d89987646341ea498d2"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0250.gim",
+"round": 3,
+"sha1": "08034c2183fe5872d4abc8f2fa7d6f280bc21bb6"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0300.gim",
+"round": 3,
+"sha1": "64e53b92cce39fc4e74e1da7a95e3a82b5c53d03"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0400.gim",
+"round": 3,
+"sha1": "b01feb1271ae1e34569345b5cdf6ae74b34a618d"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0500.gim",
+"round": 3,
+"sha1": "58cd9f3960802ddbf0ee03d0cfeb9ba18433dd81"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mt_0550.gim",
+"round": 3,
+"sha1": "fb22d3fc36fdae5b865c61b680d85214e25404ec"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_0050.gim",
+"round": 3,
+"sha1": "c40d5fe98c524c95849cb0b6817c1aa26eadc67a"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_0100.gim",
+"round": 3,
+"sha1": "1fba248650798a12fc82c348c0e014dadce4f487"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_0150.gim",
+"round": 3,
+"sha1": "69b4a857f880179f9f660de1ee2afbd2770447b7"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_0200.gim",
+"round": 3,
+"sha1": "109507978295e19d2600dd09f6c8bfc105219b5b"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_0300.gim",
+"round": 3,
+"sha1": "8f7da790ebfd05cdcfb2f150a47a50d4ff113b77"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_0400.gim",
+"round": 3,
+"sha1": "80c6e6efb190fce33feb5dc960c1cbb70d179732"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_0450.gim",
+"round": 3,
+"sha1": "cc964f56c1fc45535eb7315100a036ab93c0f334"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_1000.gim",
+"round": 3,
+"sha1": "4eede3e119f8a8fa9baff1b7a27759339705c712"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_1100.gim",
+"round": 3,
+"sha1": "d2ad61b63c22eb0f7c8d7de09a7b5954c6b360dc"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "gim",
+"path": "data/script/fesark/intro_mz_1200.gim",
+"round": 3,
+"sha1": "aa52bbc983b8fcf81eb019f214234bb4e3a5c1cd"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "ark",
+"path": "data/ark/custom_pilot/charamake.ark",
+"round": 2,
+"sha1": "3de24496e3ab4c04f5d959c9c85cb330238147e0"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "ark",
+"path": "data/ark/option/tips.ark",
+"round": 3,
+"sha1": "abcc82e728415e147cddca53d3e9ed7d34722528"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "ark",
+"path": "data/ark/pause_menu/p_menu.ark",
+"round": 3,
+"sha1": "f381d28efb7bb51d0fdfa24aabc7f0ba366548c8"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "ark",
+"path": "data/ark/vsbattle_set/taisen_0.ark",
+"round": 3,
+"sha1": "de4b31d300c743d160468c530913f381af766b61"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "ark",
+"path": "data/ark/shop/shop.ark",
+"round": 3,
+"sha1": "edad1cd230a1ec2ec98721353a0980166022a0b2"
+},
+{
+"archives": [
+"fileset"
+],
+"kind": "ark",
+"path": "data/ark/mission_result/result_0.ark",
+"round": 4,
+"sha1": "b8e3ab520ee016082d1e8dd2f9eff11c37539032"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_00_00.gim",
+"round": "howto",
+"sha1": "c5392a1d9c9e302e86fa40f0bf0d389490a0c80e"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_01_00.gim",
+"round": "howto",
+"sha1": "cd063766bd5bcd6b97d4fd68caf718045b1a050d"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_01_01.gim",
+"round": "howto",
+"sha1": "44ee61632371e27a29c7b02c299810b60b647928"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_02_00.gim",
+"round": "howto",
+"sha1": "c372976e48ce9ce701424a236283e640f2580c3b"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_02_01.gim",
+"round": "howto",
+"sha1": "c99327408dca5ba4933e997d77060a1d0336c97d"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_02_02.gim",
+"round": "howto",
+"sha1": "4aae1396f5f90740aef8e41145c3c4d2eb2c2ac9"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_03_00.gim",
+"round": "howto",
+"sha1": "acae020c0c3080938e4ee030ee4cd1ffc6573be2"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_03_01.gim",
+"round": "howto",
+"sha1": "40eb884f2b94fcdc21c2db78574e913371bda7be"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_04_00.gim",
+"round": "howto",
+"sha1": "1dd33ac19c297ca152adb678b782ca349654883d"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_04_01.gim",
+"round": "howto",
+"sha1": "1d9dfa5fac3aca91be0c796eb84cd137fc92ec50"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_04_02.gim",
+"round": "howto",
+"sha1": "baf37418f647637d31206ce86ef51f4ad66d7f71"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_04_03.gim",
+"round": "howto",
+"sha1": "bc61022f2fd6a19e92870add190fd5cce9f84476"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_05_00.gim",
+"round": "howto",
+"sha1": "308579219988c1695c72dba617d7c135951a4ab8"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_06_00.gim",
+"round": "howto",
+"sha1": "540a9be6c48ed412b5e41573bb76f7bf6032239a"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip00_06_01.gim",
+"round": "howto",
+"sha1": "bb925ab673ecf74ff3e4bfde6688910e4bc21df5"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_00_00.gim",
+"round": "howto",
+"sha1": "7a432f334cf43310810a1707a88f8afbc0f078e1"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_00_01.gim",
+"round": "howto",
+"sha1": "34595ca733078a685ddc00011eb86cd3537e784d"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_01_00.gim",
+"round": "howto",
+"sha1": "c5818f9344277af3e0ac5f90ae5c34b51a87fbb7"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_02_00.gim",
+"round": "howto",
+"sha1": "7a14f6c42055969c0f8a7f87f044191f722a5627"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_02_01.gim",
+"round": "howto",
+"sha1": "ef6e032b491e7be0d47ed071557163ca374899d8"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_02_02.gim",
+"round": "howto",
+"sha1": "13b4dda95abe9512f613a9fa8071572cc62c9b24"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_03_00.gim",
+"round": "howto",
+"sha1": "a8b3b2a561af083e0d30c4294269274e72e98480"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_04_00.gim",
+"round": "howto",
+"sha1": "be46daa6421f070f469bf0faadfd42ce1b63c748"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_04_01.gim",
+"round": "howto",
+"sha1": "978b66390a3c825be7d70abb5260d531443e11b2"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_04_02.gim",
+"round": "howto",
+"sha1": "822c1b09670366906de5893e584cc001c1f1792b"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_05_00.gim",
+"round": "howto",
+"sha1": "6afee3a3249af95c6e7ce217716785e0e9e843c7"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_05_01.gim",
+"round": "howto",
+"sha1": "5ca978e95b1b813df8371812aaa02e9044171072"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_05_02.gim",
+"round": "howto",
+"sha1": "8831872861eb7399e7b66410ab7d80e9e653dea9"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_05_03.gim",
+"round": "howto",
+"sha1": "1e6612570a0a291e0239de5eb1d87fa10a9e8690"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip01_06_01.gim",
+"round": "howto",
+"sha1": "2c686c110faec698c97cffe2cc200ddeff15fca3"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_00_00.gim",
+"round": "howto",
+"sha1": "ac6c49d1c9d3be4b7127029e8a35951ea40818e0"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_01_00.gim",
+"round": "howto",
+"sha1": "ae111b03e65349b4829549cf5ab740d43be49271"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_02_00.gim",
+"round": "howto",
+"sha1": "a062ac227b4e5e943d50cfc0a93b97e2414bcb61"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_02_01.gim",
+"round": "howto",
+"sha1": "ceed5e341c15a3f030c7b1f878f12102600fa5bb"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_02_02.gim",
+"round": "howto",
+"sha1": "05477d6a6fe59162b808c86cd897eb2ce0496231"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_02_03.gim",
+"round": "howto",
+"sha1": "158f56c8aa882c37d904f274618fbcc1b36721af"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_02_04.gim",
+"round": "howto",
+"sha1": "c02e964fa4a09e22098e2ad310629f05d0e2b741"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_03_00.gim",
+"round": "howto",
+"sha1": "0716e0370ebda8f99cdab277b3b37276a048dca2"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_04_00.gim",
+"round": "howto",
+"sha1": "2ccfcb1722e1be52f311020ea2a5401260bdc093"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_05_00.gim",
+"round": "howto",
+"sha1": "ef670a05d7fba818eb4df79fd34bab35e1363f3d"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_05_01.gim",
+"round": "howto",
+"sha1": "f24ecb1e2728223308e07cd0af5bdf0f1aaa1bdc"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip02_06_00.gim",
+"round": "howto",
+"sha1": "d179dc3e6de0f46c163d4cdfab7c8670aeb50daa"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_00_00.gim",
+"round": "howto",
+"sha1": "ab0c05e598986baf16882376117f4acdf2350bc8"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_01_00.gim",
+"round": "howto",
+"sha1": "98a23736d4e21b78bda65303d14efb2bac10096b"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_02_00.gim",
+"round": "howto",
+"sha1": "31988080e40427e30d833a8cf6039fcc559a81e4"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_02_01.gim",
+"round": "howto",
+"sha1": "1bdc0a62fd953fcbb5d106fb6343ff6f16d36552"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_03_00.gim",
+"round": "howto",
+"sha1": "b57294c0488684029b6040d46428bef636c9653f"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_04_00.gim",
+"round": "howto",
+"sha1": "d26d20d4efd83d1d2fb12f4f11826241f5e58724"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_05_00.gim",
+"round": "howto",
+"sha1": "0b416f1b0c4f6e710f07f99a47ad0dd1fffea1fb"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_06_00.gim",
+"round": "howto",
+"sha1": "a530591d9978ff186efe9eff91901ab3c29b95ce"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_06_01.gim",
+"round": "howto",
+"sha1": "23afec355fea38e4d1c8f6c38af5eed0f9f1637f"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_07_00.gim",
+"round": "howto",
+"sha1": "8173c8aba78b838bd9da4c7f6086c5a23e8ecc2b"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_07_01.gim",
+"round": "howto",
+"sha1": "304dddc4475ecddf69ec085f87e6dfb7b6f9d1a0"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_07_02.gim",
+"round": "howto",
+"sha1": "3c1d4c1ab3b7b949cb54f926598cdc97acf2b61d"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_08_00.gim",
+"round": "howto",
+"sha1": "90585547e6b1e9f1058bc9e45caea3d66290d61f"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_08_01.gim",
+"round": "howto",
+"sha1": "3fe9a3acfca97c58d5894f0f6353485dbdf15750"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_09_00.gim",
+"round": "howto",
+"sha1": "27553d0e755dca9b53ac37b20f72f238d77a6237"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_10_00.gim",
+"round": "howto",
+"sha1": "815ba4ad253a76c16389472d1e22b9a5d5aab01b"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_11_00.gim",
+"round": "howto",
+"sha1": "524f25e5577e10357d35e4eb18fffbbb1f8df579"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip03_11_01.gim",
+"round": "howto",
+"sha1": "3fb165b476f7b0ba4cd77860deeb462ec42d0719"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip04_00_00.gim",
+"round": "howto",
+"sha1": "3acf75f22b2a6142d40f5562d7d1189fdb322290"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip04_01_00.gim",
+"round": "howto",
+"sha1": "50ecac70e1bbfe157db7e0a47c5ac05d74208821"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip04_01_01.gim",
+"round": "howto",
+"sha1": "9e740851da2b3589209090a109c471beb4a30f75"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip04_02_00.gim",
+"round": "howto",
+"sha1": "40cf97a407576a073876eb0468c7c0b2f70f2e02"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip04_03_00.gim",
+"round": "howto",
+"sha1": "fbcd9e04fe017b1f0022caba035a7a243fdc8535"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip04_04_00.gim",
+"round": "howto",
+"sha1": "01373a4744702b259eec4b6d71d29a875f3c11d9"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip04_04_01.gim",
+"round": "howto",
+"sha1": "d07e34f4ea453816f4cb7a6d666a4962ff3d2fd8"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip05_00_00.gim",
+"round": "howto",
+"sha1": "118bcca4bfa151b6ac05f2534701a086890930f5"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip05_00_01.gim",
+"round": "howto",
+"sha1": "815e9424526b6a0e053dc87ae186b4a906427dac"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip05_01_00.gim",
+"round": "howto",
+"sha1": "0b69d9a4952b170a71a231daf227a83b9bb29a13"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip06_00_00.gim",
+"round": "howto",
+"sha1": "6525aa6ceb9532214c0121c711f2b7c1fa5bdc55"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip06_00_01.gim",
+"round": "howto",
+"sha1": "f6ca9244d1cba2b09f549c996fd487d409286a76"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip06_01_00.gim",
+"round": "howto",
+"sha1": "130070f84ecd62c4c2c97b218b2e6a0f5ed1a3d3"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip06_02_00.gim",
+"round": "howto",
+"sha1": "79e2148a165af50d5ebf16379c1b5ee2c043b1c2"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_00_00.gim",
+"round": "howto",
+"sha1": "a6fcb546b3c52e178b8df459fcb1e875568b3bd6"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_01_00.gim",
+"round": "howto",
+"sha1": "c07de69e1fba2f280c641fb4a9f96f4c72c3c31f"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_01_01.gim",
+"round": "howto",
+"sha1": "c63dfdac590dd3d9aedfc5b214e01e3c199565f8"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_02_00.gim",
+"round": "howto",
+"sha1": "9a6c83b35dea43b350b15fe1a6e024ca4120d7c8"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_03_00.gim",
+"round": "howto",
+"sha1": "79d952a0a7a8792991bee2a63c526c5661545f47"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_03_01.gim",
+"round": "howto",
+"sha1": "f8b940d2dc51d5d2d7b935cf932a31de8c004339"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_04_00.gim",
+"round": "howto",
+"sha1": "6fae6b313d042bf703c4a771e3b99912ecfb6d12"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_04_01.gim",
+"round": "howto",
+"sha1": "702d28eb872e9a11abe48ba0824d2036c07ae148"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_05_00.gim",
+"round": "howto",
+"sha1": "ab3749c719b72c551095a1c7607a20041b827003"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_06_00.gim",
+"round": "howto",
+"sha1": "60d32fb35abed2f7d7fd60a1edb5fac2e3c2f81e"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_07_00.gim",
+"round": "howto",
+"sha1": "461fc5a17373398e4ad9d868f260ddb4bae91e3a"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_07_01.gim",
+"round": "howto",
+"sha1": "6f382a835fabdb1b92b6063c2a2be145f1b302be"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_07_02.gim",
+"round": "howto",
+"sha1": "e520a002ecc616a8f901310701191db81c8c9674"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_07_03.gim",
+"round": "howto",
+"sha1": "9234a15e126e16c1a754765d5014b80d9850ba60"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_07_04.gim",
+"round": "howto",
+"sha1": "89f3be16baa82531aa583ef3e9161e6b82eb9226"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_08_00.gim",
+"round": "howto",
+"sha1": "24d2bfd16ad7485dc825810d5e110a1b873c2bae"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_09_00.gim",
+"round": "howto",
+"sha1": "8c0b00f24009b640e9f6cda3793e58bf6e8e5d48"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_10_00.gim",
+"round": "howto",
+"sha1": "c4de34217cf16477e36054e2d030ccfb878722a8"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_11_00.gim",
+"round": "howto",
+"sha1": "62b180ec425d2540b3034d043914c77aeed1ded9"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_12_00.gim",
+"round": "howto",
+"sha1": "e4466499298b232abcc3dc8697ae77c43b074532"
+},
+{
+"archives": [
+"gundam.dat"
+],
+"kind": "gim",
+"path": "data/ark/option/tips_gim/tip07_13_00.gim",
+"round": "howto",
+"sha1": "a129054e6dd02fbcb00bf4acc6f5c91086c195af"
 }
 ]

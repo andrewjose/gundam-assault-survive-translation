@@ -18,12 +18,14 @@ and the text that is painted into pictures (title cards, buttons, banners).
   lines were rewritten to fit their boxes instead of being squashed.
 - **Redrawn pictures.** Japanese words painted into images (mission title cards, menu labels, "MISSION START"-style
   banners, restriction stamps such as "SPACE ONLY") were redrawn in English in a matching style.
+- **Numbers and names that work.** Mission messages show their numbers correctly ("Supply Point durability at 50%"),
+  squads are called "Squad 1", "Squad 2", and the default network room name is "Create Room".
 - **Story crawls.** The scrolling prologue and epilogue texts ("Half a century has passed since mankind...") are in English.
 
 ## What is not done yet
 - It is a **test version** and only runs in the **PPSSPP emulator** (PC, Android, handhelds), not on a real PSP.
 - A few screens have not been checked in game yet (for example the MISSION COMPLETE screen after a win and network
-  play). Some long official titles are slightly squeezed.
+  play). Builds come as an ISO and a smaller CHD file; PPSSPP plays both. Some long official titles are slightly squeezed.
 - Save data made with the Japanese game keeps the names that were typed in Japanese.
 
 ## How to get it

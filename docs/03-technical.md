@@ -9,9 +9,9 @@ Tags: [dis] read in disassembly, [emu] executed in Unicorn, [byte] verified on b
 | retail ISO | MD5 `7406e7f7b8ad4136583431bd94da759b`, 854,491,136 B |
 | decrypted EBOOT (PPSSPP dump) | SHA-1 `9a3421424c3b020b2284ffd22a165a30dd066417` |
 | retail `fileset.dat` / `gundam.idx` / `gundam.md5` | MD5 `3d71b730...` / `3d4071f4...` / `ef7d9e51...` (no-change rebuild reproduces all three) |
-| v0.5.1 EBOOT_en.BIN | SHA-1 `520f32053c4742af470c71e0db76773f41433bef`, 5,153,696 B |
+| v0.6.2 EBOOT_en.BIN | SHA-1 `6874e6d7dff79ef6ba0add789c1bb819f74edc78`, MD5 `08bad63ddf800ae0a2c05daee0a9c0b2`, 5,153,568 B |
 | patched font `data/extra/font_data_j14x14.fnt` | SHA-1 `ac263cecefaf46302a382e33e7aac2f3f7d3a8f1` (341,824 B, same size as retail) |
-| v0.5.1 ISO / CHD (maintainer) | ISO MD5 `497ef18ccebcbf3a445190bde209775f` |
+| v0.6.2 ISO / CHD | ISO MD5 `8f5326d596d57389f9dbc778ec25ea01`, CHD MD5 `a724dc5dfe14737a197bb994c06b5304` (repo build reproduces the ISO) |
 
 ## 1. Archives
 ### fileset.dat (PIDX0 + FSTS) - `tools/build/fileset_rebuild.py`, `tools/fsparse.py`
@@ -106,7 +106,7 @@ New code uses PC-relative branches only (no j/jal/lui-of-address), so it needs n
   segment** appended at VA `0x16C2000` (after .bss; program header table moved to EOF, `e_phoff/e_phnum` updated).
   Pointer words rewritten as `new - segbase[addrbase]`; HI16/LO16 rewritten when the lui feeds only this string;
   shared lui -> only a free slot in the same 64 KB window, else FAIL. Relocation entries are untouched.
-  v0.5.1: 1,836 in place, 521 relocated, 1 FAIL (`eb:333008`, code points at +8/+12 and its lui is shared).
+  v0.6.2: 1,836 in place, 520 relocated, 1 FAIL (`eb:333008`, code points at +8/+12 and its lui is shared).
 - Record tables (no per-string pointer, in place only): MISSION VA `0x2EC1EC` (file `0x2EC28C`), stride `0x88`, 253
   records (0-181 missions, 182-243 stage names `mv_*`, 244-252 dev/test): `+0x00` title char[0x30], `+0x30` u32 id,
   `+0x34` char[8] code (`me_0400`; `+0x35` series letter read at `0x881B8`). Code indexes it as
@@ -114,7 +114,9 @@ New code uses PC-relative branches only (no j/jal/lui-of-address), so it needs n
   `0x54`, 316 records, `+0x00` name char[0x20], `+0x20` ptr. 289 names translated in place (longest 33 B).
 - Overrides: `eb:3963fc` default pilot name "New Pilot" (copied by a fixed 17-byte inline memcpy at
   `0x239A58-0x239AD0`, OSK limit 10 chars), `eb:3966c4/c8` gender "M"/"F" (field ~1 full-width char wide),
-  `eb:3961c0` "◆Question %d" (◆ = SJIS 819F, not in `0x3330E8`, so NEWADV falls back to the 14-px advance).
+  `eb:3961c0` "◆Question %d" (◆ = SJIS 819F, not in `0x3330E8`, so NEWADV falls back to the 14-px advance),
+  `eb:3919b0` "Squad " / `eb:3919a8` "" (squad-name prefix/suffix, v0.6.1), `eb:3951b8` "Create Room" and `eb:39742c`
+  shortened storage-full message (inline copies, v0.6.2). All in `tools/eboot/eboot_overrides.json`.
 - Name entry limits [dis] (OSK setup `0x85B94`, limit -> OskData+0x30): pilot 10 (`0x23B3E0`), squad 10 (`0xA4828`),
   room 12 (`0x2273CC`), title 1 (`0xB3914/0xB3984`).
 
@@ -140,6 +142,29 @@ New code uses PC-relative branches only (no j/jal/lui-of-address), so it needs n
 - Related: `inst_skill.csv` column 0 (skill-name key) carries the same English as the EBOOT skill-name table
   `eb:390c7c..` (`translations/text_extra_ids.json`); `data/mission/*` numeric_battle id cells stay Japanese.
 
+## 4b. Digit tables and inline copies (v0.6.1 / v0.6.2) [dis+emu]
+- `0x201D90` expands message text: `$NN` string var, `%NN` int var (1-2 digits), `%%NN` var 100+NN, `%` + non-digit
+  = literal. `0x1FF5B4` int -> text: `sprintf("%d")`, then 2 bytes per digit from **`eb:393484`** (full-width 0-9,
+  20 B); negative -> `eb:393474` ("unknown(%d)").
+- `0x1C1BF8` / `0x1C2180` squad name: `sprintf("%s%s%s", *0x3BD474, u16 digits from **eb:391990**, *0x3BD470)`
+  (prefix "Squad ", suffix "").
+- Both digit tables had been translated to ASCII -> garbage numbers; now in keep_jp (90 ids total).
+  Check: `tools/eboot/numfmt_check.py EBOOT` emulates both paths, exit 1 on a wrong number.
+- Inline copies: `tools/eboot/inline_copy_check.py [EBOOT_en.BIN]` finds lwl/lwr/lbu/lhu runs at constant offsets from a
+  string address and block-copy loops (end pointer `addiu`), copy length L = highest byte read + 1; English must satisfy
+  `len+1 <= L` (`LOOP` copies: `len+1 <= len(JP)+1`). v0.6.2 hits: `eb:3951b8` copied 15 B at `0x22660C` into
+  `0x130DCA4` and `strcmp`ed at `0x227204`; `eb:39742c` copied as 103 B at `0x24B8A0` (0x60 loop + 7 tail). Others OK:
+  New Pilot 10/19, Restore Defaults 17/17, Squad Battle msg 30/31, Container Battle msg 34/35, None 5/5.
+  It needs the private string inventory; `build_version.sh` skips it in repo builds (the EBOOT is sha1-checked there).
+- Audits: `key_audit.py` (strcmp-family compares, CSV lookups `0x4949C/0x478EC/0x481E8/0x48160` + 45 wrappers, args
+  back-sliced to constant strings; char-indexed reads) and `key_audit_csv.py` (kept-JP compare constants vs built CSV
+  cells). Finding: `eb:392e5c` "Glemy & Ple Two" is `strcmp`ed (`0x1F7540`) with the locate CSV display-name cell
+  (`mo_3100_1_0`, `mg/mh_0500_1_5/6`): the two English strings must stay identical.
+- HOW TO categories: cursor `0x253940` state 2 is plain +-1 mod 8; the v0.6.1 "skip" was the Shop/Network label sprites
+  swapped in our tips.ark/tip_00 spec (fixed in v0.6.2).
+- Shop Skills Limit column alignment: list +0x1404 field +2 (1 right, 2 left, 3 centre; `0x8CD54`), init `0x240244` = 3.
+- `PROTECTED` (`eb:38e7a8`, table `0x3AFAD0`) is original English, drawn red by `0xB8CA0` for weapon id 0x476 (locked).
+
 ## 5. Images
 ### GIM - `tools/img/gimcodec.py`
 `MIG.00.1PSP`; blocks 2 root / 3 picture / 4 image / 5 palette / 0xFF info (u16 id, u16 0, u32 size, u32 next,
@@ -154,7 +179,9 @@ i32 w, h, pivot_x, pivot_y at +0x30, sprite id at +0x40. Keys per node: u32 60, 
 u16 0x14 + ints: [5] x, [6] y (top-left in layer), [7] colour/alpha, [11]/[12] scale %. **The sprite rect is scaled
 to the node's w x h**: widen TXOS and the node together.
 Edits: charamake.ark (Pilot Edit labels, Gender label x 197->184), p_menu.ark (pause), taisen_0.ark (VS), shop.ark,
-tips.ark (HOW TO categories), result_0.ark (results); all applied by `build_out.py` from `spec['arks']`.
+tips.ark (HOW TO categories; v0.6.2 Shop/Network sprite swap fixed), result_0.ark (results; v0.6 FUNDS EARNED aligned);
+restriction tags `menu/face/rest/rest_*` (v0.6: 106/109/112 MEISTER ONLY; JP "GM-only" means Gundam Meister; 001 CYBER-NEWTYPE;
+103/104/107/110/113 NT/CYBER-NT); all applied by `build_out.py` from `spec['arks']`.
 ### Rebuild
 `gen_spec.py` (+ `spec_r3.py`, `translations/title_cards.tsv`) -> spec JSON (wording, rects, styles: Roboto Condensed
 Bold / Italic Bold, Liberation Serif for the EXAM cut-in; ink sampled from the originals) -> `relabel.py` (clear modes
@@ -167,7 +194,7 @@ same size/format/dims/swizzle, palette bytes unchanged, decode == source PNG). A
 ## 6. Building from this repo
 ```
 pip install -r requirements.txt
-tools/repo/build_public.sh ULJS-00281.iso ULJS00281.BIN v0.5.1
+tools/repo/build_public.sh ULJS-00281.iso ULJS00281.BIN v0.6.2
 ```
 Steps: `tools/setup_vm.sh` (copy ISO to `~/w/base.iso`, MD5 check, decode fileset.dat -> `~/w/fs`, gundam.dat minus
 .at3 -> `~/w/gdall`) -> `tools/repo/restore_work.py` (inventories from your files, sha1-checked; EBOOT runs; font via
@@ -175,9 +202,10 @@ Steps: `tools/setup_vm.sh` (copy ISO to `~/w/base.iso`, MD5 check, decode filese
 `verify_images.py` -> `tools/build_version.sh` (insert CSV/FES with `--comma-alias 0x60`, gundam.dat crawls with
 `--quote-csv`, font, images, ISO with `--eboot`, CHD + verify). Typical: decode ~3 min, images ~1 min, ISO+CHD ~1 min.
 
-Verification done for this commit: built with `GAS_TL=<repo>` from scratch inputs; every staged CSV/FES file, the font
-and the EBOOT were byte-identical to the v0.5.1 build; 13 images differ by design (spec snapshot from the v0.6 polish,
-listed with `v0.5.1_sha1` in `images_expected.json`).
+Verification done for this commit: built with `GAS_TL=<repo>` from fresh inputs (empty `work/`): all 1,324 staged files
+are byte-identical to the maintainer's v0.6.2 stage and the ISO MD5 is `8f5326d596d57389f9dbc778ec25ea01` (= v0.6.2).
+The repo copy of `tools/img/howto/build.py` also decodes the originals that a page's `pre_patch` borrows (a fresh
+build otherwise failed tip01_04_00, which borrows from tip01_04_01).
 
 **Needs the private work tree** (not reproducible from the repo alone): `tools/text/merge.py`, `prepare_text.py`,
 `wrap.py` refits, `tools/eboot/build_eboot.py` (string build from the Japanese inventory + glossary),
@@ -188,17 +216,19 @@ public data with `tools/repo/export_from_work.py`.
 - v1.1 (an older partial fan patch) was used only as a reference; its '@' comma alias and 0.8x-squeezed ASCII were
   replaced by the VWF and backtick alias.
 - Quoting every CSV cell (v0.5) to get real commas/quotes: most CSVs are read raw, so quotes were printed (v0.5.1 fix).
+- Treating every EBOOT string as display text: some are lookup keys (v0.4/v0.5), digit tables indexed 2 bytes per digit
+  (v0.6.1) or sources of fixed-length inline copies (v0.6.2). Audit tools now cover all three.
 - Inventory filter that dropped strings containing bytes 0xA1-0xDF (meant for half-width kana) also dropped SJIS trail
   bytes -> 213 mission/pilot names missed until the v0.3 playtest.
 - Key scan over fileset.dat only missed gundam.dat-only `event.csv`.
 - Widening TXOS without the LAYO node -> squeezed labels (v0.1 Pilot Edit).
 - The HOW TO topic colour (black vs blue) is not a bug: `0x253DC4` -> `0x88260` bit test of save+0x2998 (read/unread).
 
-## 8. Known issues (v0.5.1)
+## 8. Known issues (v0.6.2)
 - PPSSPP only (decrypted, unsigned EBOOT).
-- Unseen in game: MISSION COMPLETE after a win, network screens, some shop tabs; results "FUNDS EARNED" label ~20 px
-  left of the other labels and the original TOTAL art partly under a divider.
-- Tuning portrait tag for 00 units read "GM ONLY" (JP: Gundam Meister only) - fixed in the v0.6 specs.
+- Unseen in game: MISSION COMPLETE after a win, network play, some shop tabs.
+- Open wording decisions: CD/BM vs Coord./Boosted tag abbreviations, preset pilot names shortened to the 10-char OSK
+  limit, BGM titles not checked against the official soundtrack.
 - 13-17 long official titles are 1-16 px wider than the widest Japanese title and may be slightly squeezed.
 - A small mark after some EXTRA mission titles (likely a status mark drawn by the list, not text) - unconfirmed.
 - Prologue 0079 narration wording not checked against the official dub.

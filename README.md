@@ -1,4 +1,4 @@
-# Mobile Suit Gundam: Assault Survive - English fan translation (v0.5.1)
+# Mobile Suit Gundam: Assault Survive - English fan translation (v0.6.2)
 
 An English translation for the Japanese PSP game **Kidou Senshi Gundam: Assault Survive** (game ID **ULJS-00281**),
 built from your own copy of the game.
@@ -10,8 +10,8 @@ in the git-ignored `orig/` and `work/` folders.
 
 | | |
 |---|---|
-| Status | v0.5.1 - internal test build, **PPSSPP only** (uses the decrypted EBOOT); playable from Pilot Edit through missions, results, shop, VS setup and HOW TO |
-| Text | 10,184 CSV/script strings (711 CSV files, 182 mission scripts), 2,357 EBOOT strings (menus, mission and pilot names), 32 prologue/epilogue crawl cells |
+| Status | v0.6.2 - internal test build, **PPSSPP only** (uses the decrypted EBOOT); playable from Pilot Edit through missions, results, shop, VS setup and HOW TO |
+| Text | 10,184 CSV/script strings (711 CSV files, 182 mission scripts), 2,356 EBOOT strings (menus, mission and pilot names), 32 prologue/epilogue crawl cells |
 | Images | 334 redrawn UI images/layouts (title cards, menus, stamps, banners) + 95 HOW TO pages, all rebuilt from your own textures |
 | Engine | proportional font (VWF) in the system text renderer, word-space fixes, string relocation into a new ELF segment |
 
@@ -35,20 +35,17 @@ in the git-ignored `orig/` and `work/` folders.
 ## Building
 
 ```
-tools/repo/build_public.sh /path/to/ULJS-00281.iso /path/to/ULJS00281.BIN v0.5.1
+tools/repo/build_public.sh /path/to/ULJS-00281.iso /path/to/ULJS00281.BIN v0.6.2
 ```
 This decodes the game into `~/w`, rebuilds the inventories from your files (every Japanese string is checked against the
 hash stored with its translation), applies the EBOOT patch runs, rebuilds the VWF font from your font, draws the English
 images onto your textures, checks every result against `patches/images_expected.json`, and writes
-`~/w/out/GAS_en_v0.5.1.iso` and `.chd`. Load either in PPSSPP. It will not run on a real PSP (the EBOOT is not re-signed).
+`~/w/out/GAS_en_v0.6.2.iso` and `.chd`. Load either in PPSSPP. It will not run on a real PSP (the EBOOT is not re-signed).
 
 ### What the repo build reproduces (honest status)
-- **Text, EBOOT and font: byte-identical to the maintainer's v0.5.1 build** (verified: every staged CSV/FES file,
-  the font and the EBOOT match).
-- **Images: 13 of 429 differ from v0.5.1 on purpose.** The image specs in `tools/img/` were snapshotted while the v0.6
-  polish was in progress (restriction tags "NT/CYBER-NT ONLY", HOW TO Versus page names, results layout). Those entries
-  carry `v0.5.1_sha1` and a note in `patches/images_expected.json`; the ISO you build is therefore v0.5.1 text + these
-  13 newer images (maintainer test ISO MD5 `18db53180b9c6e3250d6a19c6a96e24d`).
+- **The whole ISO is byte-identical to the maintainer's v0.6.2 build** (ISO MD5 `8f5326d596d57389f9dbc778ec25ea01`):
+  verified by building from this repo with fresh inputs and comparing every staged file and the final ISO.
+- The CHD is made from that ISO by `tools/build/chd/iso2chd.py` and verified against it (`chdverify.py`).
 - **Editing the translation needs the private working tree.** The repo build inserts the final, already wrapped English.
   Re-running the translation pipeline itself (merge, refit, wrap, EBOOT string build, glossary build, title-card
   generation) needs the maintainer's `work/` data, which holds the Japanese inventories, agent batch outputs, the
@@ -63,7 +60,7 @@ images onto your textures, checks every result against `patches/images_expected.
 | `translations/text_csv.json`, `text_fes.json`, `text_gd.json` | final English per record id (`csv:<file>:<line>:<col>`, `fes:<file>:<pool offset>`, `gd:csv:...`), with `h` = SHA-1 of the original cp932 bytes |
 | `translations/text_extra_ids.json` | record ids that are lookup-key cells (skill-name keys) and their hashes |
 | `translations/eboot_strings.json` | EBOOT English per string id (`eb:<VA>`), with hash and in-place/relocated (informational; the build uses the patch) |
-| `translations/eboot_keep_jp.json` | the 88 EBOOT strings that must stay Japanese (CSV lookup keys) |
+| `translations/eboot_keep_jp.json` | the 90 EBOOT strings that must stay Japanese (CSV lookup keys, full-width digit tables) |
 | `translations/glossary.csv` | names and terms: `jp_sha1` -> English, short form, category, era, confidence |
 | `translations/title_cards.tsv`, `howto_text.json` | English of the mission title cards and HOW TO pages (Japanese as hashes) |
 | `patches/eboot_en.json` | EBOOT byte runs `{file_off, orig_sha1, new_hex}` + appended segment; no original bytes |

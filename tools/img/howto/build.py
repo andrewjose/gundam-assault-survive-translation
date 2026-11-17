@@ -77,6 +77,7 @@ def main():
             pg = spec['page']
             if only and pg not in only: continue
             src_png = decode_orig(pg)
+            for pp in spec.get('pre_patch', []): decode_orig(pp[0])   # source page of a borrowed patch
             try:
                 out, rep, nch = render.render_page(spec, src_png)
             except Exception as e:

@@ -11,9 +11,9 @@ CJK = re.compile('[\u3000-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff00-\u
 def sha1(b): return hashlib.sha1(b).hexdigest()
 def hj(s): return sha1(s.encode('cp932'))
 def J(p): return json.load(open(os.path.join(W, p), encoding='utf-8'))
-def dump(obj, p):
+def dump(obj, p, sort=True):
     p = os.path.join(R, p); os.makedirs(os.path.dirname(p), exist_ok=True)
-    json.dump(obj, open(p, 'w', encoding='utf-8'), ensure_ascii=True, indent=0); print('wrote', p, len(obj))
+    json.dump(obj, open(p, 'w', encoding='utf-8'), ensure_ascii=True, indent=0, sort_keys=sort); print('wrote', p, len(obj))
 def noj(s): return '' if s is None or CJK.search(str(s)) else s
 # ---- CSV/FES text (exactly what tools/build_version.sh step 1 inserts) ----
 inv = {r['id']: r for r in J('tl/strings_v0.json')}
@@ -25,13 +25,13 @@ out = {}
 for rid, en in w.items():
     if rid not in inv or not en: continue
     r = inv[rid]; assert not CJK.search(en), rid
-    out[rid] = {'h': hj(r['jp']), 'en': en}
+    out[rid] = {'en': en, 'h': hj(r['jp'])}
 extra_ids = sorted(r['id'] for r in J('tl/strings_extra.json'))
-dump({k: v for k, v in out.items() if k.startswith('csv:')}, 'translations/text_csv.json'); dump({k: v for k, v in out.items() if not k.startswith('csv:')}, 'translations/text_fes.json'); dump({i: hj(inv[i]['jp']) for i in extra_ids}, 'translations/text_extra_ids.json')
+dump({k: v for k, v in out.items() if k.startswith('csv:')}, 'translations/text_csv.json', sort=False); dump({k: v for k, v in out.items() if not k.startswith('csv:')}, 'translations/text_fes.json', sort=False); dump({i: hj(inv[i]['jp']) for i in extra_ids}, 'translations/text_extra_ids.json')
 # ---- gundam.dat-only text (event.csv crawls; build step 1b, --quote-csv) ----
 gi = {r['id']: r for r in J('tl/strings_gd.json')}
-dump({rid: {'h': hj(gi[rid]['jp']), 'en': en} for rid, en in J('tl/tr_gd_wrapped.json').items() if rid in gi and en},
-     'translations/text_gd.json')
+dump({rid: {'en': en, 'h': hj(gi[rid]['jp'])} for rid, en in J('tl/tr_gd_wrapped.json').items() if rid in gi and en},
+     'translations/text_gd.json', sort=False)
 # ---- EBOOT strings (informational: the EBOOT is built from patches/eboot_en.json) ----
 ebi = {r['id']: r for r in J('tl/eboot_strings.json')}; ebi.update({r['id']: r for r in J('tl/eboot_strings_extra.json')})
 rep = J('eboot/EBOOT_en.BIN.report.json')

@@ -79,6 +79,10 @@
 "h": "a3cf75cd938f06586ef35e84e843b9514fa755c7",
 "reason": "CSV lookup key: must stay Japanese"
 },
+"eb:391990": {
+"h": "8baf097800ea17b73a74570749aac1337f9a129d",
+"reason": "CSV lookup key: must stay Japanese"
+},
 "eb:392e88": {
 "h": "71130eccd4feda642b1b545610409d91aa7a20a2",
 "reason": "CSV lookup key: must stay Japanese"
@@ -253,6 +257,10 @@
 },
 "eb:393038": {
 "h": "d51f75f59ba979cef464492adfa3939661486454",
+"reason": "CSV lookup key: must stay Japanese"
+},
+"eb:393484": {
+"h": "8baf097800ea17b73a74570749aac1337f9a129d",
 "reason": "CSV lookup key: must stay Japanese"
 },
 "eb:39603c": {
