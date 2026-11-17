@@ -1,0 +1,28 @@
+# ---- game data and everything derived from it: never commit (build it from your own copy) ----
+orig/
+work/
+out/
+*.iso
+*.ISO
+*.chd
+*.cso
+*.bin
+*.BIN
+*.elf
+*.prx
+*.gim
+*.ark
+*.fnt
+*.dat
+*.idx
+*.at3
+*.gfp
+*.gmo
+*.png
+*.part
+_relout/
+# local
+scripts/scrub_private.txt
+__pycache__/
+*.pyc
+.venv/

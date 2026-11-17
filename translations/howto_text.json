@@ -1,0 +1,4580 @@
+[
+{
+"en": "Pilots gain experience and grow stronger with every sortie. That's why it's important to choose carefully from the start and gather squad members you can stay with for the long haul.",
+"h": "sha1:0a0709b147e52204e550759e8f452c2cf1526a51",
+"page": "tip00_00_00",
+"region": "check"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip00_00_00",
+"region": "name"
+},
+{
+"en": "First off, I'm Noel Anderson, and I'll be explaining how pilots are created and what types there are. Nice to meet you!",
+"h": "sha1:711b7344059e60f6b66ce1b4714aea8261b1adee",
+"page": "tip00_00_00",
+"region": "p1"
+},
+{
+"en": "On the battlefield, the basic unit is a three-pilot squad, so your main pilot, your alter ego, always fights alongside two partners.",
+"h": "sha1:4e1a57968de0660382a928dca3698ecd9b777934",
+"page": "tip00_00_00",
+"region": "p2"
+},
+{
+"en": "I hope you meet some good partners.",
+"h": "sha1:8ccfe22fa0fd93502dc0fa972d54fce0c5ac83dd",
+"page": "tip00_00_00",
+"region": "p3"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_00_00",
+"region": "tab"
+},
+{
+"en": "About Pilots",
+"h": "sha1:44f893c41221d5528ba4a918b9d43f7e0a858c54",
+"page": "tip00_00_00",
+"region": "title"
+},
+{
+"en": "At the start, two test pilots are assigned in addition to your main pilot. If you'd rather choose your own partners, create new pilots.",
+"h": "sha1:7a32194acfef910ebbf1b50c4a3227d8c0899807",
+"page": "tip00_01_00",
+"region": "check"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip00_01_00",
+"region": "name"
+},
+{
+"en": "Now, let me explain how to create pilots. You've most likely created your main pilot before coming here, so I'll just briefly go over creating other pilots.\n\nTo create a new pilot, select [[edit]]. In [[edit]], you can create new characters or overwrite existing ones.",
+"h": "sha1:b49a66028becf500fe87aa2a13b535b19ce2f3f7",
+"page": "tip00_01_00",
+"region": "p1"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_01_00",
+"region": "tab"
+},
+{
+"en": "Creating a Pilot",
+"h": "sha1:fbb38fcda86602ef4f9370c420529901f49a63f0",
+"page": "tip00_01_00",
+"region": "title"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip00_01_01",
+"region": "name"
+},
+{
+"en": "There are two ways to create a pilot. One is to customize everything from name to aptitudes, just as you did with your main pilot.",
+"h": "sha1:7daae51cf2447768a0d35c5015c954433280d6e5",
+"page": "tip00_01_01",
+"region": "p1"
+},
+{
+"en": "The other is automatic generation. It's a handy feature that creates a pilot for you, but which pilot you get is completely random, and you can't choose their stats or skills either.",
+"h": "sha1:eaf72516709173d57bc857515903e3788cbadaca",
+"page": "tip00_01_01",
+"region": "p2"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_01_01",
+"region": "tab"
+},
+{
+"en": "Creating a Pilot",
+"h": "sha1:fbb38fcda86602ef4f9370c420529901f49a63f0",
+"page": "tip00_01_01",
+"region": "title"
+},
+{
+"en": "Custom pilots are the pilots you create yourself. Their starting stats are low, but the more often they go into battle, the more their rank, stats and skills grow.",
+"h": "sha1:c1dd744861b82a158679915d374f65e16c532ab2",
+"page": "tip00_02_00",
+"region": "custom"
+},
+{
+"en": "Guest pilots are pilots who become available as you progress through the game. Some guest pilots have extremely high stats right from the start, but unlike custom pilots, they come with various restrictions on their use.",
+"h": "sha1:dbab6ef175c620d42f3b5ff520dd8e0f01ebfa09",
+"page": "tip00_02_00",
+"region": "guest"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip00_02_00",
+"region": "name"
+},
+{
+"en": "There are two kinds of pilots you can use:\ncustom pilots and guest pilots.",
+"h": "sha1:951775135fb5831fce404ae86f2100f72c708321",
+"page": "tip00_02_00",
+"region": "p1"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_02_00",
+"region": "tab"
+},
+{
+"en": "Custom and Guest Pilots",
+"h": "sha1:784c65949ab4428d5e52bee6a541e8b641c580f3",
+"page": "tip00_02_00",
+"region": "title"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip00_02_01",
+"region": "name"
+},
+{
+"en": "Guest pilots have restrictions like these:",
+"h": "sha1:c3abcf2e129e880e9aef83674fe6a1b13122e3c2",
+"page": "tip00_02_01",
+"region": "p1"
+},
+{
+"en": "Their rank does not go up.",
+"h": "sha1:439199b5700f8b066b18c6b977c1c7a0e1aab1f6",
+"page": "tip00_02_01",
+"region": "r1"
+},
+{
+"en": "Their skills cannot be changed.",
+"h": "sha1:6281234668bff9ec5fad04e910bb4f7fd15af8c9",
+"page": "tip00_02_01",
+"region": "r2"
+},
+{
+"en": "Only usable in their own faction until conditions are met.",
+"h": "sha1:8c00f2348a8c3cf72fb4e86f510cdc5c7ffdab13",
+"page": "tip00_02_01",
+"region": "r3"
+},
+{
+"en": "Their stats don't go up until certain conditions are met.",
+"h": "sha1:25ed69a71b71474506dd3830633505af74ef39ba",
+"page": "tip00_02_01",
+"region": "r4"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_02_01",
+"region": "tab"
+},
+{
+"en": "Custom and Guest Pilots",
+"h": "sha1:784c65949ab4428d5e52bee6a541e8b641c580f3",
+"page": "tip00_02_01",
+"region": "title"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip00_02_02",
+"region": "name"
+},
+{
+"en": "Guest pilots also come with a variety of skills from the start, but these can't be shared with custom pilots. Skills for custom pilots have to be bought separately at the Shop.\n\nThat's all on custom pilots and guest pilots.",
+"h": "sha1:d6e1574b9dfb038cd4cd05bd45481c22ae73c1ff",
+"page": "tip00_02_02",
+"region": "p1"
+},
+{
+"en": "So what exactly are skills?\nSecond Lieutenant Hebner will explain them in detail.",
+"h": "sha1:887f05007ad2edf25c7f6b3bb51866a6e36e47a9",
+"page": "tip00_02_02",
+"region": "p2"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_02_02",
+"region": "tab"
+},
+{
+"en": "Custom and Guest Pilots",
+"h": "sha1:784c65949ab4428d5e52bee6a541e8b641c580f3",
+"page": "tip00_02_02",
+"region": "title"
+},
+{
+"en": "Each pilot can have two [[auto]] skills and one [[special]] skill.",
+"h": "sha1:a71b7a86f86fe4fdf8a5ddcd938598a1bb338dd0",
+"page": "tip00_03_00",
+"region": "check"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip00_03_00",
+"region": "name"
+},
+{
+"en": "I'm Charlotte Hebner, and I'll be explaining skills. Skills are\nan important element that broadens your options in combat.",
+"h": "sha1:65c0259551813dd34a0d3140b2666d29a8aa1072",
+"page": "tip00_03_00",
+"region": "p1"
+},
+{
+"en": "There are two kinds of skills: [[auto]] and [[special]].\n\n[[auto]] skills have effects that are always active. [[special]] skills, on the other hand, activate when your unit's durability runs low; some take effect for an instant, while others last for a set time.",
+"h": "sha1:d5569bbabdfd6a1f505eca485a4a52dbc8bbf5d3",
+"page": "tip00_03_00",
+"region": "p2"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_03_00",
+"region": "tab"
+},
+{
+"en": "About Pilot Skills",
+"h": "sha1:40d7e4eaebfb2ac1092a7bedeb04850a388d0f74",
+"page": "tip00_03_00",
+"region": "title"
+},
+{
+"en": "Skill levels are also tracked per pilot. If one pilot raises a skill to Lv5 and another pilot equips it, the level doesn't carry over.",
+"h": "sha1:f3e80ce5cba4a502faa21fccaa523edc96a0e544",
+"page": "tip00_03_01",
+"region": "check"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip00_03_01",
+"region": "name"
+},
+{
+"en": "Skills have levels, and each one maxes out at Lv5. Skill levels rise as you keep using them, so if you have a favorite skill, make a point of equipping it when you sortie.",
+"h": "sha1:1d4a724fd5bf7ea885b9b81f7432c0223eee952c",
+"page": "tip00_03_01",
+"region": "p1"
+},
+{
+"en": "Try to choose skills efficiently, matching them to your pilot's stats and the performance of the unit they fly.",
+"h": "sha1:c35e870f6e9e5ce4d77d97f87ef4da5d5c09c3ae",
+"page": "tip00_03_01",
+"region": "p3"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_03_01",
+"region": "tab"
+},
+{
+"en": "About Pilot Skills",
+"h": "sha1:40d7e4eaebfb2ac1092a7bedeb04850a388d0f74",
+"page": "tip00_03_01",
+"region": "title"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip00_04_00",
+"region": "name"
+},
+{
+"en": "[[auto]] skills come in two kinds: innate skills and optional skills.",
+"h": "sha1:692aa0c3b9dff5e18f90f567794f4278a7d690dd",
+"page": "tip00_04_00",
+"region": "p1"
+},
+{
+"en": "Innate skills are abilities only certain pilots have, coming from talent they were born with or from power gained through special treatment. An innate skill takes up one skill slot and can't be removed, but it's a high-spec skill that more than makes up for it.",
+"h": "sha1:af4f2b5e3131b2d92e5b94d8476322ef5de7642b",
+"page": "tip00_04_00",
+"region": "p2"
+},
+{
+"en": "Optional skills, on the other hand, can be learned by anyone. Pilots without an innate skill can have two optional skills.",
+"h": "sha1:fab16331d686b7b16218db29be9bc5085fa64823",
+"page": "tip00_04_00",
+"region": "p3"
+},
+{
+"en": "Now, let's take a look at some actual skills.",
+"h": "sha1:7e04e3154c264ef9483f0fd8885a26465e14d60e",
+"page": "tip00_04_00",
+"region": "p4"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_04_00",
+"region": "tab"
+},
+{
+"en": "About [[tauto]] Skills",
+"h": "sha1:1523cf0858dedb3a92c2b8d5f42c220729cf10a8",
+"page": "tip00_04_00",
+"region": "title"
+},
+{
+"en": "Pilots with greater piloting skill than normal. They can fly NT/Cyber-Newtype-only units, which are considered hard to handle.",
+"h": "sha1:5e5cb559a8bf63519739e33d660e501921d445da",
+"page": "tip00_04_01",
+"region": "b1"
+},
+{
+"en": "Artificially created NTs. They have high piloting skill and can fly NT/Cyber-Newtype-only units, but drugs and psychological conditioning make their power highly unstable.",
+"h": "sha1:d52aeac6a048f391e215da2890a924d302a345d2",
+"page": "tip00_04_01",
+"region": "b2"
+},
+{
+"en": "Pilots with heightened abilities from genetic manipulation before birth. They can fly CD/BM-only units.",
+"h": "sha1:92d5637a1610d73ade5347e773e8522c28be7d12",
+"page": "tip00_04_01",
+"region": "b3"
+},
+{
+"en": "Like Cyber-Newtypes, Boosted Men gained high abilities through human experimentation. They can fly CD/BM-only units, but their power is also unstable due to the side effects of drugs.",
+"h": "sha1:63a2462da666be722453aaae911a6c14c5f220e6",
+"page": "tip00_04_01",
+"region": "b4"
+},
+{
+"en": "Innate Skills",
+"h": "sha1:c4a2344d83500332473010329a651f019cc452f0",
+"page": "tip00_04_01",
+"region": "label"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip00_04_01",
+"region": "name"
+},
+{
+"en": "NT (Newtype)",
+"h": "sha1:12536dede790e9eeca8f9055966b281642ea72a9",
+"page": "tip00_04_01",
+"region": "t1"
+},
+{
+"en": "Cyber-Newtype",
+"h": "sha1:48254974d7d11716b0473d31c971bac477926eef",
+"page": "tip00_04_01",
+"region": "t2"
+},
+{
+"en": "CD (Coordinator)",
+"h": "sha1:409fa7d0a25e8494e632d22271ff28668592df1d",
+"page": "tip00_04_01",
+"region": "t3"
+},
+{
+"en": "BM (Boosted Man)",
+"h": "sha1:4ef59cf7bb7cba5acaad95def6cacf55d1b700fb",
+"page": "tip00_04_01",
+"region": "t4"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_04_01",
+"region": "tab"
+},
+{
+"en": "About [[tauto]] Skills",
+"h": "sha1:1523cf0858dedb3a92c2b8d5f42c220729cf10a8",
+"page": "tip00_04_01",
+"region": "title"
+},
+{
+"en": "Pilots qualified to fly the Gundams equipped with original GN Drives.",
+"h": "sha1:c5c54df0f33053d786f585746bfe3d54391e4fb3",
+"page": "tip00_04_02",
+"region": "b1"
+},
+{
+"en": "Pilots with this skill transcend the NT, CD, GM and other categories, and can fly any unit.",
+"h": "sha1:664c0638a12301abb5cc5a447f51f402a400cea7",
+"page": "tip00_04_02",
+"region": "b2"
+},
+{
+"en": "Innate Skills",
+"h": "sha1:c4a2344d83500332473010329a651f019cc452f0",
+"page": "tip00_04_02",
+"region": "label"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip00_04_02",
+"region": "name"
+},
+{
+"en": "Pilots who fit none of the above are called Oldtypes, Naturals and so on. They have high starting stats, but grow more slowly in exchange. They can also fly EXAM-equipped units, which NTs and Cyber-Newtypes can't.",
+"h": "sha1:92a2f5b025abd5deac036ea06271aa44266c0bfb",
+"page": "tip00_04_02",
+"region": "p3"
+},
+{
+"en": "GM (Gundam Meister)",
+"h": "sha1:241338c29e9d0bb2f7739f694a191710406372a3",
+"page": "tip00_04_02",
+"region": "t1"
+},
+{
+"en": "Divine Skill",
+"h": "sha1:4113587f5373a2fb59cd8fa08a2e947afd77acc7",
+"page": "tip00_04_02",
+"region": "t2"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_04_02",
+"region": "tab"
+},
+{
+"en": "About [[tauto]] Skills",
+"h": "sha1:1523cf0858dedb3a92c2b8d5f42c220729cf10a8",
+"page": "tip00_04_02",
+"region": "title"
+},
+{
+"en": "Optional Skills",
+"h": "sha1:ffa162b5dccf0a6529aedf072f6f048ca310c592",
+"page": "tip00_04_03",
+"region": "label"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip00_04_03",
+"region": "name"
+},
+{
+"en": "There are 23 [[auto]] skills in all that you can equip and swap freely.\n\nTheir effects vary: some reduce SP gauge consumption, others raise the damage you deal to certain enemies, and so on.",
+"h": "sha1:b04dabe0b8ad25053e97e07bf181e96f24ebd2ba",
+"page": "tip00_04_03",
+"region": "p1"
+},
+{
+"en": "Try out lots of combinations, and be sure to find the set of skills that suits your fighting style.",
+"h": "sha1:524325fde92bb4a372efe2a3b7db06f3617c0f47",
+"page": "tip00_04_03",
+"region": "p2"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_04_03",
+"region": "tab"
+},
+{
+"en": "About [[tauto]] Skills",
+"h": "sha1:1523cf0858dedb3a92c2b8d5f42c220729cf10a8",
+"page": "tip00_04_03",
+"region": "title"
+},
+{
+"en": "Also, a [[special]] skill can activate only once per sortie.",
+"h": "sha1:0eed24752ef660e97357dbb37dc938dca5f2ea67",
+"page": "tip00_05_00",
+"region": "check"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip00_05_00",
+"region": "name"
+},
+{
+"en": "Special skills activate automatically when your unit's HP drops. There are five activation thresholds for remaining HP: 99%, 50%, 30%, 20% and 10%.\n\nSpecial skills that activate at lower HP certainly promise stronger effects. But if the enemy shoots you down before the skill can trigger, it's all for nothing. Weigh your own piloting skill against what each skill does, and put your skills to effective use.",
+"h": "sha1:9e9f572b2e3d6043bf3a84548bedb00576cd05dc",
+"page": "tip00_05_00",
+"region": "p1"
+},
+{
+"en": "PILOTS",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip00_05_00",
+"region": "tab"
+},
+{
+"en": "About [[tspecial]] Skills",
+"h": "sha1:21cd20a450a1b9444918bf5ff3aeaa83e4828f4a",
+"page": "tip00_05_00",
+"region": "title"
+},
+{
+"en": "However, the capture doesn't count unless the mission succeeds. That's the one thing to watch out for.",
+"h": "sha1:05ff3e07b4604126d19d5b57fdd62f187cb58a25",
+"page": "tip00_06_00",
+"region": "check"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip00_06_00",
+"region": "name"
+},
+{
+"en": "When you lock on to an enemy, have you ever seen [[cap]] displayed under its HP bar? Units showing this mark can be captured... in other words, you can take them for yourself.\n\nCapturing is very simple. When you find a unit marked [[cap]], just shoot it down as usual.",
+"h": "sha1:121d4855a5d52b8a74ca807c30940eab852042d6",
+"page": "tip00_06_00",
+"region": "p1"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip00_06_00",
+"region": "tab"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip00_06_01",
+"region": "name"
+},
+{
+"en": "Frankly, whether [[cap]] appears is down to luck. The more powerful the unit, the lower the chance it will be marked [[cap]].",
+"h": "sha1:600e6cfa697b646e42f0b0d6feb9918f07fd0aab",
+"page": "tip00_06_01",
+"region": "p1"
+},
+{
+"en": "Captured units also go on sale in the Shop after the mission. I'm sorry we can't just hand them over for free, but for the pilots' safety, we can't supply them until they've been properly serviced. You'll have to pay for the refit, but please don't be mad at us!",
+"h": "sha1:547af33d7a838a52d04db3ac3861b2a0dc811d4a",
+"page": "tip00_06_01",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip00_06_01",
+"region": "tab"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_00_00",
+"region": "name"
+},
+{
+"en": "I'll be the one explaining MS and MA.",
+"h": "sha1:4a49c79ee259cfd9d2cc61e9c1b5c0a8945cd9c5",
+"page": "tip01_00_00",
+"region": "p1"
+},
+{
+"en": "The units you can pilot come in two types: MS (mobile suits) and MA (mobile armors). MS are mainly humanoid units that walk on two legs. While MS emphasize versatility on the battlefield, MA specialize in particular roles, such as high firepower or handling special terrain. As a result, MA are generally larger than MS, and almost none of them are humanoid.\n\nMS and MA mainly differ in how they fight, as follows.",
+"h": "sha1:21e2d1b40a85f0686a0dfb7692831f18203ab1dd",
+"page": "tip01_00_00",
+"region": "p2"
+},
+{
+"en": "About MS and MA",
+"h": "sha1:15dd15d1b1dfe97739eb66eb7fc95bb9bcf15f7e",
+"page": "tip01_00_00",
+"region": "title"
+},
+{
+"en": "Their massive size gives them excellent defense and firepower, but in exchange they can't move nimbly and are ill-suited to cramped battlefields. They also can't carry containers.",
+"h": "sha1:cefb02da090a99b8258c9a6ef0aae4e91994588e",
+"page": "tip01_00_01",
+"region": "ma"
+},
+{
+"en": "MA (Mobile Armors)",
+"h": "sha1:59972c8fb2e53081d792977686854e86badff52b",
+"page": "tip01_00_01",
+"region": "ma_h"
+},
+{
+"en": "MS are agile and excel at fast-paced combat, switching between melee and shooting. Being smaller than MA, they can also fight effectively from behind obstacles. Some can also transform into an MA form.",
+"h": "sha1:4e1ec27760484c016d61225852069132ffb9053c",
+"page": "tip01_00_01",
+"region": "ms"
+},
+{
+"en": "MS (Mobile Suits)",
+"h": "sha1:d2820890c2e9dea7885a3bd75a98203f3dc34447",
+"page": "tip01_00_01",
+"region": "ms_h"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_00_01",
+"region": "name"
+},
+{
+"en": "About MS and MA",
+"h": "sha1:15dd15d1b1dfe97739eb66eb7fc95bb9bcf15f7e",
+"page": "tip01_00_01",
+"region": "title"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_01_00",
+"region": "name"
+},
+{
+"en": "MS and MA come in sizes from S to LL. A unit's size limits which parts it can be fitted with and which battlefields it can sortie to.",
+"h": "sha1:6d34b382fee4108f4fd7fc2b613df67c125fb26e",
+"page": "tip01_01_00",
+"region": "p1"
+},
+{
+"en": "A unit can only be fitted with parts of its own size or smaller.\n\nLL-size units can't sortie on some cramped maps, such as indoor ones.",
+"h": "sha1:f2325317577e15a9d8b8d2c0eaaa20c6ad845fd3",
+"page": "tip01_01_00",
+"region": "p2"
+},
+{
+"en": "About Unit Size",
+"h": "sha1:5fea652fdecc8826b15ffef8774b37e4abc063eb",
+"page": "tip01_01_00",
+"region": "title"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_02_00",
+"region": "name"
+},
+{
+"en": "Now for the sortie limits other than size. There are two kinds: terrain limits and pilot limits.",
+"h": "sha1:d37be4e154f79e3e2d30dd00d7579c4c7f077c0d",
+"page": "tip01_02_00",
+"region": "p1"
+},
+{
+"en": "Let's look at each one in detail.",
+"h": "sha1:d8cfd8072642f6c281fcabdd27c71cd73a1fca4b",
+"page": "tip01_02_00",
+"region": "p2"
+},
+{
+"en": "Pilot limits restrict which units a pilot can fly, based on their traits.",
+"h": "sha1:13935f62fe442f90213c5d8be79fd86cf71bd623",
+"page": "tip01_02_00",
+"region": "pilot"
+},
+{
+"en": "Terrain limits restrict which terrain a unit can sortie on.",
+"h": "sha1:d0a1a8b7b1bd392431e367a7cd584a474a23a50b",
+"page": "tip01_02_00",
+"region": "terrain"
+},
+{
+"en": "About Sortie Limits",
+"h": "sha1:6006ff8c2f708f162e610d9a826b62c110b89eb0",
+"page": "tip01_02_00",
+"region": "title"
+},
+{
+"en": "Ground Only",
+"h": "sha1:e227e451455c2b88c9f3ec308efcf832fd63cec6",
+"page": "tip01_02_01",
+"region": "k0"
+},
+{
+"en": "Space Only",
+"h": "sha1:95b2f6bcf9db9982ad1b5c0b444f0f6576c5ba60",
+"page": "tip01_02_01",
+"region": "k1"
+},
+{
+"en": "Water Only",
+"h": "sha1:7741cdd4dfda44e480af8e50f2a63438e3740252",
+"page": "tip01_02_01",
+"region": "k2"
+},
+{
+"en": "Amphibious",
+"h": "sha1:a9e5c9e843bd6fd8746fe1a4e7b5b8901a744a5c",
+"page": "tip01_02_01",
+"region": "k3"
+},
+{
+"en": "Desert Type",
+"h": "sha1:18f3857b154a734dec4f2d55faa8dbe8767d6339",
+"page": "tip01_02_01",
+"region": "k4"
+},
+{
+"en": "Cold Districts",
+"h": "sha1:60b1cfec90890fba8cf6929a1cbddd0cb77b6814",
+"page": "tip01_02_01",
+"region": "k5"
+},
+{
+"en": "Terrain Limits",
+"h": "sha1:9f6a27928c2843e6c792d94de598b5ac0ecba72c",
+"page": "tip01_02_01",
+"region": "label"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_02_01",
+"region": "name"
+},
+{
+"en": "Other units can sortie underwater too,\nbut they move at only 90% of normal speed.",
+"h": "sha1:dc34d38603ec34f123b4b9e95d1b011e46268768",
+"page": "tip01_02_01",
+"region": "note"
+},
+{
+"en": "About Sortie Limits",
+"h": "sha1:6006ff8c2f708f162e610d9a826b62c110b89eb0",
+"page": "tip01_02_01",
+"region": "title"
+},
+{
+"en": "Can sortie on the ground and underwater, but not in space.",
+"h": "sha1:37cf4b7638aa447b3d235fca8065871a17c03a65",
+"page": "tip01_02_01",
+"region": "v0"
+},
+{
+"en": "Can sortie only in space.",
+"h": "sha1:0445bff8f37775b2bb004bb7bf81ba8bf3f3c5a6",
+"page": "tip01_02_01",
+"region": "v1"
+},
+{
+"en": "Can sortie only underwater. Movement speed is 140%.",
+"h": "sha1:7b8a7baa7af3e65479e0875a24372a9040b70169",
+"page": "tip01_02_01",
+"region": "v2"
+},
+{
+"en": "Can sortie on the ground and underwater.\nMovement speed underwater is 140%.",
+"h": "sha1:73ccda60b2bd3d9acaab35edccd62b169b8d25cf",
+"page": "tip01_02_01",
+"region": "v3"
+},
+{
+"en": "Movement speed in deserts is 140%.",
+"h": "sha1:4df2108733635b3dcf7230384e6eabe8093a8bc8",
+"page": "tip01_02_01",
+"region": "v4"
+},
+{
+"en": "Movement speed in cold regions is 140%.",
+"h": "sha1:7b74dde8bf21fb01fa2816385369c6ed70f2156b",
+"page": "tip01_02_01",
+"region": "v5"
+},
+{
+"en": "No NT/Cyber-NT",
+"h": "sha1:4e1ecd427cab05b440c37bbef566d5afada20d66",
+"page": "tip01_02_02",
+"region": "k0"
+},
+{
+"en": "NT/Cyber-NT Only",
+"h": "sha1:b05be16e503adf3dbba2e75707a9a2bf2c9adfc1",
+"page": "tip01_02_02",
+"region": "k1"
+},
+{
+"en": "CD/BM Only",
+"h": "sha1:60ca3ac0d80b511bfb9d4902bc760213b71689d1",
+"page": "tip01_02_02",
+"region": "k2"
+},
+{
+"en": "Meister Only",
+"h": "sha1:84284b4d7d041c77cddc393df6dce308c68e6d66",
+"page": "tip01_02_02",
+"region": "k3"
+},
+{
+"en": "Pilot Limits",
+"h": "sha1:56228fdf41ea5f9a8f8a1e49a9ed93f97825a69e",
+"page": "tip01_02_02",
+"region": "label"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_02_02",
+"region": "name"
+},
+{
+"en": "Sortie limits are lifted once certain conditions are met, but size limits are never lifted. The effects on unit performance underwater, in deserts and so on also stay the same.",
+"h": "sha1:bd7ca4d6f8fab4dc3fd489365176f8ce8ca49e82",
+"page": "tip01_02_02",
+"region": "note"
+},
+{
+"en": "About Sortie Limits",
+"h": "sha1:6006ff8c2f708f162e610d9a826b62c110b89eb0",
+"page": "tip01_02_02",
+"region": "title"
+},
+{
+"en": "Can't be flown by Newtypes or Cyber-Newtypes.",
+"h": "sha1:2726f0f3c81172c499a1a8f716e7fbd4a1082245",
+"page": "tip01_02_02",
+"region": "v0"
+},
+{
+"en": "Only Newtypes and Cyber-Newtypes can fly these.",
+"h": "sha1:eb63c98a83d0bf37cfe45f0e244a4c6c7fae80dd",
+"page": "tip01_02_02",
+"region": "v1"
+},
+{
+"en": "Only Coordinators and Boosted Men can fly these.",
+"h": "sha1:e1425a3b051a2883bd46e6f50d58c8f5f11e6918",
+"page": "tip01_02_02",
+"region": "v2"
+},
+{
+"en": "Only Gundam Meisters can fly these.",
+"h": "sha1:dc92f1df06718c3ded3fda74746d5a93caee1c33",
+"page": "tip01_02_02",
+"region": "v3"
+},
+{
+"en": "Each MS has its own fixed main weapon when transformed. You can also ram enemies as a melee attack.",
+"h": "sha1:173831258e29700e7b0b12bb4227c4cbb1ca6a36",
+"page": "tip01_03_00",
+"region": "check"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_03_00",
+"region": "name"
+},
+{
+"en": "Some MS can transform into a flight mode.\n\nTransforming gives you greater mobility than MS mode, so switching modes well lets you escape tight spots, ambush enemies and more.",
+"h": "sha1:c423b06b603d0d8ca3681fbcc797a856113bddf8",
+"page": "tip01_03_00",
+"region": "p1"
+},
+{
+"en": "About MS Transformation",
+"h": "sha1:ff7d1b8116770e532078dd42f07564e602c87b27",
+"page": "tip01_03_00",
+"region": "title"
+},
+{
+"en": "Beam shooting attacks have no effect on units equipped with an I-field. Physical shots are effective.",
+"h": "sha1:1e381ee33a56ee775eae4c88dc7c9af2f2218858",
+"page": "tip01_04_00",
+"region": "b1"
+},
+{
+"en": "Physical shooting attacks have no effect on units with PS armor. Beam attacks are effective.",
+"h": "sha1:b5cc20f8814c82fe03f7f90cb945deeb0bb3b4bc",
+"page": "tip01_04_00",
+"region": "b2"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_04_00",
+"region": "name"
+},
+{
+"en": "Some units have special capabilities.\nLet's take a closer look at what they are.",
+"h": "sha1:70e66559e26b0526e3a19cae557d40d18a6c61bc",
+"page": "tip01_04_00",
+"region": "p1"
+},
+{
+"en": "I-fields and PS armor have an energy gauge, which you can drain by hitting an I-field with beam shots or PS armor with physical shots. Once the gauge hits 0, attacks that had no effect until then will work.",
+"h": "sha1:7a793423218de8ad506493b3fabe465261745bc6",
+"page": "tip01_04_00",
+"region": "p2"
+},
+{
+"en": "IF (I-field)",
+"h": "sha1:5f2160480a684ef6a4b7953c14c9b0c42efbe94e",
+"page": "tip01_04_00",
+"region": "t1"
+},
+{
+"en": "PS (Phase Shift) Armor",
+"h": "sha1:c261a08ce9e6070d0dbe077d947d07a1e6bb2697",
+"page": "tip01_04_00",
+"region": "t2"
+},
+{
+"en": "MS Special Effects",
+"h": "sha1:ff7d1b8116770e532078dd42f07564e602c87b27",
+"page": "tip01_04_00",
+"region": "title"
+},
+{
+"en": "Gauge",
+"h": "sha1:eaf59e5c3bbebcab1dcfb2309b6ea59a62ce0c66",
+"page": "tip01_04_01",
+"region": "g1"
+},
+{
+"en": "Gauge",
+"h": "sha1:eaf59e5c3bbebcab1dcfb2309b6ea59a62ce0c66",
+"page": "tip01_04_01",
+"region": "g2"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_04_01",
+"region": "name"
+},
+{
+"en": "I-fields and PS armor recover if they go a while without being hit.",
+"h": "sha1:120b6d894a37fcc4ab23cf2f166c9be9dbd725e4",
+"page": "tip01_04_01",
+"region": "p1"
+},
+{
+"en": "The standard approach is to fight I-fields with physical shots and PS armor with beams. But if you have no choice except an attack type that gets deflected, be careful not to let up on your attack.",
+"h": "sha1:1b42f649352aabe54ccd39a04e13cf798bd33a3f",
+"page": "tip01_04_01",
+"region": "p2"
+},
+{
+"en": "MS Special Effects",
+"h": "sha1:8d684025b0177fefdd2551f6fc52dee69c07fd4b",
+"page": "tip01_04_01",
+"region": "title"
+},
+{
+"en": "Units with a stealth function enter stealth mode if they make no attacks other than melee for a set time. While stealthed, they don't show up on radar and are harder to lock on to.",
+"h": "sha1:ce69b1fd2bb60271cd4bb885a2accad4f3c3cdd6",
+"page": "tip01_04_02",
+"region": "b1"
+},
+{
+"en": "Nullifies physical attacks.",
+"h": "sha1:ee646242eef6e18924f679356c99c5e995fcde64",
+"page": "tip01_04_02",
+"region": "b2"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_04_02",
+"region": "name"
+},
+{
+"en": "There are many other capabilities that give you an edge in battle.\n\nYou can also fit I-fields and PS armor with parts. The good ones do come at a price, though... Check how much G you have.",
+"h": "sha1:ec7e183e1c998f095eb6093f79c251b54292d72d",
+"page": "tip01_04_02",
+"region": "p1"
+},
+{
+"en": "Stealth",
+"h": "sha1:6c29b9c071341e96ddfc12b63835b15d34589505",
+"page": "tip01_04_02",
+"region": "t1"
+},
+{
+"en": "Freezyerd",
+"h": "sha1:264cf22c606ce9a294b859dc05283d662288a226",
+"page": "tip01_04_02",
+"region": "t2"
+},
+{
+"en": "MS Special Effects",
+"h": "sha1:8d684025b0177fefdd2551f6fc52dee69c07fd4b",
+"page": "tip01_04_02",
+"region": "title"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip01_05_00",
+"region": "name"
+},
+{
+"en": "I'm Ellen Rochefil, and I'll be explaining SFS!",
+"h": "sha1:026b5d9d7f8d96e8dd301b86b577429d4cdcd086",
+"page": "tip01_05_00",
+"region": "p1"
+},
+{
+"en": "An SFS is a support craft that assists an MS with movement and attacks. There are two kinds: flight type and turret type. Flight-type SFS stand out for their high mobility and wide range of attacks. On top of your own unit's shooting attacks, you can use the SFS's own shooting and charge attacks, so you can strike from the air without losing any firepower. Turret-type SFS lack that mobility, but can fire powerful artillery shots instead.\n\nMobility or destructive power... it's a tough call!",
+"h": "sha1:6c9527e03023d5a3db7bfeaefbed510c7788d009",
+"page": "tip01_05_00",
+"region": "p2"
+},
+{
+"en": "SFS (Sub-Flight Systems)",
+"h": "sha1:b7ffe7319f06421e3429db0454ccdc4045c89ede",
+"page": "tip01_05_00",
+"region": "title"
+},
+{
+"en": "Board",
+"h": "sha1:9180d41d0ae46738ec83bed6f16a31facab40b21",
+"page": "tip01_05_01",
+"region": "k1"
+},
+{
+"en": "Boost",
+"h": "sha1:1580a79480b2a86fc081e3c7f032e79e0b6f2fe1",
+"page": "tip01_05_01",
+"region": "k2"
+},
+{
+"en": "Down",
+"h": "sha1:36485c37a31ef371bf2e028365ff8c599090d406",
+"page": "tip01_05_01",
+"region": "k3"
+},
+{
+"en": "Turn",
+"h": "sha1:3cf60ab3353e9ce0b1286e52087db5402a6f326e",
+"page": "tip01_05_01",
+"region": "k4"
+},
+{
+"en": "Up",
+"h": "sha1:5681ddcd7d161835d24fcdc4578b6ba8925715b4",
+"page": "tip01_05_01",
+"region": "k5"
+},
+{
+"en": "Face Lock-On Target",
+"h": "sha1:d5130de0a5d8e4227e555f3b3f21f1c14f651758",
+"page": "tip01_05_01",
+"region": "k6"
+},
+{
+"en": "Leave SFS",
+"h": "sha1:0fd570aa7afa1552a215376c03fff782c7ee52e9",
+"page": "tip01_05_01",
+"region": "k7"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip01_05_01",
+"region": "name"
+},
+{
+"en": "Let's get right into how to use an SFS.",
+"h": "sha1:75a2c07e788cf7fc154d519b8d473f4c5f957aa1",
+"page": "tip01_05_01",
+"region": "p1"
+},
+{
+"en": "Flight-Type SFS Controls",
+"h": "sha1:2dd8d46015203a4a6dd835cf4cd5a9e30da24004",
+"page": "tip01_05_01",
+"region": "sec"
+},
+{
+"en": "SFS (Sub-Flight Systems)",
+"h": "sha1:b7ffe7319f06421e3429db0454ccdc4045c89ede",
+"page": "tip01_05_01",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip01_05_01",
+"region": "typea"
+},
+{
+"en": "Lock on and approach. Once aboard, you advance automatically.",
+"h": "sha1:1ba4aa9120465ebcd9333b4986b3a1628b59f5fe",
+"page": "tip01_05_01",
+"region": "v1"
+},
+{
+"en": "Button",
+"h": "sha1:ad905be0f23e45021df49238ec15d5454c396029",
+"page": "tip01_05_01",
+"region": "v2"
+},
+{
+"en": "D-pad Up",
+"h": "sha1:4f97810a09519652123c60f0c47db693b7cb78bf",
+"page": "tip01_05_01",
+"region": "v3"
+},
+{
+"en": "D-pad Left/Right",
+"h": "sha1:902d852450b57054becfa94f8a2e26711ec538d7",
+"page": "tip01_05_01",
+"region": "v4"
+},
+{
+"en": "D-pad Down",
+"h": "sha1:f034b4136d87be6f0d0e2fb351ecd05aea062165",
+"page": "tip01_05_01",
+"region": "v5"
+},
+{
+"en": "[[L]] Button while locked on",
+"h": "sha1:d195040a3f21bf68724ee7a76e039b6f2b0b3fad",
+"page": "tip01_05_01",
+"region": "v6"
+},
+{
+"en": "[[x]] Button + [[sq]] Button",
+"h": "sha1:1b2b395afe7b06b56071422dd829ced71c3e10e3",
+"page": "tip01_05_01",
+"region": "v7"
+},
+{
+"en": "Button",
+"h": "sha1:ad905be0f23e45021df49238ec15d5454c396029",
+"page": "tip01_05_02",
+"region": "b1"
+},
+{
+"en": "Button",
+"h": "sha1:ad905be0f23e45021df49238ec15d5454c396029",
+"page": "tip01_05_02",
+"region": "b2"
+},
+{
+"en": "Button",
+"h": "sha1:ad905be0f23e45021df49238ec15d5454c396029",
+"page": "tip01_05_02",
+"region": "b3"
+},
+{
+"en": "While on a flight-type SFS, you can switch main weapons as usual.",
+"h": "sha1:6654740af3728322a2272bfaa3022c6cbef71f35",
+"page": "tip01_05_02",
+"region": "check"
+},
+{
+"en": "Use MS Main Weapon",
+"h": "sha1:f4b4c185dd955b22ed48ef453b328cc66984f697",
+"page": "tip01_05_02",
+"region": "k1"
+},
+{
+"en": "SFS Charge Attack",
+"h": "sha1:640a8c58203f9c0f8d0a118a07cb429845ac2fbf",
+"page": "tip01_05_02",
+"region": "k2"
+},
+{
+"en": "Use SFS-Mounted Weapon",
+"h": "sha1:33ea206de8ed551546548bb915a8d532cacba853",
+"page": "tip01_05_02",
+"region": "k3"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip01_05_02",
+"region": "name"
+},
+{
+"en": "Flight-Type SFS Attacks",
+"h": "sha1:2f5059fbca8063763908f0f84ddf0c92debe3b7d",
+"page": "tip01_05_02",
+"region": "sec"
+},
+{
+"en": "SFS (Sub-Flight Systems)",
+"h": "sha1:b7ffe7319f06421e3429db0454ccdc4045c89ede",
+"page": "tip01_05_02",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip01_05_02",
+"region": "typea"
+},
+{
+"en": "Button",
+"h": "sha1:ad905be0f23e45021df49238ec15d5454c396029",
+"page": "tip01_05_03",
+"region": "b1"
+},
+{
+"en": "Button",
+"h": "sha1:ad905be0f23e45021df49238ec15d5454c396029",
+"page": "tip01_05_03",
+"region": "b2"
+},
+{
+"en": "Use SFS-Mounted Weapon",
+"h": "sha1:dc038a4cedb25ce10d5e9198e6158ac818a67eba",
+"page": "tip01_05_03",
+"region": "k1"
+},
+{
+"en": "SFS Charge Attack",
+"h": "sha1:640a8c58203f9c0f8d0a118a07cb429845ac2fbf",
+"page": "tip01_05_03",
+"region": "k2"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip01_05_03",
+"region": "name"
+},
+{
+"en": "Boarding and leaving work the same as with a flight-type SFS. Movement is the same as for an MS, and you can dash and jump too.",
+"h": "sha1:159e2334d137f36f6ce58b07c6abfa2955932688",
+"page": "tip01_05_03",
+"region": "p1"
+},
+{
+"en": "Turret-Type SFS Controls",
+"h": "sha1:ac04469141dbb2979b2d205ee1bfdbb3fdc02f92",
+"page": "tip01_05_03",
+"region": "sec1"
+},
+{
+"en": "Turret-Type SFS Attacks",
+"h": "sha1:49217a7cdf51d7523c89d74e5dfa93ce94505dd5",
+"page": "tip01_05_03",
+"region": "sec2"
+},
+{
+"en": "SFS (Sub-Flight Systems)",
+"h": "sha1:b7ffe7319f06421e3429db0454ccdc4045c89ede",
+"page": "tip01_05_03",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip01_05_03",
+"region": "typea"
+},
+{
+"en": "Gauge",
+"h": "sha1:eaf59e5c3bbebcab1dcfb2309b6ea59a62ce0c66",
+"page": "tip01_06_01",
+"region": "g1"
+},
+{
+"en": "Gauge",
+"h": "sha1:eaf59e5c3bbebcab1dcfb2309b6ea59a62ce0c66",
+"page": "tip01_06_01",
+"region": "g2"
+},
+{
+"en": "Female Soldier",
+"h": "sha1:2d831f96d9af2255da5f82cf547600a462c41eed",
+"page": "tip01_06_01",
+"region": "name"
+},
+{
+"en": "I-fields and PS armor recover if they go a while without being hit.",
+"h": "sha1:120b6d894a37fcc4ab23cf2f166c9be9dbd725e4",
+"page": "tip01_06_01",
+"region": "p1"
+},
+{
+"en": "The standard approach is to fight I-fields with physical shots and PS armor with beams. But if you have no choice except an attack type that gets deflected, I recommend attacking without a pause.",
+"h": "sha1:0f166a712b5660bf9875d624dd46a37d508dd384",
+"page": "tip01_06_01",
+"region": "p2"
+},
+{
+"en": "MS Special Effects",
+"h": "sha1:8d684025b0177fefdd2551f6fc52dee69c07fd4b",
+"page": "tip01_06_01",
+"region": "title"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_00_00",
+"region": "name"
+},
+{
+"en": "I'll explain how to prepare before a sortie, from organizing squads to servicing units. I'm Ann Freeberg, and I'll be your guide. Nice to meet you!",
+"h": "sha1:1704a82ee9edb8cee824a3104f736e506b64ca12",
+"page": "tip02_00_00",
+"region": "p1"
+},
+{
+"en": "To prepare for a sortie, you, as squad leader, will organize your squad. Besides assigning personnel and units, you can also tune each unit here.",
+"h": "sha1:2d836a4c47e022f436571df71d0e474e70bf7197",
+"page": "tip02_00_00",
+"region": "p2"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_00_00",
+"region": "tab"
+},
+{
+"en": "About Sortie Preparation",
+"h": "sha1:c3d8b5d0b517d2b5117c5818f5beead1e61e084c",
+"page": "tip02_00_00",
+"region": "title"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_01_00",
+"region": "name"
+},
+{
+"en": "Now let me explain \"G\", the points you need for tuning.",
+"h": "sha1:823609abbe86f315a3cf1513a8df897361f645b2",
+"page": "tip02_01_00",
+"region": "p1"
+},
+{
+"en": "\"G\" are the points you earn when a mission succeeds. You spend the G you save up on MS tuning and on shopping at the Shop.\n\nYou need G for just about everything, so don't waste it!",
+"h": "sha1:de4fb35d65c20506636e8969867b02ee65a852e6",
+"page": "tip02_01_00",
+"region": "p2"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_01_00",
+"region": "tab"
+},
+{
+"en": "About \"G\"",
+"h": "sha1:abdd14f7587c09ee028f96851aacaca3aa03d444",
+"page": "tip02_01_00",
+"region": "title"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_02_00",
+"region": "name"
+},
+{
+"en": "Press the [[tri]] button on the unit select screen to open that unit's tuning screen. Here you can upgrade the performance of units and weapons.",
+"h": "sha1:fefe68ba3865fe72c053d07fdfc5be6b19abdb50",
+"page": "tip02_02_00",
+"region": "p1"
+},
+{
+"en": "To upgrade, you spend G to get TP (Tune Points) and assign them to each stat. {k}Each TP costs 100G.{/} You can reassign TP as many times as you like, but be careful: once G has been turned into TP, it can't be turned back.",
+"h": "sha1:855482400d440c45c90ccbd1125f628e0006031a",
+"page": "tip02_02_00",
+"region": "p2"
+},
+{
+"en": "You can assign TP to the following stats.",
+"h": "sha1:31e98854e86a4c3743b0cc1631a22fa24c503def",
+"page": "tip02_02_00",
+"region": "p3"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_02_00",
+"region": "tab"
+},
+{
+"en": "Unit, SFS & Weapon Tuning",
+"h": "sha1:19dd96868f8a559c34dbcd701869de806dcd20c1",
+"page": "tip02_02_00",
+"region": "title"
+},
+{
+"en": "HP",
+"h": "sha1:5200bdfc01a139a753c6eb52ee1911cadd069dd9",
+"page": "tip02_02_01",
+"region": "k0"
+},
+{
+"en": "Physical Defense",
+"h": "sha1:b1e06c09051762f49525404aee4793c0e8c4acea",
+"page": "tip02_02_01",
+"region": "k1"
+},
+{
+"en": "Beam Defense",
+"h": "sha1:230d5c8a4c304154fa41512be959e402c6155ccc",
+"page": "tip02_02_01",
+"region": "k2"
+},
+{
+"en": "Mobility",
+"h": "sha1:1a77551fd2f9305f59c43f409726e619e8ba5476",
+"page": "tip02_02_01",
+"region": "k3"
+},
+{
+"en": "Thruster Output",
+"h": "sha1:2cb7e8d07782ddd0ef276634e76d3ee128d3bc80",
+"page": "tip02_02_01",
+"region": "k4"
+},
+{
+"en": "Thruster Speed",
+"h": "sha1:cb26f0286d860311a27769ea9cdaa6c20296b9cf",
+"page": "tip02_02_01",
+"region": "k5"
+},
+{
+"en": "Radar",
+"h": "sha1:b8c43ee434f2cbfb3661c32a12ad87e71960f0d7",
+"page": "tip02_02_01",
+"region": "k6"
+},
+{
+"en": "Balancer",
+"h": "sha1:54dc8264bb8cd63ff0b5cee40139dc49a38e03c0",
+"page": "tip02_02_01",
+"region": "k7"
+},
+{
+"en": "Turn Speed",
+"h": "sha1:c951f6c406069689cb9bc07627aba88f047f500d",
+"page": "tip02_02_01",
+"region": "k8"
+},
+{
+"en": "Unit",
+"h": "sha1:3c3ee42010a879529dff90ec141b423ba503d023",
+"page": "tip02_02_01",
+"region": "label"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_02_01",
+"region": "name"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_02_01",
+"region": "tab"
+},
+{
+"en": "Unit, SFS & Weapon Tuning",
+"h": "sha1:19dd96868f8a559c34dbcd701869de806dcd20c1",
+"page": "tip02_02_01",
+"region": "title"
+},
+{
+"en": "Drops when hit; the unit is destroyed at 0.",
+"h": "sha1:fa4ec3500fc8ac6c5339f7c2e13f47d24c3694b4",
+"page": "tip02_02_01",
+"region": "v0"
+},
+{
+"en": "Defense against physical weapons.",
+"h": "sha1:c6e4cea10efb98169f3be890056e715ce424b15f",
+"page": "tip02_02_01",
+"region": "v1"
+},
+{
+"en": "Defense against beam weapons.",
+"h": "sha1:1b8713429ec04e3452bf16db2ab15186bbdd8596",
+"page": "tip02_02_01",
+"region": "v2"
+},
+{
+"en": "Movement speed. Higher is faster.",
+"h": "sha1:2eccdef1ffb1c2cea434ad9538533ac750e6dfdd",
+"page": "tip02_02_01",
+"region": "v3"
+},
+{
+"en": "Higher values reduce thruster gauge consumption.",
+"h": "sha1:fe55c851a34a14a57e68aec0b9af70c9e2c7d6d0",
+"page": "tip02_02_01",
+"region": "v4"
+},
+{
+"en": "Higher values mean faster movement while using thrusters.",
+"h": "sha1:c6b037d624dbfbba0fd4e49b432a062e11b41ae6",
+"page": "tip02_02_01",
+"region": "v5"
+},
+{
+"en": "Higher values widen the radar's effective range.",
+"h": "sha1:e73396e20d461ce090df6c6cb47f482b2ff87172",
+"page": "tip02_02_01",
+"region": "v6"
+},
+{
+"en": "Higher values shorten the time it takes to recover\nyour stance after landing from a jump.",
+"h": "sha1:afaa7974c3baac05acffb82d62f79e32e4fe5e77",
+"page": "tip02_02_01",
+"region": "v7"
+},
+{
+"en": "Higher values make the unit turn faster.",
+"h": "sha1:c0a9ba649cc8a42205787050dd32493612dac264",
+"page": "tip02_02_01",
+"region": "v8"
+},
+{
+"en": "Power",
+"h": "sha1:49595862cd1fdeab046835b04443c8da64a56135",
+"page": "tip02_02_02",
+"region": "k0"
+},
+{
+"en": "Accuracy",
+"h": "sha1:9e59638e99aaa1cb94868856136fec7be81c96c2",
+"page": "tip02_02_02",
+"region": "k1"
+},
+{
+"en": "Rapid Fire",
+"h": "sha1:fbe90e46cf436a38d3d2551cebdfa6f77a43593d",
+"page": "tip02_02_02",
+"region": "k2"
+},
+{
+"en": "Velocity",
+"h": "sha1:75ec484d09fce897090892cafcddd9ed8380fc6c",
+"page": "tip02_02_02",
+"region": "k3"
+},
+{
+"en": "Reload",
+"h": "sha1:00db275c6102d393b9b690efb4e4b9238ec72ceb",
+"page": "tip02_02_02",
+"region": "k4"
+},
+{
+"en": "Ammo",
+"h": "sha1:a09fe24a9061617db551811fb704bb6f3bc2f94e",
+"page": "tip02_02_02",
+"region": "k5"
+},
+{
+"en": "Shield Durability",
+"h": "sha1:5aa062706682c0a76384a23611f17709309878f4",
+"page": "tip02_02_02",
+"region": "k6"
+},
+{
+"en": "Weapons",
+"h": "sha1:d6a275b81e78a032adf82797ebf6e503c39f2ea8",
+"page": "tip02_02_02",
+"region": "label"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_02_02",
+"region": "name"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_02_02",
+"region": "tab"
+},
+{
+"en": "Unit, SFS & Weapon Tuning",
+"h": "sha1:19dd96868f8a559c34dbcd701869de806dcd20c1",
+"page": "tip02_02_02",
+"region": "title"
+},
+{
+"en": "Higher values deal more damage.",
+"h": "sha1:51ba84d75997d1933c4c57887c0970189ebf9a3b",
+"page": "tip02_02_02",
+"region": "v0"
+},
+{
+"en": "Higher values improve accuracy.",
+"h": "sha1:974c3343dd5cedb422338e4384caf39cb11973a3",
+"page": "tip02_02_02",
+"region": "v1"
+},
+{
+"en": "Increases the number of consecutive shots.",
+"h": "sha1:05fc54e6cb4a9d403d51e51e89103b96ab5fd076",
+"page": "tip02_02_02",
+"region": "v2"
+},
+{
+"en": "Projectile speed. Higher is faster.",
+"h": "sha1:c9f5afe6359f4d084e68523d3a8b98809bf520b2",
+"page": "tip02_02_02",
+"region": "v3"
+},
+{
+"en": "Time to reload after running out of ammo.",
+"h": "sha1:b1e2c7ed0b5ba95c2162755549c942c79af15ba9",
+"page": "tip02_02_02",
+"region": "v4"
+},
+{
+"en": "Magazine size. Higher means more rounds.",
+"h": "sha1:9ab10c26181da241c70cca345e4646c095f1fcb9",
+"page": "tip02_02_02",
+"region": "v5"
+},
+{
+"en": "Drops when hit; the shield is destroyed at 0.",
+"h": "sha1:3ad734b85b46431f70ac4b9accc34113c801c7c5",
+"page": "tip02_02_02",
+"region": "v6"
+},
+{
+"en": "HP",
+"h": "sha1:5200bdfc01a139a753c6eb52ee1911cadd069dd9",
+"page": "tip02_02_03",
+"region": "k0"
+},
+{
+"en": "Physical Defense",
+"h": "sha1:b1e06c09051762f49525404aee4793c0e8c4acea",
+"page": "tip02_02_03",
+"region": "k1"
+},
+{
+"en": "Beam Defense",
+"h": "sha1:230d5c8a4c304154fa41512be959e402c6155ccc",
+"page": "tip02_02_03",
+"region": "k2"
+},
+{
+"en": "Mobility",
+"h": "sha1:1a77551fd2f9305f59c43f409726e619e8ba5476",
+"page": "tip02_02_03",
+"region": "k3"
+},
+{
+"en": "Thruster Output",
+"h": "sha1:2cb7e8d07782ddd0ef276634e76d3ee128d3bc80",
+"page": "tip02_02_03",
+"region": "k4"
+},
+{
+"en": "Thruster Speed",
+"h": "sha1:cb26f0286d860311a27769ea9cdaa6c20296b9cf",
+"page": "tip02_02_03",
+"region": "k5"
+},
+{
+"en": "Turn Speed",
+"h": "sha1:c951f6c406069689cb9bc07627aba88f047f500d",
+"page": "tip02_02_03",
+"region": "k6"
+},
+{
+"en": "Charge Power",
+"h": "sha1:1e1ce074bf17e85a3f38bbcd67502475135ee304",
+"page": "tip02_02_03",
+"region": "k7"
+},
+{
+"en": "Power",
+"h": "sha1:49595862cd1fdeab046835b04443c8da64a56135",
+"page": "tip02_02_03",
+"region": "k8"
+},
+{
+"en": "SFS",
+"h": "sha1:660f15b95ecdd8fafa9b903e9c7b2fbb3cb2a53a",
+"page": "tip02_02_03",
+"region": "label"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_02_03",
+"region": "name"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_02_03",
+"region": "tab"
+},
+{
+"en": "Unit, SFS & Weapon Tuning",
+"h": "sha1:19dd96868f8a559c34dbcd701869de806dcd20c1",
+"page": "tip02_02_03",
+"region": "title"
+},
+{
+"en": "Drops when hit; the SFS is destroyed at 0.",
+"h": "sha1:fa4ec3500fc8ac6c5339f7c2e13f47d24c3694b4",
+"page": "tip02_02_03",
+"region": "v0"
+},
+{
+"en": "Defense against physical weapons.",
+"h": "sha1:c6e4cea10efb98169f3be890056e715ce424b15f",
+"page": "tip02_02_03",
+"region": "v1"
+},
+{
+"en": "Defense against beam weapons.",
+"h": "sha1:1b8713429ec04e3452bf16db2ab15186bbdd8596",
+"page": "tip02_02_03",
+"region": "v2"
+},
+{
+"en": "Movement speed without thrusters. Higher is faster.",
+"h": "sha1:1e57ed187aa2f3911017a0124105c4a07e0d62cc",
+"page": "tip02_02_03",
+"region": "v3"
+},
+{
+"en": "Higher values reduce thruster gauge consumption.",
+"h": "sha1:fe55c851a34a14a57e68aec0b9af70c9e2c7d6d0",
+"page": "tip02_02_03",
+"region": "v4"
+},
+{
+"en": "Higher values mean faster movement while using thrusters.",
+"h": "sha1:c6b037d624dbfbba0fd4e49b432a062e11b41ae6",
+"page": "tip02_02_03",
+"region": "v5"
+},
+{
+"en": "Higher values mean faster turning.",
+"h": "sha1:7f7fa6cff4df5f471fdec6f22ba7a68430de2ee3",
+"page": "tip02_02_03",
+"region": "v6"
+},
+{
+"en": "Damage dealt to enemies by charge attacks.",
+"h": "sha1:ca1f76afb40a99b6c0b323d127c564e9f7d718d1",
+"page": "tip02_02_03",
+"region": "v7"
+},
+{
+"en": "Weapon attack power. Higher values deal more damage.",
+"h": "sha1:1f1308f51cc50032ebf3aede5c2de32d77fc6ee9",
+"page": "tip02_02_03",
+"region": "v8"
+},
+{
+"en": "Accuracy",
+"h": "sha1:9e59638e99aaa1cb94868856136fec7be81c96c2",
+"page": "tip02_02_04",
+"region": "k0"
+},
+{
+"en": "Velocity",
+"h": "sha1:75ec484d09fce897090892cafcddd9ed8380fc6c",
+"page": "tip02_02_04",
+"region": "k1"
+},
+{
+"en": "Reload",
+"h": "sha1:00db275c6102d393b9b690efb4e4b9238ec72ceb",
+"page": "tip02_02_04",
+"region": "k2"
+},
+{
+"en": "Ammo",
+"h": "sha1:a09fe24a9061617db551811fb704bb6f3bc2f94e",
+"page": "tip02_02_04",
+"region": "k3"
+},
+{
+"en": "SFS",
+"h": "sha1:660f15b95ecdd8fafa9b903e9c7b2fbb3cb2a53a",
+"page": "tip02_02_04",
+"region": "label"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_02_04",
+"region": "name"
+},
+{
+"en": "Until you're used to the battlefield, it may be wise to raise HP and defense so your unit won't go down right away when it takes hits.\n\nThere's also a limit to how much TP each unit can take. Build a well-rounded unit, or specialize in one area...? That's up to your judgment as squad leader. Good luck!",
+"h": "sha1:b386caba439174363ca17b71936b2bb9da07d723",
+"page": "tip02_02_04",
+"region": "note"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_02_04",
+"region": "tab"
+},
+{
+"en": "Unit, SFS & Weapon Tuning",
+"h": "sha1:19dd96868f8a559c34dbcd701869de806dcd20c1",
+"page": "tip02_02_04",
+"region": "title"
+},
+{
+"en": "Weapon accuracy. Higher values improve accuracy.",
+"h": "sha1:7f2221f0b50bf540aec33b59d0284d91404b7985",
+"page": "tip02_02_04",
+"region": "v0"
+},
+{
+"en": "Projectile speed. Higher is faster.",
+"h": "sha1:c9f5afe6359f4d084e68523d3a8b98809bf520b2",
+"page": "tip02_02_04",
+"region": "v1"
+},
+{
+"en": "Time to reload after running out of ammo.",
+"h": "sha1:b1e2c7ed0b5ba95c2162755549c942c79af15ba9",
+"page": "tip02_02_04",
+"region": "v2"
+},
+{
+"en": "Magazine size. Higher means more rounds.",
+"h": "sha1:9ab10c26181da241c70cca345e4646c095f1fcb9",
+"page": "tip02_02_04",
+"region": "v3"
+},
+{
+"en": "I hear certain conditions also let you detune units. You could deliberately lower a base stat, turn it into TP and power up other stats even more... Someday you'll be able to customize units exactly as you like.",
+"h": "sha1:afc659e2f176e5d11521edeec8920cad21493dc6",
+"page": "tip02_03_00",
+"region": "check"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_03_00",
+"region": "name"
+},
+{
+"en": "Apart from each unit's TP limit, every stat also has its own performance cap. But by spending three times the usual G, you can tune past that cap.\n\nThis is called Overspec. The overspec portion of the tuning bar is shown in red.",
+"h": "sha1:4b528f4444cf108a91d7fce162973d801e3b7c02",
+"page": "tip02_03_00",
+"region": "p1"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_03_00",
+"region": "tab"
+},
+{
+"en": "About Overspec",
+"h": "sha1:97fbfe6d612f123f41156ce1f10208f238e9e9a4",
+"page": "tip02_03_00",
+"region": "title"
+},
+{
+"en": "However, each unit can be fitted with only one part. A part also can't be fitted if it's larger than the unit's size.",
+"h": "sha1:d1eebd59a2affb5fa7ac68d1d2223afd2edc6bc8",
+"page": "tip02_04_00",
+"region": "check"
+},
+{
+"en": "Ann Freeberg",
+"h": "sha1:8527049c0ad2fea782ce81db921f4e59be14394e",
+"page": "tip02_04_00",
+"region": "name"
+},
+{
+"en": "Fitting parts to a unit adds new functions. There's a wide range of parts, from simple stat boosters to ones with special effects.",
+"h": "sha1:67e8f2696760a194f7afea24b070f2543956c467",
+"page": "tip02_04_00",
+"region": "p1"
+},
+{
+"en": "Rumor has it there's even a funny part whose performance goes up or down with every sortie. It's not practical, but... aren't you a little curious?",
+"h": "sha1:d018477f6b07a2906a93744501ad815779f72d81",
+"page": "tip02_04_00",
+"region": "p2"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_04_00",
+"region": "tab"
+},
+{
+"en": "Upgrading with Parts",
+"h": "sha1:52c270402a9d61c562538def037127c4adc9ea78",
+"page": "tip02_04_00",
+"region": "title"
+},
+{
+"en": "Pilots",
+"h": "sha1:b37df19ef8ff2e38ba9fca455cd5bdca75947f0c",
+"page": "tip02_05_00",
+"region": "btn"
+},
+{
+"en": "Skills are explained in detail in the Pilots section,",
+"h": "sha1:b9e2033bcf2f80b061b0d5c6b3cf842d38ccb372",
+"page": "tip02_05_00",
+"region": "g1"
+},
+{
+"en": "so be sure to take a look.",
+"h": "sha1:70b1eaef00f697c6c555d87c1c5a833cdd0af74f",
+"page": "tip02_05_00",
+"region": "g2"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip02_05_00",
+"region": "name"
+},
+{
+"en": "Since I covered pilots, I'll be explaining pilot customization too.",
+"h": "sha1:f8c64677f3fefc5476b9a75723039efb381c7768",
+"page": "tip02_05_00",
+"region": "p1"
+},
+{
+"en": "Press the [[tri]] button on the custom pilot select screen to open that pilot's customization screen. Here you can change their skills and title.",
+"h": "sha1:4d5bfcd88b4053d9b389240eed8e060a4080acbc",
+"page": "tip02_05_00",
+"region": "p2"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_05_00",
+"region": "tab"
+},
+{
+"en": "About Pilot Customization",
+"h": "sha1:cff0f35cc08fee54603a7b5c6c5a15e768e62fd4",
+"page": "tip02_05_00",
+"region": "title"
+},
+{
+"en": "You can buy words for titles at the Shop! Create a favorite title that's all your own.",
+"h": "sha1:fadf50e544e59e4918fce34a61ccb2102ba9d6a3",
+"page": "tip02_05_01",
+"region": "check"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip02_05_01",
+"region": "name"
+},
+{
+"en": "On the pilot customization screen, you can also give your pilot a title. Titles are made by freely combining three words. The title you create appears on the results screen in versus battles.",
+"h": "sha1:c3c2fa542a2c815a8a808f4818dd3decfdfbc575",
+"page": "tip02_05_01",
+"region": "p1"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_05_01",
+"region": "tab"
+},
+{
+"en": "About Pilot Customization",
+"h": "sha1:cff0f35cc08fee54603a7b5c6c5a15e768e62fd4",
+"page": "tip02_05_01",
+"region": "title"
+},
+{
+"en": "Select \"Save\" under Custom Squad at the top right of the formation screen to store your current squad.",
+"h": "sha1:71a2b4eab998f61d5aec79c7b3be7402acf7007d",
+"page": "tip02_06_00",
+"region": "check"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip02_06_00",
+"region": "name"
+},
+{
+"en": "When you sortie, you form a squad by choosing pilots and units, but reorganizing it into a ground squad, a space squad and so on to suit each situation gets tedious.\n\nThat's where the Custom Squad feature comes in handy.",
+"h": "sha1:7be8d8851b317984bf66e5b34201d73d1d85987c",
+"page": "tip02_06_00",
+"region": "p1"
+},
+{
+"en": "You can save up to 45 squads, so it's handy to build variations for each battlefield, such as space or underwater combat, and store them under easy-to-recognize names.",
+"h": "sha1:3ee3b03d329e03559603c011a21096614dbd876a",
+"page": "tip02_06_00",
+"region": "p2"
+},
+{
+"en": "SORTIE PREP",
+"h": "sha1:80840133cfbab8b9264cefd9b1fc770b1d031c50",
+"page": "tip02_06_00",
+"region": "tab"
+},
+{
+"en": "About Custom Squads",
+"h": "sha1:c223883a513fa4aba382b90b18c06236d5434f4b",
+"page": "tip02_06_00",
+"region": "title"
+},
+{
+"en": "Only a few Situations are open at first, but as you clear the Situations of each era, more and more become available.",
+"h": "sha1:f659bfd491710ef0ec335f8372761572eebb4aec",
+"page": "tip03_00_00",
+"region": "check"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip03_00_00",
+"region": "name"
+},
+{
+"en": "In Gundam Assault Survive, the missions you sortie on are called \"Situations.\" Many Situations contain several areas, and even within the same Situation, events can unfold in many different ways depending on what your squad does.",
+"h": "sha1:7e0d797a96f71a8d008ea18d32e15786cb2eb73d",
+"page": "tip03_00_00",
+"region": "p1"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_00_00",
+"region": "tab"
+},
+{
+"en": "About Situations",
+"h": "sha1:3f33f959237ec3ee86b123e96ac5d806d94e64d8",
+"page": "tip03_00_00",
+"region": "title"
+},
+{
+"en": "In Another Situations, only guest pilots can be used, and each Situation has a fixed squad lineup.",
+"h": "sha1:d8c9d186836b1963b3ae0bda4c5375f4ce1d4424",
+"page": "tip03_01_00",
+"region": "an"
+},
+{
+"en": "Noel Anderson",
+"h": "sha1:d462cc7b43538241cf2ac5032a096e55c8078f0f",
+"page": "tip03_01_00",
+"region": "name"
+},
+{
+"en": "Situations play out a little differently in the Universal Century (U.C.) than in SEED and 00 (Another).",
+"h": "sha1:de0d9811dd034d0e15a1d33b34ceabe5e0d8efb1",
+"page": "tip03_01_00",
+"region": "p1"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_01_00",
+"region": "tab"
+},
+{
+"en": "U.C. and Another",
+"h": "sha1:5d6a312c0cb8920e704d49c6f8914d97946111cb",
+"page": "tip03_01_00",
+"region": "title"
+},
+{
+"en": "In U.C. Situations, you basically play with custom pilots. As you progress, guest pilots become available too.",
+"h": "sha1:b72ae9a9f2dcb8166dae7e6f18fc79962a3ef784",
+"page": "tip03_01_00",
+"region": "uc"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip03_02_00",
+"region": "name"
+},
+{
+"en": "Next, I'll explain the features of the maps. It's worth knowing when carrying out missions, so please listen carefully.",
+"h": "sha1:8bc3fdccb61e8f8439b863e7c8cdd9d9625f3b17",
+"page": "tip03_02_00",
+"region": "p1"
+},
+{
+"en": "The missions you'll sortie on, Captain, come in all sizes. The larger the mission, the wider the battlefield. During a mission, you'll be moving back and forth between several areas.",
+"h": "sha1:c440b80f73653b9084c3fff2803525cc847cdf04",
+"page": "tip03_02_00",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_02_00",
+"region": "tab"
+},
+{
+"en": "About Maps and Movement",
+"h": "sha1:70f4015d946755c41f9fdd081e2b61ae93c91d52",
+"page": "tip03_02_00",
+"region": "title"
+},
+{
+"en": "Hold [[L]] and press [[R]]",
+"h": "sha1:49b76da7c0bc914d997f0b5c5f5f6e06d8a51192",
+"page": "tip03_02_01",
+"region": "bar"
+},
+{
+"en": "Area Exit Point",
+"h": "sha1:dca7f6952032bd0d4df2a1c257dac3f1c991326c",
+"page": "tip03_02_01",
+"region": "lbl"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip03_02_01",
+"region": "name"
+},
+{
+"en": "That's where Area Exit Points come in. To move between areas, lock on to one of these points and approach it to move to the next area. Locking on to an Area Exit Point works a little differently, though.",
+"h": "sha1:aa2bd9b813ac481455a0ff7bfb1882563a2e8a40",
+"page": "tip03_02_01",
+"region": "p1"
+},
+{
+"en": "That locks on to the Area Exit Point. It's a vital move for carrying out your missions, so don't forget it, okay?",
+"h": "sha1:509dc822f03c9dca2f9a3f74e0f6e8d430e4ea62",
+"page": "tip03_02_01",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_02_01",
+"region": "tab"
+},
+{
+"en": "About Maps and Movement",
+"h": "sha1:70f4015d946755c41f9fdd081e2b61ae93c91d52",
+"page": "tip03_02_01",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip03_02_01",
+"region": "typea"
+},
+{
+"en": "How are forces deployed in each area?\nAre any friendly units in trouble...?",
+"h": "sha1:4414b241036db74d9994d1b05db5939ac7bac297",
+"page": "tip03_03_00",
+"region": "band"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip03_03_00",
+"region": "name"
+},
+{
+"en": "In large missions, it's not unusual for fighting to break out in several areas at once. What matters most then is \"keeping a clear picture of the battle.\"",
+"h": "sha1:b9a8823d7c8c2ec1fd08c5c0d27cf9782b08749f",
+"page": "tip03_03_00",
+"region": "p1"
+},
+{
+"en": "It's no exaggeration to say that reading the flow of battle and judging exactly what you should be doing right now is what leads a mission to success.\n\nComplete a mission with the right moves and you can expect a bonus reward, too. Good luck, Captain!",
+"h": "sha1:ba096c86f7f0a67839107209562a3e2212134f3f",
+"page": "tip03_03_00",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_03_00",
+"region": "tab"
+},
+{
+"en": "An Ever-Changing Battle",
+"h": "sha1:583c535a15feb1341835b40814a79ce0b8880482",
+"page": "tip03_03_00",
+"region": "title"
+},
+{
+"en": "Attack Targets are what you should destroy first in a mission.",
+"h": "sha1:b055eb2c1d4e23037e01255a9a51a0bcd5b2d154",
+"page": "tip03_04_00",
+"region": "atk"
+},
+{
+"en": "Defense Targets, in contrast, are what you should protect first.",
+"h": "sha1:1be98ceb727e6300f0a868d947b74a881fe66a5c",
+"page": "tip03_04_00",
+"region": "def"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip03_04_00",
+"region": "name"
+},
+{
+"en": "Some missions set Attack Targets and Defense Targets.",
+"h": "sha1:65a5dd27f6e69fd0b8885cd59ffbdac0330bc780",
+"page": "tip03_04_00",
+"region": "p1"
+},
+{
+"en": "If some Defense Targets are destroyed, the mission fails on the spot. Don't get so caught up chasing enemies that you suddenly find your Defense Target about to fall! Keep a close eye on its HP.",
+"h": "sha1:f61f3f24eea591912e3b6f3a22ed8e278979a2cb",
+"page": "tip03_04_00",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_04_00",
+"region": "tab"
+},
+{
+"en": "Attack and Defense Targets",
+"h": "sha1:b3a5b72b91d023ed47db8828d40409521071ede3",
+"page": "tip03_04_00",
+"region": "title"
+},
+{
+"en": "Supply Point",
+"h": "sha1:bbbf99bf6705293dfbc0b3c9c090602d7f7710df",
+"page": "tip03_05_00",
+"region": "lbl"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip03_05_00",
+"region": "name"
+},
+{
+"en": "In most battles, a friendly supply unit sorties with you. Depending on the battlefield, it may be stationed at a battleship, a command HQ and so on. They wait behind the front line and are reliable allies who quickly repair damaged units.",
+"h": "sha1:5a64f39dbf5b54baa2a67b77c1cddbed3c5e32cd",
+"page": "tip03_05_00",
+"region": "p1"
+},
+{
+"en": "When locked on, supply points show",
+"h": "sha1:233938d36425f8db077a8def0e256fa8402ca7a9",
+"page": "tip03_05_00",
+"region": "p2a"
+},
+{
+"en": "as this mark.",
+"h": "sha1:07110060f7a083025c3a03af8f47afd02d2cd59e",
+"page": "tip03_05_00",
+"region": "p2b"
+},
+{
+"en": "To get a damaged MS repaired, just lock on to a supply point and approach it.",
+"h": "sha1:e411ecd27e157da91a6e5a8ce12aa1a61951ad6d",
+"page": "tip03_05_00",
+"region": "p3"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_05_00",
+"region": "tab"
+},
+{
+"en": "Supply Points",
+"h": "sha1:bbbf99bf6705293dfbc0b3c9c090602d7f7710df",
+"page": "tip03_05_00",
+"region": "title"
+},
+{
+"en": "However, the capture doesn't count unless the mission succeeds. That's the one thing to watch out for.",
+"h": "sha1:05ff3e07b4604126d19d5b57fdd62f187cb58a25",
+"page": "tip03_06_00",
+"region": "check"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip03_06_00",
+"region": "name"
+},
+{
+"en": "When you lock on to an enemy, have you ever seen [[cap]] displayed under its HP bar? Units showing this mark can be captured... in other words, you can take them for yourself.\n\nCapturing is very simple. When you find a unit marked [[cap]], just shoot it down as usual.",
+"h": "sha1:121d4855a5d52b8a74ca807c30940eab852042d6",
+"page": "tip03_06_00",
+"region": "p1"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_06_00",
+"region": "tab"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip03_06_01",
+"region": "name"
+},
+{
+"en": "Frankly, whether [[cap]] appears is down to luck. The more powerful the unit, the lower the chance it will be marked [[cap]].",
+"h": "sha1:600e6cfa697b646e42f0b0d6feb9918f07fd0aab",
+"page": "tip03_06_01",
+"region": "p1"
+},
+{
+"en": "Captured units also go on sale in the Shop after the mission. I'm sorry we can't just hand them over for free, but for the pilots' safety, we can't supply them until they've been properly serviced. You'll have to pay for the refit, but please don't be mad at us!",
+"h": "sha1:547af33d7a838a52d04db3ac3861b2a0dc811d4a",
+"page": "tip03_06_01",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_06_01",
+"region": "tab"
+},
+{
+"en": "Time",
+"h": "sha1:e03dc363e493708c261882443e1765f67f534c73",
+"page": "tip03_07_00",
+"region": "i0"
+},
+{
+"en": "Full Map",
+"h": "sha1:d8f69a84dcf642408d751930ff11321186711d81",
+"page": "tip03_07_00",
+"region": "i1"
+},
+{
+"en": "Weapons",
+"h": "sha1:d6a275b81e78a032adf82797ebf6e503c39f2ea8",
+"page": "tip03_07_00",
+"region": "i2"
+},
+{
+"en": "Thruster Gauge",
+"h": "sha1:24fc28a4f67597fb03585ecae48b3452058be9c8",
+"page": "tip03_07_00",
+"region": "i3"
+},
+{
+"en": "Target HP Gauge",
+"h": "sha1:a688607fcc0bb577ee5ffc2e79bc5de40d3856c7",
+"page": "tip03_07_00",
+"region": "i4"
+},
+{
+"en": "Radar",
+"h": "sha1:65844d20f8647b16e8281ac971f2287b8bbd8e9e",
+"page": "tip03_07_00",
+"region": "i5"
+},
+{
+"en": "HP/SP Gauge",
+"h": "sha1:fb1e40eb986649d504e233379f7c0f3f17eafec6",
+"page": "tip03_07_00",
+"region": "i6"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_07_00",
+"region": "name"
+},
+{
+"en": "Do you understand how Situations work now?\nNext, I'll explain the indicators shown during battle.",
+"h": "sha1:b9a23738e779f3544192f7ae00d38fdb6b6c8575",
+"page": "tip03_07_00",
+"region": "p1"
+},
+{
+"en": "First, take a look at this screen.",
+"h": "sha1:9f1c2ac395e35d969c80998bf61b6a78d737d877",
+"page": "tip03_07_00",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_07_00",
+"region": "tab"
+},
+{
+"en": "About the Battle Display",
+"h": "sha1:52a6a458c3e93cefe75aa86b71645d83c134796e",
+"page": "tip03_07_00",
+"region": "title"
+},
+{
+"en": "The mission's time limit. If you don't meet the clear conditions in time, the mission fails.",
+"h": "sha1:d0283d5642497db599d6a00ba769af0f0afc2985",
+"page": "tip03_07_01",
+"region": "b1"
+},
+{
+"en": "A map showing how the areas connect and how the battle stands. The yellow and red dots at the top left of each area show how many allies and enemies are there.",
+"h": "sha1:bfaaed7b2a078d8179f7c868f76f84508b1985ed",
+"page": "tip03_07_01",
+"region": "b2"
+},
+{
+"en": "Weapon status: weapon name, ammo left, shield durability and so on. There are three types of weapons:\nB (BEAM): beam weapons.\nS (SOLID): physical weapons.\nBS (BEAM & SOLID): weapons with both beam and physical traits.",
+"h": "sha1:b21236bd3e0624214568002e50103d86e988c7c4",
+"page": "tip03_07_01",
+"region": "b3"
+},
+{
+"en": "Time",
+"h": "sha1:e03dc363e493708c261882443e1765f67f534c73",
+"page": "tip03_07_01",
+"region": "k1"
+},
+{
+"en": "Full Map",
+"h": "sha1:d8f69a84dcf642408d751930ff11321186711d81",
+"page": "tip03_07_01",
+"region": "k2"
+},
+{
+"en": "Weapons",
+"h": "sha1:d6a275b81e78a032adf82797ebf6e503c39f2ea8",
+"page": "tip03_07_01",
+"region": "k3"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_07_01",
+"region": "name"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_07_01",
+"region": "tab"
+},
+{
+"en": "About the Battle Display",
+"h": "sha1:52a6a458c3e93cefe75aa86b71645d83c134796e",
+"page": "tip03_07_01",
+"region": "title"
+},
+{
+"en": "Shows how much thruster power is used.",
+"h": "sha1:2f13a8d0ba058f4fee4ab73697766c0052e73944",
+"page": "tip03_07_02",
+"region": "b4"
+},
+{
+"en": "Shows the HP left on Attack and Defense Targets: red gauges are Attack Targets, green ones are Defense Targets.",
+"h": "sha1:65dc91933eeb47c1f170d40387fc35b5376960d5",
+"page": "tip03_07_02",
+"region": "b5"
+},
+{
+"en": "Radar showing your surroundings: [[tri]] is you, [[cy]] wingmen, [[rd]] enemies, [[yl]] area exits and [[s]] supply points. MA, battleships and so on have their own markers.",
+"h": "sha1:375377657b872a26949e91abb34bb18295a5fc9a",
+"page": "tip03_07_02",
+"region": "b6"
+},
+{
+"en": "Your gauge is in the center, your partners' are on the left and right. Units with an I-field or PS armor show its remaining gauge under the HP gauge.",
+"h": "sha1:61a0d68318e3c1856a18563732aeaba666d4823b",
+"page": "tip03_07_02",
+"region": "b7"
+},
+{
+"en": "Thruster Gauge",
+"h": "sha1:24fc28a4f67597fb03585ecae48b3452058be9c8",
+"page": "tip03_07_02",
+"region": "k4"
+},
+{
+"en": "Target HP Gauge",
+"h": "sha1:a688607fcc0bb577ee5ffc2e79bc5de40d3856c7",
+"page": "tip03_07_02",
+"region": "k5"
+},
+{
+"en": "Radar",
+"h": "sha1:65844d20f8647b16e8281ac971f2287b8bbd8e9e",
+"page": "tip03_07_02",
+"region": "k6"
+},
+{
+"en": "HP/SP Gauge",
+"h": "sha1:fb1e40eb986649d504e233379f7c0f3f17eafec6",
+"page": "tip03_07_02",
+"region": "k7"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_07_02",
+"region": "name"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_07_02",
+"region": "tab"
+},
+{
+"en": "About the Battle Display",
+"h": "sha1:52a6a458c3e93cefe75aa86b71645d83c134796e",
+"page": "tip03_07_02",
+"region": "title"
+},
+{
+"en": "Buttons: Unit 3",
+"h": "sha1:0b3f53a3839e9c5ad2e04c41e4d422f9e964e57c",
+"page": "tip03_08_00",
+"region": "b"
+},
+{
+"en": "D-pad: Unit 2",
+"h": "sha1:e22584eb4393f373b5eb605d47b74dc98b6403b4",
+"page": "tip03_08_00",
+"region": "g"
+},
+{
+"en": "Press SELECT in battle to bring up the display on the right at the bottom of the screen.",
+"h": "sha1:892fd8fa94952c902e8081e656b55c97f08305b9",
+"page": "tip03_08_00",
+"region": "left"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_08_00",
+"region": "name"
+},
+{
+"en": "",
+"h": "sha1:de3d1ecc94b26d28bd45867befbe1829eca34dbc",
+"page": "tip03_08_00",
+"region": "ni"
+},
+{
+"en": "During battle, you can give orders to your wingmen.",
+"h": "sha1:ab55a95324f39be90530724373ba4bf18213e19e",
+"page": "tip03_08_00",
+"region": "p1"
+},
+{
+"en": "Give orders to each wingman this way.",
+"h": "sha1:4e42dd6fd71ce520507f91c3319d523197cc2a27",
+"page": "tip03_08_00",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_08_00",
+"region": "tab"
+},
+{
+"en": "",
+"h": "sha1:611e057fbc79e7c201215ba87b43c4d78eb63dab",
+"page": "tip03_08_00",
+"region": "ten"
+},
+{
+"en": "About Wingmen",
+"h": "sha1:2e68cb42ae280395ac5eb13519a40f376e62c6c2",
+"page": "tip03_08_00",
+"region": "title"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_08_01",
+"region": "name"
+},
+{
+"en": "Orders melee-focused action.",
+"h": "sha1:110a8f20ad6ce6a3d32b749d0db9f77c991f9d3d",
+"page": "tip03_08_01",
+"region": "o0"
+},
+{
+"en": "Orders shooting-focused action.",
+"h": "sha1:854630445f0ee3368a98cdad2b1bae79ede79dcb",
+"page": "tip03_08_01",
+"region": "o1"
+},
+{
+"en": "Orders defensive, evasive action.",
+"h": "sha1:8ae6ca33990df2e4ff0686e0ba546db8c6daf32e",
+"page": "tip03_08_01",
+"region": "o2"
+},
+{
+"en": "Orders the use of SP attacks.",
+"h": "sha1:b04a215d70cbd9bafec4aa7da2c3f23c11be486c",
+"page": "tip03_08_01",
+"region": "o3"
+},
+{
+"en": "Orders you give your wingmen are always shown next to their HP bars. The orders are as follows.",
+"h": "sha1:85e1f20c62f2eec38023b165e57bf22d17721105",
+"page": "tip03_08_01",
+"region": "p1"
+},
+{
+"en": "Wingmen won't use SPA unless their SP gauge is full. While you're locked on to a supply point, [[grp]] changes to [[rep]], letting you send wingmen off to be repaired.",
+"h": "sha1:ebf200385a38a2bfee2b4b1ef621239c5c4fd43b",
+"page": "tip03_08_01",
+"region": "p2"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_08_01",
+"region": "tab"
+},
+{
+"en": "About Wingmen",
+"h": "sha1:2e68cb42ae280395ac5eb13519a40f376e62c6c2",
+"page": "tip03_08_01",
+"region": "title"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_09_00",
+"region": "name"
+},
+{
+"en": "Wingmen wrecked during a mission can be revived by rescuing them. Just lock on to the downed wingman and touch it. It's only first aid, though, so they get back very little HP.\n\nThe leader's unit, on the other hand, is the heart of the squad. Once that core is lost, the squad falls apart and is forced to retreat. In other words, the moment the leader's unit is shot down, the mission fails.\n\nNot being allowed to fall even once is a harsh position, but whether you can carry that heavy responsibility is the true test of a squad leader. I'm counting on you to shine, Captain.",
+"h": "sha1:2bdeb5fb2b3060844d07761c82fec70cb9418960",
+"page": "tip03_09_00",
+"region": "p1"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_09_00",
+"region": "tab"
+},
+{
+"en": "About Reviving Wingmen",
+"h": "sha1:56527e5fbf4385565d1b2667fe2c0c7425e718ef",
+"page": "tip03_09_00",
+"region": "title"
+},
+{
+"en": "Victory/Defeat Terms",
+"h": "sha1:646652ef39fba3c64e65e129235a19c8c7f44f36",
+"page": "tip03_10_00",
+"region": "k0"
+},
+{
+"en": "Resume Battle",
+"h": "sha1:987873efa5444259a24a5a549a88461d2e87652f",
+"page": "tip03_10_00",
+"region": "k1"
+},
+{
+"en": "Camera View",
+"h": "sha1:7a1e4e60ac312979d1249dd4ea9ae49dcb4a70e6",
+"page": "tip03_10_00",
+"region": "k2"
+},
+{
+"en": "Change BGM",
+"h": "sha1:89edca5a8227767e83867a28af405e2f60de3a39",
+"page": "tip03_10_00",
+"region": "k3"
+},
+{
+"en": "Full Map / Battle Log",
+"h": "sha1:5985594b6dff659fa2798196e6789a735052dbe0",
+"page": "tip03_10_00",
+"region": "k4"
+},
+{
+"en": "Abort Mission",
+"h": "sha1:56a2816c52a92f03be4c95d94e7bab3dc8883362",
+"page": "tip03_10_00",
+"region": "k5"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_10_00",
+"region": "name"
+},
+{
+"en": "Press the START button during a mission to bring up the pause menu.",
+"h": "sha1:83052979762801ec3c49a22e37b9a69715312c3c",
+"page": "tip03_10_00",
+"region": "p1"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_10_00",
+"region": "tab"
+},
+{
+"en": "About the Pause Menu",
+"h": "sha1:602dbaf6d0ceb0dfb42ca75cb8ae9d655449c427",
+"page": "tip03_10_00",
+"region": "title"
+},
+{
+"en": "Check the conditions for mission success and failure.",
+"h": "sha1:0a74479579e58e089a8fb66f801c908225d2a8b8",
+"page": "tip03_10_00",
+"region": "v0"
+},
+{
+"en": "Resumes the mission.",
+"h": "sha1:c593f6befa9b33c38b1c9ec015e6014e5d076ab6",
+"page": "tip03_10_00",
+"region": "v1"
+},
+{
+"en": "Switches between the cockpit view and the normal view.",
+"h": "sha1:6d08d6147751e2baae87a068a624285088260761",
+"page": "tip03_10_00",
+"region": "v2"
+},
+{
+"en": "If you've customized the BGM with Custom Sound beforehand, you can choose any track you like.",
+"h": "sha1:076318a4596d188ae1958a4f5ea0d85414efccb2",
+"page": "tip03_10_00",
+"region": "v3"
+},
+{
+"en": "Check the full map and the orders issued during the mission.",
+"h": "sha1:4caf7d318441af4a4bbd430d48aac4fb3e2800aa",
+"page": "tip03_10_00",
+"region": "v4"
+},
+{
+"en": "Quits the mission and returns to the main menu. Results from an aborted mission aren't added to your battle record.",
+"h": "sha1:2a64bebf81020d6d023e70ce8dd444a864beb5d5",
+"page": "tip03_10_00",
+"region": "v5"
+},
+{
+"en": "Clear Bonus",
+"h": "sha1:950f83808229c7c42f51af105be56b1a8886c70e",
+"page": "tip03_11_00",
+"region": "k0"
+},
+{
+"en": "Time Bonus",
+"h": "sha1:a23ae6892ac11169cc1e2145284f55bb29b5586e",
+"page": "tip03_11_00",
+"region": "k1"
+},
+{
+"en": "HP Bonus",
+"h": "sha1:563ee2fa922588600bc5a74b59097396db7f1f8d",
+"page": "tip03_11_00",
+"region": "k2"
+},
+{
+"en": "Assist Bonus",
+"h": "sha1:289f85ea48d8f70113816209513baf3cf2b463f8",
+"page": "tip03_11_00",
+"region": "k3"
+},
+{
+"en": "Special Bonus",
+"h": "sha1:bbd9ce16f2acba4c229692a84b41db3e252342ff",
+"page": "tip03_11_00",
+"region": "k4"
+},
+{
+"en": "MS Bonus",
+"h": "sha1:0b3890a33537481a8abdd9c80d400a9a62bd5f94",
+"page": "tip03_11_00",
+"region": "k5"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_11_00",
+"region": "name"
+},
+{
+"en": "At the end of a mission, you're rewarded according to your performance. The breakdown is as follows.",
+"h": "sha1:b6cc9448e4ba6be978a8291c72aab48b3a24637e",
+"page": "tip03_11_00",
+"region": "p1"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_11_00",
+"region": "tab"
+},
+{
+"en": "About Mission Results",
+"h": "sha1:f22261cfe3ba40a12f0dee8c81a6afeab684428d",
+"page": "tip03_11_00",
+"region": "title"
+},
+{
+"en": "Reward for completing the mission.",
+"h": "sha1:3a8c6dc24709e295dc858ed04eee6e42bc2e9b65",
+"page": "tip03_11_00",
+"region": "v0"
+},
+{
+"en": "Reward based on the time remaining.",
+"h": "sha1:7e49f74cc83983e0177f9380426ed9c12bac1668",
+"page": "tip03_11_00",
+"region": "v1"
+},
+{
+"en": "Reward based on your remaining HP.",
+"h": "sha1:c9b36ee8766d94c3b9e2ac2433ff6d512e3f43ce",
+"page": "tip03_11_00",
+"region": "v2"
+},
+{
+"en": "Reward based on how much you contributed. The more enemy HP you whittle down, the bigger it gets.",
+"h": "sha1:22acc6cefb3729f9d1498b203581d11e0fb057ac",
+"page": "tip03_11_00",
+"region": "v3"
+},
+{
+"en": "An extra reward set for each mission.",
+"h": "sha1:5546fdad4662e6119ae063b85bd375d62e23585d",
+"page": "tip03_11_00",
+"region": "v4"
+},
+{
+"en": "Reward for the enemy units you shoot down.",
+"h": "sha1:3b1809bf6ae550049b05222bad220632fcac9d14",
+"page": "tip03_11_00",
+"region": "v5"
+},
+{
+"en": "That said, pushing too hard and getting shot down gets you nothing. Plan your sorties to match your skill.",
+"h": "sha1:631526f20d9dfeaf044a175b7dbfcbf5c6af7977",
+"page": "tip03_11_01",
+"region": "check"
+},
+{
+"en": "Miyu Takizawa",
+"h": "sha1:7f4a4c3dbecb4a964f59bebb95390288dd670398",
+"page": "tip03_11_01",
+"region": "name"
+},
+{
+"en": "Your final G is the total of these bonuses multiplied by an adjustment based on your unit's rank and tuning. In other words, the weaker and less tuned the unit you sortie in, the higher your G multiplier.",
+"h": "sha1:f682be365d2c426a402177f6e1b1bc6fdda791da",
+"page": "tip03_11_01",
+"region": "p1"
+},
+{
+"en": "High scores for each mission are also recorded on the Situation select screen.",
+"h": "sha1:cb6f0605b4b2307e3701d8b71e3a9c882c22f317",
+"page": "tip03_11_01",
+"region": "p3"
+},
+{
+"en": "SITUATIONS",
+"h": "sha1:c798f0fa162f2c2be239926d08de90147f6901b5",
+"page": "tip03_11_01",
+"region": "tab"
+},
+{
+"en": "About Mission Results",
+"h": "sha1:f22261cfe3ba40a12f0dee8c81a6afeab684428d",
+"page": "tip03_11_01",
+"region": "title"
+},
+{
+"en": "Co-op Situation\nUp to 3 players",
+"h": "sha1:88ce1963f029ecaaa71c46d8eee5a1d77623c670",
+"page": "tip04_00_00",
+"region": "coop"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip04_00_00",
+"region": "name"
+},
+{
+"en": "In network play, you can choose either Co-op Situations or Versus. Co-op Situations support up to 3 players, and Versus up to 4.",
+"h": "sha1:0fae180c90f29598313090ae103fb958cfa131ca",
+"page": "tip04_00_00",
+"region": "p1"
+},
+{
+"en": "In network play, the more players there are, the more G you earn at the end of a mission. Sortie with friends to earn G efficiently!",
+"h": "sha1:a3c9eaf71a51bba7f9cbfd605bedabf55f73eeaa",
+"page": "tip04_00_00",
+"region": "p2"
+},
+{
+"en": "NETWORK",
+"h": "sha1:f97cb6b6c6a7dbf07fc6cda0ef2ad8e777ebe9a5",
+"page": "tip04_00_00",
+"region": "tab"
+},
+{
+"en": "About Network Play",
+"h": "sha1:da2d9204ae389aae4e47e7ca0aebcf5eeeffaa7c",
+"page": "tip04_00_00",
+"region": "title"
+},
+{
+"en": "Versus\nUp to 4",
+"h": "sha1:13ecd0a9e87ffb24ee27a7495cd6c00915a7c573",
+"page": "tip04_00_00",
+"region": "vs"
+},
+{
+"en": "Host [[arr]] Creates a room, setting its name and player limit.",
+"h": "sha1:6d39a0a866e937c520f883cef8e4c8538254a3e8",
+"page": "tip04_01_00",
+"region": "b0"
+},
+{
+"en": "Other members [[arr]] Join the room the host created.",
+"h": "sha1:f64dd2381000d04c5deff21a9350f9ac9c2ce315",
+"page": "tip04_01_00",
+"region": "b1"
+},
+{
+"en": "Once everyone has joined, all players return to the main menu.",
+"h": "sha1:f345d691ec93c0682121c3b7cd48f73e801ef486",
+"page": "tip04_01_00",
+"region": "b2"
+},
+{
+"en": "The host then chooses a Situation or a versus match.",
+"h": "sha1:54ef350c21fe23c24a1288b6ad3d5a30a8702f3e",
+"page": "tip04_01_00",
+"region": "b3"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip04_01_00",
+"region": "name"
+},
+{
+"en": "For both co-op and versus play, you start with network matching. Select NETWORK from the main menu. Here's how things go on the NETWORK screen.",
+"h": "sha1:e6c00127aed9cd95f96efc023c846c9834669e40",
+"page": "tip04_01_00",
+"region": "p1"
+},
+{
+"en": "NETWORK",
+"h": "sha1:f97cb6b6c6a7dbf07fc6cda0ef2ad8e777ebe9a5",
+"page": "tip04_01_00",
+"region": "tab"
+},
+{
+"en": "About Matching",
+"h": "sha1:9a24b56957192dbd7d714bc8d94e32ee56027d6d",
+"page": "tip04_01_00",
+"region": "title"
+},
+{
+"en": "Charlotte Hebner",
+"h": "sha1:0aee834733a9c19da1d64b2107659091e017099d",
+"page": "tip04_01_01",
+"region": "name"
+},
+{
+"en": "Other members can't choose the Situation or versus match, but until the host decides where to sortie, they're free to shop at the Shop. Getting yourself in good condition before the destination is set is an important habit for any soldier.\n\nOnce you're ready, it's finally time to pick your unit and begin the mission! I wish you all the best of luck!",
+"h": "sha1:f11b8657f045a366d135b3e79eb1e71da5f5288f",
+"page": "tip04_01_01",
+"region": "p1"
+},
+{
+"en": "NETWORK",
+"h": "sha1:f97cb6b6c6a7dbf07fc6cda0ef2ad8e777ebe9a5",
+"page": "tip04_01_01",
+"region": "tab"
+},
+{
+"en": "About Matching",
+"h": "sha1:9a24b56957192dbd7d714bc8d94e32ee56027d6d",
+"page": "tip04_01_01",
+"region": "title"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip04_02_00",
+"region": "name"
+},
+{
+"en": "I'll show you how to really enjoy network play! First up, co-op play in Situations.\n\nCo-op is just what it sounds like: a mode where you team up with friends to play each Situation. Too hard to clear alone? Want more G...? Then co-op play is the way to go!\n\nUp to three players can sortie together in co-op play.",
+"h": "sha1:a74102ec8cacd66c6baab5589e8b688a2192be8b",
+"page": "tip04_02_00",
+"region": "p1"
+},
+{
+"en": "NETWORK",
+"h": "sha1:f97cb6b6c6a7dbf07fc6cda0ef2ad8e777ebe9a5",
+"page": "tip04_02_00",
+"region": "tab"
+},
+{
+"en": "Co-op Situations",
+"h": "sha1:39b095f5c7281b51ecee07592f8f5aa10de09a15",
+"page": "tip04_02_00",
+"region": "title"
+},
+{
+"en": "However, your wingmen are your co-op partners, so you can't give them commands. ...Why not just call out orders to each other directly!",
+"h": "sha1:fb1ed043a463e98788d0c1d39ad7c3f927cf908f",
+"page": "tip04_03_00",
+"region": "check"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip04_03_00",
+"region": "name"
+},
+{
+"en": "Once you sortie, things work almost the same as in solo play.",
+"h": "sha1:380e4a166a47c262e6723e6c6a589b0fa2b378e9",
+"page": "tip04_03_00",
+"region": "p1"
+},
+{
+"en": "On the other hand, if your unit is shot down, the mission doesn't fail right away: if a friend rescues you, you can jump back into the fight! And when a friend goes down, hurry to help them! It'd be sad if you were always mean and then nobody helped when you fell. Play nice, everyone!",
+"h": "sha1:413060e0f284d005263a7f8f24a17682064da845",
+"page": "tip04_03_00",
+"region": "p2"
+},
+{
+"en": "NETWORK",
+"h": "sha1:f97cb6b6c6a7dbf07fc6cda0ef2ad8e777ebe9a5",
+"page": "tip04_03_00",
+"region": "tab"
+},
+{
+"en": "A Chance to Revive!",
+"h": "sha1:0cc09e32890d084a582cc77ceae67b1add3e9b3a",
+"page": "tip04_03_00",
+"region": "title"
+},
+{
+"en": "Versus",
+"h": "sha1:3acbe1254bc8ac54e3a724ee700b8baa769e2f69",
+"page": "tip04_04_00",
+"region": "k0"
+},
+{
+"en": "Point Battle",
+"h": "sha1:69038774d947a71d7c69df7596d662cf2683ad55",
+"page": "tip04_04_00",
+"region": "k1"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip04_04_00",
+"region": "name"
+},
+{
+"en": "A clash of warriors... a battle for pride!\nNext, let me explain versus battles.\nThere are several kinds.",
+"h": "sha1:7374642fc09211edbc77ae4885378e3e67f10ba7",
+"page": "tip04_04_00",
+"region": "p1"
+},
+{
+"en": "NETWORK",
+"h": "sha1:f97cb6b6c6a7dbf07fc6cda0ef2ad8e777ebe9a5",
+"page": "tip04_04_00",
+"region": "tab"
+},
+{
+"en": "Compete to shoot down the most units within the set time.",
+"h": "sha1:65d77013993ae93f1e40fa2f2eaffa72147f5d15",
+"page": "tip04_04_00",
+"region": "v0"
+},
+{
+"en": "Enjoy versus battles with various conditions. The conditions change how points are scored, but the basic rules are the same as Versus.",
+"h": "sha1:ece79e5429a8b624379005ca828a2b2a14851003",
+"page": "tip04_04_00",
+"region": "v1"
+},
+{
+"en": "Container Battle",
+"h": "sha1:4f0260126af0f792f99ee5ad6ca16bcab1b710d5",
+"page": "tip04_04_01",
+"region": "k0"
+},
+{
+"en": "Shootdown Battle",
+"h": "sha1:4aa4caf094e79ed50fb390716962603705274647",
+"page": "tip04_04_01",
+"region": "k1"
+},
+{
+"en": "Squad Battle (Squad vs. Squad)",
+"h": "sha1:912820efe8e8e4a24c84273f87d3994d2cbb71cc",
+"page": "tip04_04_01",
+"region": "k2"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip04_04_01",
+"region": "name"
+},
+{
+"en": "NETWORK",
+"h": "sha1:f97cb6b6c6a7dbf07fc6cda0ef2ad8e777ebe9a5",
+"page": "tip04_04_01",
+"region": "tab"
+},
+{
+"en": "Carry the containers scattered across the battlefield to your area. Whoever collects the most within the time limit wins.",
+"h": "sha1:18e0f5699115873da3bd0dbb2f3d8085f0db0053",
+"page": "tip04_04_01",
+"region": "v0"
+},
+{
+"en": "Compete to shoot down the most of the many enemies.",
+"h": "sha1:cd9409ecd729ef4c48256ae50d339d15d0cb27d5",
+"page": "tip04_04_01",
+"region": "v1"
+},
+{
+"en": "A battle for two players only. Each player leads a squad, fighting with wingmen (COM) in tow. As in regular Versus, kills and times shot down within the time limit decide the winner.\n\nThe key to winning a Squad Battle is how you command your wingmen. Think not just about attacking, but also about keeping your wingmen alive. It's a real test of your skill as a leader. Good luck!",
+"h": "sha1:d4726ecc67ddb15d1b924247fd6f9e5b80e18bf6",
+"page": "tip04_04_01",
+"region": "v2"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip05_00_00",
+"region": "name"
+},
+{
+"en": "Welcome! All our top picks are in stock today!\nSo next, let's talk about the Shop.",
+"h": "sha1:81fe4750344a39f61018ecd24a834acc26d86db4",
+"page": "tip05_00_00",
+"region": "p1"
+},
+{
+"en": "At the Shop, you can buy items with the G you've saved up from sorties: units, parts, skills, title words and more... You can also hire pilots and operators here. It's a fine shop that stocks literally \"everything\"!\n\n...That said, the selection is pretty thin at first. It grows steadily as you complete missions, Captain.",
+"h": "sha1:463e8c4354280405d619251bf6936129f1b74e09",
+"page": "tip05_00_00",
+"region": "p2"
+},
+{
+"en": "SHOP",
+"h": "sha1:73b87d6b76c99b711dd5ad9fd37c69d5ffd2935b",
+"page": "tip05_00_00",
+"region": "tab"
+},
+{
+"en": "About the Shop",
+"h": "sha1:2267da168a453747bf641565b6315dfe23b951fe",
+"page": "tip05_00_00",
+"region": "title"
+},
+{
+"en": "Clear a specific mission.",
+"h": "sha1:65ae7a7feb50935c8c020348664c0bc54b0ab22c",
+"page": "tip05_00_01",
+"region": "c0"
+},
+{
+"en": "A pilot reaches a specific rank.",
+"h": "sha1:98b0377f24c2b3660df32b627fe52bd66c5a8955",
+"page": "tip05_00_01",
+"region": "c1"
+},
+{
+"en": "Play time passes a set amount.",
+"h": "sha1:df2daca99ee3018678e15de3569a8db853296651",
+"page": "tip05_00_01",
+"region": "c2"
+},
+{
+"en": "An MS is used a set number of times.",
+"h": "sha1:cb85a39bcbf7ad0b4943e30e5e27ec54bb36bf51",
+"page": "tip05_00_01",
+"region": "c3"
+},
+{
+"en": "You own a set number of one faction's MS.",
+"h": "sha1:bd7eaa73aff226873e6d856ee7824ce6fad1d86d",
+"page": "tip05_00_01",
+"region": "c4"
+},
+{
+"en": "Total G earned passes a set amount.",
+"h": "sha1:0fa3e389b780477723ed22f3cc06b094c0fcf51d",
+"page": "tip05_00_01",
+"region": "c5"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip05_00_01",
+"region": "name"
+},
+{
+"en": "Now let's look at some of the conditions that add new items.",
+"h": "sha1:fdc2eaa3870a1c4eb35e4a58674f1a1a29ffb1b8",
+"page": "tip05_00_01",
+"region": "p1"
+},
+{
+"en": "Meeting all sorts of other conditions also expands the Shop's selection. Try lots of things!",
+"h": "sha1:a240642923879255db97ecfc71c840e3571e51ac",
+"page": "tip05_00_01",
+"region": "p2"
+},
+{
+"en": "SHOP",
+"h": "sha1:73b87d6b76c99b711dd5ad9fd37c69d5ffd2935b",
+"page": "tip05_00_01",
+"region": "tab"
+},
+{
+"en": "About the Shop",
+"h": "sha1:2267da168a453747bf641565b6315dfe23b951fe",
+"page": "tip05_00_01",
+"region": "title"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip05_01_00",
+"region": "name"
+},
+{
+"en": "At the Shop, you can also develop MS and MA. What you have to do is very simple! Once you buy a blueprint, start by gathering the materials listed on it. Then assign Tune Points to the unit and fit it with the specified part. The research team handles developing the new unit from there!\n\nDeveloped units go on sale at the Shop as they are. ...Huh? Why don't we give them to you for free after you gathered the materials? Development costs a fortune! We can't afford to hand units out.",
+"h": "sha1:10d8ab9d214028f4a21cf1dd57c29f0f0b80d170",
+"page": "tip05_01_00",
+"region": "p1"
+},
+{
+"en": "SHOP",
+"h": "sha1:73b87d6b76c99b711dd5ad9fd37c69d5ffd2935b",
+"page": "tip05_01_00",
+"region": "tab"
+},
+{
+"en": "About Development",
+"h": "sha1:2c00874ea6cb5735f27d756110e5fa7f4484ae38",
+"page": "tip05_01_00",
+"region": "title"
+},
+{
+"en": "Controls",
+"h": "sha1:20dc27435f4a2427c9fb9f716c3c102590896049",
+"page": "tip06_00_00",
+"region": "k0"
+},
+{
+"en": "Save/Load",
+"h": "sha1:ca21bda349ecbb4ccd2735ab28da60b2439496e8",
+"page": "tip06_00_00",
+"region": "k1"
+},
+{
+"en": "Volume",
+"h": "sha1:809c3577fc067186bbf3882b26f071e6c3d44454",
+"page": "tip06_00_00",
+"region": "k2"
+},
+{
+"en": "BGM",
+"h": "sha1:a7eb32ca0ea2bd652d3b588feb46404fb033013c",
+"page": "tip06_00_00",
+"region": "k3"
+},
+{
+"en": "Data Install",
+"h": "sha1:517a4ab6c3abfabeea6a98e3d4940e6bd601c8d3",
+"page": "tip06_00_00",
+"region": "k4"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip06_00_00",
+"region": "name"
+},
+{
+"en": "Next, the Options screen.\nYou can set the following items however you like.",
+"h": "sha1:04b43c5f0a0f6e8c5d46598437f6e9dd7cfc377f",
+"page": "tip06_00_00",
+"region": "p1"
+},
+{
+"en": "OPTIONS",
+"h": "sha1:6e0510a6658f5dba496be190c0af31b23488ed27",
+"page": "tip06_00_00",
+"region": "tab"
+},
+{
+"en": "About Options",
+"h": "sha1:362090c0f328e6c97406fcea0d397257743b7dd6",
+"page": "tip06_00_00",
+"region": "title"
+},
+{
+"en": "Button configuration. Customize it to your liking.",
+"h": "sha1:44ac32c162a859c5b49ad48258edfbc763505e9c",
+"page": "tip06_00_00",
+"region": "v0"
+},
+{
+"en": "Save and load your data.",
+"h": "sha1:e53a164f579ca8f7a5021291211c4ef3b81674ac",
+"page": "tip06_00_00",
+"region": "v1"
+},
+{
+"en": "Auto-save is also turned ON/OFF here.",
+"h": "sha1:32598d03c6155b25691cdbb104dcf3d6151d596b",
+"page": "tip06_00_00",
+"region": "v1b"
+},
+{
+"en": "Adjust the volume of BGM, voices and SE.",
+"h": "sha1:acc141eef29b3d02caa82ff78fa4e83fb94a16eb",
+"page": "tip06_00_00",
+"region": "v2"
+},
+{
+"en": "Listen to and customize the BGM.",
+"h": "sha1:2994670921805592ceb87e117e93f40de7efc9c6",
+"page": "tip06_00_00",
+"region": "v3"
+},
+{
+"en": "Turn it ON or OFF.",
+"h": "sha1:34e62e947660dadf253eaaf56ea0d90d4b395ccf",
+"page": "tip06_00_00",
+"region": "v4"
+},
+{
+"en": "Secrets",
+"h": "sha1:1afb29148191741bdbfbf03c528684187d902155",
+"page": "tip06_00_01",
+"region": "k0"
+},
+{
+"en": "Custom Sound",
+"h": "sha1:2d2154788b3c3cae6ebd6cb770cc2a53f8bec8b6",
+"page": "tip06_00_01",
+"region": "k2"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip06_00_01",
+"region": "name"
+},
+{
+"en": "OPTIONS",
+"h": "sha1:6e0510a6658f5dba496be190c0af31b23488ed27",
+"page": "tip06_00_01",
+"region": "tab"
+},
+{
+"en": "About Options",
+"h": "sha1:362090c0f328e6c97406fcea0d397257743b7dd6",
+"page": "tip06_00_01",
+"region": "title"
+},
+{
+"en": "Turn each Secret feature ON or OFF.",
+"h": "sha1:6683121939dacc76487bc464c95417cbe71cb6bd",
+"page": "tip06_00_01",
+"region": "v0"
+},
+{
+"en": "That's this very page you're reading, Captain.",
+"h": "sha1:99094ba882e8a7e7521d23038e3a38cdf7fe395e",
+"page": "tip06_00_01",
+"region": "v1"
+},
+{
+"en": "Turn the Custom Sound feature ON or OFF.",
+"h": "sha1:6edbfc0b16793ff0f3423ea284c00aab570bed50",
+"page": "tip06_00_01",
+"region": "v2"
+},
+{
+"en": "This setting covers all tracks at once. To choose tracks individually, use \"BGM\"!",
+"h": "sha1:3233058d88f3065e671479945e526f6ae5dd8e7f",
+"page": "tip06_00_01",
+"region": "v2b"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip06_01_00",
+"region": "name"
+},
+{
+"en": "Play your favorite songs during the game, Captain!... That's the Custom Sound feature. You need to put the songs on your Memory Stick beforehand, but setting them up in the game is very easy.\n\nSee the manual for details.\nEnjoy your missions with your favorite music!",
+"h": "sha1:0d2b06bb4c51ef005656a0c93ab9bc93dce23a40",
+"page": "tip06_01_00",
+"region": "p1"
+},
+{
+"en": "OPTIONS",
+"h": "sha1:6e0510a6658f5dba496be190c0af31b23488ed27",
+"page": "tip06_01_00",
+"region": "tab"
+},
+{
+"en": "What Is Custom Sound?",
+"h": "sha1:f64764a545ccf902089c97a5964319d680fb8710",
+"page": "tip06_01_00",
+"region": "title"
+},
+{
+"en": "Ellen Rochefil",
+"h": "sha1:d20821ab30074e3865d4c0b7c220b4ade80ee1bc",
+"page": "tip06_02_00",
+"region": "name"
+},
+{
+"en": "I said Secrets are features you turn ON and OFF, but you're wondering what they actually are...?\n\nThen I'll let you in on a little!\n\nSecrets are rewards for clearing Situations. As you complete the Situations of each era and faction, they're revealed one by one.\n\nAs for what they do, I'll only say they lift various restrictions. Be sure to see for yourself, Captain.",
+"h": "sha1:f92343946df20710bef17b6cd9cecd099ae0c2f6",
+"page": "tip06_02_00",
+"region": "p1"
+},
+{
+"en": "OPTIONS",
+"h": "sha1:6e0510a6658f5dba496be190c0af31b23488ed27",
+"page": "tip06_02_00",
+"region": "tab"
+},
+{
+"en": "What Are Secrets?",
+"h": "sha1:131a5cf8ec0a5ee384a0e0015346f6e4b01d7616",
+"page": "tip06_02_00",
+"region": "title"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip07_00_00",
+"region": "name"
+},
+{
+"en": "From here on, Maureen Kitamura is back to keep you company!",
+"h": "sha1:31e54a12875628207feb2c02c75bf110621e146e",
+"page": "tip07_00_00",
+"region": "p1"
+},
+{
+"en": "Here I'll explain how to control MS, MA and other units.\n\nNew squad leaders, of course, but veterans too, please listen in for a refresher.",
+"h": "sha1:7642cc2d3e2da14066680e83b57258c59f08a26b",
+"page": "tip07_00_00",
+"region": "p2"
+},
+{
+"en": "Let's start with the basic moves.",
+"h": "sha1:8b23eca041f75d587ebd4458dcc9b27eeb1318b9",
+"page": "tip07_00_00",
+"region": "p3"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_00_00",
+"region": "tab"
+},
+{
+"en": "Combat Tactics",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_00_00",
+"region": "title"
+},
+{
+"en": "Move/Step",
+"h": "sha1:c6f9d2c8aa41c245d9731dea08af86c5ffc1125e",
+"page": "tip07_01_00",
+"region": "k0"
+},
+{
+"en": "Dash",
+"h": "sha1:aa1cc068c9f65f9cac6ffddcb321e605b62c32fe",
+"page": "tip07_01_00",
+"region": "k1"
+},
+{
+"en": "Jump",
+"h": "sha1:72846f25bfe6572a9d549d92a9b1c72f0d38ca26",
+"page": "tip07_01_00",
+"region": "k2"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip07_01_00",
+"region": "name"
+},
+{
+"en": "First, how MS and MA move. I've made a list,\nso read it carefully and memorize it!",
+"h": "sha1:3eacc10d699e52c2cfea78821e19de2c3195ca94",
+"page": "tip07_01_00",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_01_00",
+"region": "tab"
+},
+{
+"en": "Movement Controls",
+"h": "sha1:fb1cfa423952dd2dcc1c439c97411190ac107a31",
+"page": "tip07_01_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_01_00",
+"region": "typea"
+},
+{
+"en": "Move with the D-pad. Quickly press the same direction twice to step.",
+"h": "sha1:b8c31b178069942ff58a843f02dc8f63e5477a23",
+"page": "tip07_01_00",
+"region": "v0"
+},
+{
+"en": "Keep holding the D-pad at the end of a step to dash. Press another direction while dashing to change course slightly.",
+"h": "sha1:bb60807a5539a3769478ac0216ffa3f7c7321302",
+"page": "tip07_01_00",
+"region": "v1"
+},
+{
+"en": "Press the [[x]] button to jump. You can also step and dash in midair.",
+"h": "sha1:21db981bc62ab8837d2ea31dd7801282247efe03",
+"page": "tip07_01_00",
+"region": "v2"
+},
+{
+"en": "Dashing and jumping use up the thruster gauge.",
+"h": "sha1:7e1f5d4ca35d6ef67d0abaf8cbccb5dd8662708b",
+"page": "tip07_01_01",
+"region": "b1"
+},
+{
+"en": "This is the thruster gauge.",
+"h": "sha1:2410777e7f4ef736b2aa15030349fb14f06b3936",
+"page": "tip07_01_01",
+"region": "b2"
+},
+{
+"en": "If the gauge runs out, even mid-dash, you're forced back to normal movement. But don't worry: thrusters recover on their own while you're not using them.",
+"h": "sha1:4a194fe8f705b8c4814bf923c99e1942e5108957",
+"page": "tip07_01_01",
+"region": "b3"
+},
+{
+"en": "Multi-Jump",
+"h": "sha1:bf4d7fdacd9a83cc96446e61c46188a8983ee967",
+"page": "tip07_01_01",
+"region": "k0"
+},
+{
+"en": "Quick Rise/Drop",
+"h": "sha1:0f7a1304adb38ee74a097310fcc21fa3f7f92017",
+"page": "tip07_01_01",
+"region": "k1"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip07_01_01",
+"region": "name"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_01_01",
+"region": "tab"
+},
+{
+"en": "Movement Controls",
+"h": "sha1:fb1cfa423952dd2dcc1c439c97411190ac107a31",
+"page": "tip07_01_01",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_01_01",
+"region": "typea"
+},
+{
+"en": "Press the [[x]] button again during an air dash to jump again.",
+"h": "sha1:b28cc44cc9e5d42ebf8c3e607a67c1af6cda5bd0",
+"page": "tip07_01_01",
+"region": "v0"
+},
+{
+"en": "Hold the [[L]] button and quickly press Up or Down twice to make your unit rise or drop rapidly.",
+"h": "sha1:cf5dc297622d02341e50446ece47ca3da41e9bbb",
+"page": "tip07_01_01",
+"region": "v1"
+},
+{
+"en": "Units with a shield raise it to guard, deflecting any attack! But attacks that hit anywhere other than the shield can't be blocked, and shields have limited durability.",
+"h": "sha1:c2fc6cfc3b8a0c3ef08bed8028aa9836ab509f93",
+"page": "tip07_02_00",
+"region": "b1"
+},
+{
+"en": "This gauge shows the shield's durability.",
+"h": "sha1:936d244d0b0670040722f8f9971a2a57c431ceb2",
+"page": "tip07_02_00",
+"region": "b2"
+},
+{
+"en": "At 0, the shield is destroyed! Be careful.",
+"h": "sha1:4402bb44c5a2eb88a3785efeeb4f9f0f992fc112",
+"page": "tip07_02_00",
+"region": "b3"
+},
+{
+"en": "Units whose shield is destroyed, or that have no shield, can still reduce damage by guarding, but can't block it completely.",
+"h": "sha1:ac33641d34ce235600ca6b1b8a7410e423ac3135",
+"page": "tip07_02_00",
+"region": "check"
+},
+{
+"en": "Guard",
+"h": "sha1:5d6ebc9016a52180073abd8a56091f39354d4e9b",
+"page": "tip07_02_00",
+"region": "k0"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip07_02_00",
+"region": "name"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_02_00",
+"region": "tab"
+},
+{
+"en": "Guard",
+"h": "sha1:5d6ebc9016a52180073abd8a56091f39354d4e9b",
+"page": "tip07_02_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_02_00",
+"region": "typea"
+},
+{
+"en": "Press [[L]] to guard. You can guard while dashing or jumping, and even move while guarding.",
+"h": "sha1:2778901e44ac24e51b4b8659700a411325882f48",
+"page": "tip07_02_00",
+"region": "v0"
+},
+{
+"en": "Switch Target",
+"h": "sha1:2c3d646b1a3a1bde387c96dbc14cdeb60742310f",
+"page": "tip07_03_00",
+"region": "g1"
+},
+{
+"en": "Switch Category",
+"h": "sha1:bab34c9552a5591423cc7893a1677a1f8279a9b4",
+"page": "tip07_03_00",
+"region": "g2"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip07_03_00",
+"region": "name"
+},
+{
+"en": "Press the [[R]] button to lock on to a nearby enemy. Then use the analog pad left and right to switch targets.",
+"h": "sha1:bd4e53eccc746615c4e41655d19ce4a34057f604",
+"page": "tip07_03_00",
+"region": "p1"
+},
+{
+"en": "Lock-on targets are also sorted into categories. Switch categories with the analog pad up and down.",
+"h": "sha1:32aac9d0f708374a87a2562bfd51ef637f76b604",
+"page": "tip07_03_00",
+"region": "p2"
+},
+{
+"en": "Enemy MS all around... but you want to take out the battleship behind them right now! That's when you quickly switch lock-on categories and close in on your target in one go.\n\nElegant lock-ons rule the battlefield, you could say!",
+"h": "sha1:f2cdfcf360d9cff6f493810fe6bbb5d4f1ce5ced",
+"page": "tip07_03_00",
+"region": "p3"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_03_00",
+"region": "tab"
+},
+{
+"en": "Lock-On",
+"h": "sha1:7de5a92fd4dc7f16406790ae0a3ef1a8b2314d47",
+"page": "tip07_03_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_03_00",
+"region": "typea"
+},
+{
+"en": "Once more: to lock on to an Area Exit Point,",
+"h": "sha1:6cdabe7b2ce7ec18a8b6ce3034e1b2e1e1aff6ce",
+"page": "tip07_03_01",
+"region": "b1"
+},
+{
+"en": "It's a little unusual, but don't you ever forget it!",
+"h": "sha1:b20febb9f7c7d3cbfa760f8c7fa2b23b580756ff",
+"page": "tip07_03_01",
+"region": "b3"
+},
+{
+"en": "hold [[L]] and press [[R]]!",
+"h": "sha1:c003c86e859e798bd1cb36b694856f9ede5668c4",
+"page": "tip07_03_01",
+"region": "bar"
+},
+{
+"en": "Air Targets",
+"h": "sha1:00fcf6f2cfa1ece87d4f2e0fe5725fb05192cf53",
+"page": "tip07_03_01",
+"region": "c0"
+},
+{
+"en": "Ground Targets",
+"h": "sha1:edf33f5cc4f23ad34c3c0b1d70241745fdcd54e6",
+"page": "tip07_03_01",
+"region": "c1"
+},
+{
+"en": "Wingmen/Supply Points",
+"h": "sha1:eece6bfe29b598385d017f57770f9fb549aa05d0",
+"page": "tip07_03_01",
+"region": "c2"
+},
+{
+"en": "Area Exit Points",
+"h": "sha1:dca7f6952032bd0d4df2a1c257dac3f1c991326c",
+"page": "tip07_03_01",
+"region": "c3"
+},
+{
+"en": "Maureen Kitamura",
+"h": "sha1:be2cfe6f5ac49081802b3c01785ff378901ba726",
+"page": "tip07_03_01",
+"region": "name"
+},
+{
+"en": "Now let's see which categories there are.",
+"h": "sha1:2f70cef1807c918a11fa82fe9579f8eb113b6e5b",
+"page": "tip07_03_01",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_03_01",
+"region": "tab"
+},
+{
+"en": "Lock-On",
+"h": "sha1:7de5a92fd4dc7f16406790ae0a3ef1a8b2314d47",
+"page": "tip07_03_01",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_03_01",
+"region": "typea"
+},
+{
+"en": "When a main weapon runs out of ammo, it automatically starts reloading and its gauge begins to fill. Once the gauge is full, you can use it again. Main weapons are never destroyed.",
+"h": "sha1:d8db2fbfa66eb4014d8a5c78b0690921a0e2fbc4",
+"page": "tip07_04_00",
+"region": "check"
+},
+{
+"en": "Main Weapon",
+"h": "sha1:7e08e357641a016083ecb6917359efbb2f57c962",
+"page": "tip07_04_00",
+"region": "k0"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_04_00",
+"region": "name"
+},
+{
+"en": "I'm Yuki Nakasato, and I'll explain MS/MA attacks and special maneuvers. First, let's look at how to use main weapons.",
+"h": "sha1:83c30d7522edcda9d8f5ee7c0d3483d13d8ce5f7",
+"page": "tip07_04_00",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_04_00",
+"region": "tab"
+},
+{
+"en": "Main Weapons",
+"h": "sha1:7e08e357641a016083ecb6917359efbb2f57c962",
+"page": "tip07_04_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_04_00",
+"region": "typea"
+},
+{
+"en": "[[o]] Button",
+"h": "sha1:c8fe21259e5930df87ffde1127e8beaaddddeae1",
+"page": "tip07_04_00",
+"region": "v0"
+},
+{
+"en": "Switch Main Weapon",
+"h": "sha1:95a9e75a4c0e8a87e5a0a87ff678e718e4fdc8e3",
+"page": "tip07_04_01",
+"region": "k0"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_04_01",
+"region": "name"
+},
+{
+"en": "There are many main weapons, mostly for shooting. Units with several main weapons can switch between them freely in battle.",
+"h": "sha1:968db82730728ee2add2a54c104bea4233a4b9fe",
+"page": "tip07_04_01",
+"region": "p1"
+},
+{
+"en": "Switch",
+"h": "sha1:50e58953fe8bf8c99436455cf619f26e2d1ba299",
+"page": "tip07_04_01",
+"region": "sw"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_04_01",
+"region": "tab"
+},
+{
+"en": "Main Weapons",
+"h": "sha1:7e08e357641a016083ecb6917359efbb2f57c962",
+"page": "tip07_04_01",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_04_01",
+"region": "typea"
+},
+{
+"en": "Hold [[L]] and press [[sq]]",
+"h": "sha1:3215ffa38aae5a9ef63b87a2820addf175bb819b",
+"page": "tip07_04_01",
+"region": "v0"
+},
+{
+"en": "Melee",
+"h": "sha1:c8d9a577c1e57bd68313423089189d1dde55a4f1",
+"page": "tip07_05_00",
+"region": "k0"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_05_00",
+"region": "name"
+},
+{
+"en": "Unlike main weapons, melee attacks have no limits such as ammo.\nYou can also mash the button to unleash combos.",
+"h": "sha1:73e620b6a141923f135f839188444bc3daae346c",
+"page": "tip07_05_00",
+"region": "p1"
+},
+{
+"en": "Attack in melee just as you start a forward dash for a dash melee attack. Close in on a downed enemy and attack in melee for a follow-up attack.\n\nGuard with good timing just before some enemy melee attacks land to deflect them. When a deflected enemy loses its balance, that's your best chance to strike. You can land a devastating blow.",
+"h": "sha1:fc55803c703d319b964009fd6f2f19d25dd65267",
+"page": "tip07_05_00",
+"region": "p2"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_05_00",
+"region": "tab"
+},
+{
+"en": "Melee",
+"h": "sha1:b2d99d5e7150f5a89a472eebaf352953bb48a73c",
+"page": "tip07_05_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_05_00",
+"region": "typea"
+},
+{
+"en": "Button",
+"h": "sha1:ad905be0f23e45021df49238ec15d5454c396029",
+"page": "tip07_05_00",
+"region": "v0"
+},
+{
+"en": "Sub Weapon",
+"h": "sha1:7b2166d8ba090a710fdfe45b29bd3983d8148d60",
+"page": "tip07_06_00",
+"region": "k0"
+},
+{
+"en": "Flares, Nets, etc.",
+"h": "sha1:40ecbf01368d8606e9a6d664865e8bf7539d34ee",
+"page": "tip07_06_00",
+"region": "k1"
+},
+{
+"en": "Dummy Balloons",
+"h": "sha1:ae6ac576d4267170d60100622239eca48f770c8e",
+"page": "tip07_06_00",
+"region": "k2"
+},
+{
+"en": "Flash/Smoke Shells",
+"h": "sha1:78842d6909e9c483a66bb141eb797723561d4684",
+"page": "tip07_06_00",
+"region": "k3"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_06_00",
+"region": "name"
+},
+{
+"en": "Many sub weapons play a supporting role, and most have a shorter range than main weapons. But use their traits well and you'll definitely gain the upper hand in battle. Let's look at some examples.",
+"h": "sha1:c35fef33a1e591f4bc52d8cdd9994bb3850e8a41",
+"page": "tip07_06_00",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_06_00",
+"region": "tab"
+},
+{
+"en": "Sub Weapons",
+"h": "sha1:7b2166d8ba090a710fdfe45b29bd3983d8148d60",
+"page": "tip07_06_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_06_00",
+"region": "typea"
+},
+{
+"en": "[[sq]] Button",
+"h": "sha1:538a192edb5c1310750f9861b18e7911fdfccf0b",
+"page": "tip07_06_00",
+"region": "v0"
+},
+{
+"en": "Stops enemy movement for a set time.",
+"h": "sha1:757841468ab1c3c95348764d014e6e8c128eb1f5",
+"page": "tip07_06_00",
+"region": "v1"
+},
+{
+"en": "Switches the enemy's lock-on target to a dummy.",
+"h": "sha1:0c32675472e6ececf331e1108c7ef4766b62c6ad",
+"page": "tip07_06_00",
+"region": "v2"
+},
+{
+"en": "Blinds the opponent.",
+"h": "sha1:8650eb4e02919ae018accb59042511fb883854d3",
+"page": "tip07_06_00",
+"region": "v3"
+},
+{
+"en": "Hold [[o]] when shooting to track where the target is heading. Release the button to fire automatically at the predicted point. Machine-gun type weapons always use predictive fire.",
+"h": "sha1:1f32e3aa9f3a2da06b559134a7b32d80109737cb",
+"page": "tip07_07_00",
+"region": "b"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_07_00",
+"region": "name"
+},
+{
+"en": "Shooting weapons have various traits. If you understand each one and use them well, you can defeat enemies quickly, which in turn raises your chances of survival on the battlefield.",
+"h": "sha1:bad6a67f6f3f28a94e3e3f132add6337246ed78d",
+"page": "tip07_07_00",
+"region": "p1"
+},
+{
+"en": "Predictive Fire",
+"h": "sha1:9c102ec46e6f4ce95106c5d2df17c999d665ef71",
+"page": "tip07_07_00",
+"region": "tab"
+},
+{
+"en": "Weapon Types",
+"h": "sha1:975631eff49433fb300c13ed0615caeebb3a2c34",
+"page": "tip07_07_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_07_00",
+"region": "typea"
+},
+{
+"en": "Artillery weapons such as cannons and crackers can be aimed: press the D-pad as you fire to vary the shot.\nLeft/Right: shifts the trajectory left or right.\nUp: lobs the shot in a high arc.\nDown: fires on a low trajectory.\n\nUsed well, they can even take out enemies behind obstacles.",
+"h": "sha1:a92a60c7f692ea03a7a5bb81289385ed49470174",
+"page": "tip07_07_01",
+"region": "b"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_07_01",
+"region": "name"
+},
+{
+"en": "Artillery",
+"h": "sha1:f7c3a0f74866b18bb4d6a952818368ad4ad405c3",
+"page": "tip07_07_01",
+"region": "tab"
+},
+{
+"en": "Weapon Types",
+"h": "sha1:975631eff49433fb300c13ed0615caeebb3a2c34",
+"page": "tip07_07_01",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_07_01",
+"region": "typea"
+},
+{
+"en": "Sniper rifles and other sniping weapons use manual predictive fire. With the weapon raised, move the lock-on cursor and fire once your aim is set.",
+"h": "sha1:f9c40b77e6d8348e06e7b2d961d9dbbb11f48a04",
+"page": "tip07_07_02",
+"region": "b"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_07_02",
+"region": "name"
+},
+{
+"en": "Moving the cursor takes a bit of a knack, but once you've mastered it, it's a powerful weapon that can shoot enemies down without getting close. Be sure to master it.",
+"h": "sha1:685154d291789fa2591a2459a9ead95d39c2d2a3",
+"page": "tip07_07_02",
+"region": "p2"
+},
+{
+"en": "Sniping",
+"h": "sha1:5103f102e2e3b61a5d71bf234b0b3ae8728dd886",
+"page": "tip07_07_02",
+"region": "tab"
+},
+{
+"en": "Weapon Types",
+"h": "sha1:975631eff49433fb300c13ed0615caeebb3a2c34",
+"page": "tip07_07_02",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_07_02",
+"region": "typea"
+},
+{
+"en": "Bits, funnels, DRAGOONs and the like are weapons launched from your unit and operated remotely. Press the D-pad as you launch them to deploy them in that direction.",
+"h": "sha1:bc692b7162da4eddc4c626e5d1b84c42e91a5413",
+"page": "tip07_07_03",
+"region": "b"
+},
+{
+"en": "To recall remote weapons, hold the button down.",
+"h": "sha1:ed947ed4d853305a5f0f52529dcea64369689bef",
+"page": "tip07_07_03",
+"region": "b2"
+},
+{
+"en": "L/R: Enemy's sides",
+"h": "sha1:5e5be466b5fddc25a14130d9092c430f772a23f0",
+"page": "tip07_07_03",
+"region": "d0"
+},
+{
+"en": "Up: Behind enemy",
+"h": "sha1:8ed2eef6526e0ca40b7851b77fc1fd573efc8a2a",
+"page": "tip07_07_03",
+"region": "d1"
+},
+{
+"en": "Down: In front",
+"h": "sha1:b088eec79fd81aa2825425dd199b0ff4592d08e7",
+"page": "tip07_07_03",
+"region": "d2"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_07_03",
+"region": "name"
+},
+{
+"en": "Remote Weapons",
+"h": "sha1:51a1d470f360e586d144a89d65cc9b450facc0fc",
+"page": "tip07_07_03",
+"region": "tab"
+},
+{
+"en": "Weapon Types",
+"h": "sha1:975631eff49433fb300c13ed0615caeebb3a2c34",
+"page": "tip07_07_03",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_07_03",
+"region": "typea"
+},
+{
+"en": "A sustained beam keeps firing for as long as you hold the button. While it's firing, you can freely change its direction with the D-pad.",
+"h": "sha1:5ef34d1d2a121f71722429b4b95446fe6b37edd1",
+"page": "tip07_07_04",
+"region": "b"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_07_04",
+"region": "name"
+},
+{
+"en": "You can't move while firing, so mind your distance from enemies.",
+"h": "sha1:10f825ee500d56f1bf4d84b379459e2ded8637cc",
+"page": "tip07_07_04",
+"region": "p2"
+},
+{
+"en": "Sustained Beam",
+"h": "sha1:583a7760b603a03ff49bd763208da52d1157e49a",
+"page": "tip07_07_04",
+"region": "tab"
+},
+{
+"en": "Weapon Types",
+"h": "sha1:975631eff49433fb300c13ed0615caeebb3a2c34",
+"page": "tip07_07_04",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_07_04",
+"region": "typea"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_08_00",
+"region": "name"
+},
+{
+"en": "To pick up supplies, lock on to them and approach.\nYou can't attack while carrying supplies.\nTo put them down, press the [[sq]] button.",
+"h": "sha1:aedae3166b1b94a54d03a5cf46d4affaf9d071b5",
+"page": "tip07_08_00",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_08_00",
+"region": "tab"
+},
+{
+"en": "Carrying Supplies",
+"h": "sha1:319d55ca13e157ce2344924198548f852ec02aa8",
+"page": "tip07_08_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_08_00",
+"region": "typea"
+},
+{
+"en": "Forward Boost",
+"h": "sha1:01c05e52761a3b50ce041f06d5eff5b7831fe08e",
+"page": "tip07_09_00",
+"region": "k0"
+},
+{
+"en": "Rise, Descend",
+"h": "sha1:75e516c42cbe4e996e6da0fd104e17b955a43bca",
+"page": "tip07_09_00",
+"region": "k1"
+},
+{
+"en": "Yuki Nakasato",
+"h": "sha1:6fcc0bb2d5664a772a24f55fbd9bedb3536795b7",
+"page": "tip07_09_00",
+"region": "name"
+},
+{
+"en": "In zero gravity and high in the sky, units handle a little differently than usual. The differences are as follows.",
+"h": "sha1:5adb6ac21e6b195b82882474423cf0740e8e69b1",
+"page": "tip07_09_00",
+"region": "p1"
+},
+{
+"en": "Also, enemies you knock back don't go down, so you can't make melee follow-up attacks.\n\nThat's all on MS/MA attacks and special maneuvers. If anything's unclear, come ask me anytime.",
+"h": "sha1:e5ec046136989286b16ec0aec0970632dcb2104b",
+"page": "tip07_09_00",
+"region": "p2"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_09_00",
+"region": "tab"
+},
+{
+"en": "Moving in Midair",
+"h": "sha1:16308c6cb6effbbc33d5df456658bd005d968303",
+"page": "tip07_09_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_09_00",
+"region": "typea"
+},
+{
+"en": "Press [[x]] to fire your thrusters and move forward.",
+"h": "sha1:02445135455cc6aa4008ecd58d28178ff4a35e24",
+"page": "tip07_09_00",
+"region": "v0"
+},
+{
+"en": "D-pad Up/Down during a Forward Boost",
+"h": "sha1:5349a2e9c8eeecea973b4818858f62e4b23ba9a5",
+"page": "tip07_09_00",
+"region": "v1"
+},
+{
+"en": "The SP (Special) gauge is what you need for charge actions, SP attacks and Hyper Mode.",
+"h": "sha1:b5822e5e5066354fcea890b6a10959d99c06361a",
+"page": "tip07_10_00",
+"region": "b1"
+},
+{
+"en": "The SP gauge fills slowly over time, and a little faster when you shoot down enemies. It maxes out at 200%.",
+"h": "sha1:dcb99493036610f05e5142ed5d5255a3382d74e6",
+"page": "tip07_10_00",
+"region": "b2"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip07_10_00",
+"region": "name"
+},
+{
+"en": "BANDAI NAMCO",
+"h": "sha1:111a2e741cf387e0a4306d9ffaf1482072445217",
+"page": "tip07_10_00",
+"region": "nm0"
+},
+{
+"en": "BANDAI NAMCO",
+"h": "sha1:111a2e741cf387e0a4306d9ffaf1482072445217",
+"page": "tip07_10_00",
+"region": "nm1"
+},
+{
+"en": "Now, I'll explain everything about the SP gauge.",
+"h": "sha1:5485cd35c921d90f8cc7992d8aff1bc5cdc2a0b6",
+"page": "tip07_10_00",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_10_00",
+"region": "tab"
+},
+{
+"en": "SP Gauge",
+"h": "sha1:68d9510853f033df49b9e7b4b72962a4c8cd8981",
+"page": "tip07_10_00",
+"region": "title"
+},
+{
+"en": "Charge Boost",
+"h": "sha1:a9a1729c8b58e74cda943c0c04519148bc4013b1",
+"page": "tip07_11_00",
+"region": "k0"
+},
+{
+"en": "Charge Shot",
+"h": "sha1:9279e5f5748405c54384a33127f174135989e788",
+"page": "tip07_11_00",
+"region": "k1"
+},
+{
+"en": "Charge Melee",
+"h": "sha1:707e532cfc00047607b3249c98b100515056faf8",
+"page": "tip07_11_00",
+"region": "k2"
+},
+{
+"en": "Air Charge Melee",
+"h": "sha1:0cf4cd1d155e3cca00047b64c7bd4c733523c6f9",
+"page": "tip07_11_00",
+"region": "k3"
+},
+{
+"en": "Charge Boost Melee",
+"h": "sha1:873329491d2d6c91d5807c441068b70cb19ddfc2",
+"page": "tip07_11_00",
+"region": "k4"
+},
+{
+"en": "However, it uses 40% of the gauge if your main weapon is out of ammo.",
+"h": "sha1:afcc221ebeeda10af6d3711811c379a9ebd40d3a",
+"page": "tip07_11_00",
+"region": "n1"
+},
+{
+"en": "Charge melee in midair works the same as Air Charge Melee.",
+"h": "sha1:fc4f4806a845977975c21d7cb65127ddfd85db89",
+"page": "tip07_11_00",
+"region": "n2"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip07_11_00",
+"region": "name"
+},
+{
+"en": "Charge actions spend 20% of the SP gauge (one notch) to boost your unit for an instant. Use them with movement, main weapons and melee.",
+"h": "sha1:9fae77be545abdb1f4b686801c5c3c5448dc540a",
+"page": "tip07_11_00",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_11_00",
+"region": "tab"
+},
+{
+"en": "Charge Actions",
+"h": "sha1:95a9583c6aa2912c116fb7bdd812918c424138f6",
+"page": "tip07_11_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_11_00",
+"region": "typea"
+},
+{
+"en": "Hold [[L]] and press [[x]]",
+"h": "sha1:ec48e520f5e1658437f8b93b1d87362a34259287",
+"page": "tip07_11_00",
+"region": "v0"
+},
+{
+"en": "Hold [[L]] and press [[o]]",
+"h": "sha1:2ac5b448c531f11c0881fbb2b48f5e8ad887113e",
+"page": "tip07_11_00",
+"region": "v1"
+},
+{
+"en": "Hold [[L]] and press [[tri]]",
+"h": "sha1:158a18e614a93a4b2c3b1f40a415aaaef8048230",
+"page": "tip07_11_00",
+"region": "v2"
+},
+{
+"en": "Jumping: hold [[L]] and press [[tri]]",
+"h": "sha1:19ad346ad17136895b1ddb4ea5988b25d383db9a",
+"page": "tip07_11_00",
+"region": "v3"
+},
+{
+"en": "During a Charge Boost, press [[tri]]",
+"h": "sha1:e70a44deaa03d1c23af4331ae2761226bd5316d0",
+"page": "tip07_11_00",
+"region": "v4"
+},
+{
+"en": "SP Attack",
+"h": "sha1:0b63459934fe7bf8bc004acccccfbfbb593e2cdc",
+"page": "tip07_12_00",
+"region": "k0"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip07_12_00",
+"region": "name"
+},
+{
+"en": "Using 100% of the SP gauge unleashes a powerful SP attack. SP attacks vary from unit to unit. Some units unleash a devastating finishing blow, while special units dramatically boost their own performance. They say some units even have SP attacks that damage their own allies...",
+"h": "sha1:5b7d8250fe09f2e5af4b76136b89d72a759d7c70",
+"page": "tip07_12_00",
+"region": "p1"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_12_00",
+"region": "tab"
+},
+{
+"en": "SP (Special) Attacks",
+"h": "sha1:c74e5a3d28f6da405af1e60cc9f5f8aa7c1fbb08",
+"page": "tip07_12_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_12_00",
+"region": "typea"
+},
+{
+"en": "[[tri]] Button + [[o]] Button",
+"h": "sha1:340c0947b0abe8a5dd530037ef4012af8801dd7b",
+"page": "tip07_12_00",
+"region": "v0"
+},
+{
+"en": "Hyper Mode:  hold [[L]] and press [[tri]] + [[o]]",
+"h": "sha1:8739bf021059efbc0f1bd4276f952e7b811faabe",
+"page": "tip07_13_00",
+"region": "bar"
+},
+{
+"en": "Hoa Blanchette",
+"h": "sha1:aaa63f61c0118bff6304c383f54ecd2aac012b0b",
+"page": "tip07_13_00",
+"region": "name"
+},
+{
+"en": "Hyper Mode is triggered by using 200% of the SP gauge... in other words, all of it. In Hyper Mode you're invincible for a set time, and you can chain shooting and melee attacks.",
+"h": "sha1:7f98e5271bc94807d3e6055aac660f37cabefc1f",
+"page": "tip07_13_00",
+"region": "p1"
+},
+{
+"en": "It's a very powerful mode, but of course, once you've used up the SP gauge, you won't be able to charge or use SP attacks for a while. Use it at the wrong moment and you could be digging your own grave.\n\nPlan your SP gauge use carefully.",
+"h": "sha1:5d1f292cfb441f35c3eb9f53a4e209345226f9b1",
+"page": "tip07_13_00",
+"region": "p2"
+},
+{
+"en": "TACTICS",
+"h": "sha1:d285f346ed55fc24f72203b4b092dd37a96adfef",
+"page": "tip07_13_00",
+"region": "tab"
+},
+{
+"en": "Hyper Mode",
+"h": "sha1:4dd80005ddd8d5b5175cab7f9175abd94868b047",
+"page": "tip07_13_00",
+"region": "title"
+},
+{
+"en": "*With Control TYPE A",
+"h": "sha1:d87ba64551fed8a799fe24a45e0bf025374e9fe5",
+"page": "tip07_13_00",
+"region": "typea"
+}
+]

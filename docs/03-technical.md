@@ -1,0 +1,204 @@
+# Gundam Assault Survive (ULJS-00281) English - technical reference
+
+*For ROM hackers and reverse engineers. Other levels: [overview](01-overview.md) - [engineering](02-engineering.md).
+Tags: [dis] read in disassembly, [emu] executed in Unicorn, [byte] verified on bytes, [game] seen in PPSSPP.*
+
+## 0. Inputs and hashes
+| item | value |
+|---|---|
+| retail ISO | MD5 `7406e7f7b8ad4136583431bd94da759b`, 854,491,136 B |
+| decrypted EBOOT (PPSSPP dump) | SHA-1 `9a3421424c3b020b2284ffd22a165a30dd066417` |
+| retail `fileset.dat` / `gundam.idx` / `gundam.md5` | MD5 `3d71b730...` / `3d4071f4...` / `ef7d9e51...` (no-change rebuild reproduces all three) |
+| v0.5.1 EBOOT_en.BIN | SHA-1 `520f32053c4742af470c71e0db76773f41433bef`, 5,153,696 B |
+| patched font `data/extra/font_data_j14x14.fnt` | SHA-1 `ac263cecefaf46302a382e33e7aac2f3f7d3a8f1` (341,824 B, same size as retail) |
+| v0.5.1 ISO / CHD (maintainer) | ISO MD5 `497ef18ccebcbf3a445190bde209775f` |
+
+## 1. Archives
+### fileset.dat (PIDX0 + FSTS) - `tools/build/fileset_rebuild.py`, `tools/fsparse.py`
+- `0x00` `PIDX0`, u32s at `0x08`: `[1, 0x50, 0, 0, 0x50 set table, 0x8cd4 size, 0x8d24 names, 0x34ef]`.
+- `0x50` set table: u32 n = 1502, u32 rel_off[n] (from 0x50), n x 20-byte records
+  `(name_off, 0, byte_offset, size, file_count)`, sorted by name.
+- Sets: sector aligned, contiguous from `0xC800`; size = align16(last data end); last set not sector padded
+  (file ends `0xB2BDA80`). 25 sets have count 0.
+- FSTS: `'FSTS', u32 count, u32 0x20, u32 names_off (=0x20+16*count), u32 names_size, 12 x 0`, entries
+  `(name_off, data_off, usize, csize)`, names, pad to 16, RAI blocks each 16-aligned.
+- `gundam.idx` carries a mirror of the set table at `hdr[4]` (`0x667f0`): same layout, records
+  `(name_off_in_idx_strings, 11, off, size, count)`; must be updated with fileset.dat.
+- `fileset.md5` (1502 x 16 B) is not MD5 of sets or names (tested); left stale, as v1.1 did; the game does not check it.
+### RAI blocks - `tools/rai.py`, `tools/build/rai_enc.py`, `rai_lzss.c`
+- `magic[4] ^ 0x72`, u32 size, payload `^ 0x72`. `RAIB` stored, `RAIC` = Okumura LZSS N=4096 F=18 THRESHOLD=2,
+  ring zero-filled, r = N-F; flag byte LSB-first, 1 = literal; match = `lo | (hi & 0xF0) << 4`, len `(hi & 0xF) + 3`.
+- Encoder = Okumura binary-tree matcher with a zero ring: reproduces **all 44,136 retail blocks byte-for-byte**
+  (183,608,827 B compressed of 312,864,051 B). Retail RAIB/RAIC choice: RAIC iff LZSS output < plain size.
+  C ~12 MB/s; pure-Python fallback ~0.2 MB/s, identical output.
+### gundam.dat / gundam.idx / gundam.md5 - `tools/build/gdat.py`
+- idx: `PIDX0`, u32s at 0x08 = `[2, 0x70 nodes, 17488 nodes, 1, 0x667f0 set mirror, 0x8cd4, 0x6f4c4 strings, 0x5dbd]`.
+  24-byte nodes: dir `(1, name_off, child_count, first_child, 0, 0)`, file `(0, name_off, 0, dat_offset, size, 0)`.
+- dat: plain bodies, sector aligned, zero padded. md5: MD5 per body in depth-first node order (17,347 files).
+  One zero-size node (`voice/o__kgk/518.at3`) shares its offset with `519.at3` (never rewritten in place).
+- Files only in gundam.dat that we change: `data/menu/mission/event/event.csv` (crawls), `data/ark/option/tips_gim/*`
+  (95 HOW TO pages); 187 gundam.dat GIMs are byte copies of fileset ones and get the same replacement.
+### ISO - `tools/build/iso_write.py`, `build.py`
+Single PVD, no Joliet. Changed files are written in place, grown in place by moving small blockers, or relocated to the
+end; directory records and PVD volume size updated; SHA-1 read-back, overlap check, optional pycdlib open + extract.
+`build.py selftest-noop` re-encodes everything and proves retail equality. CHD: `tools/build/chd/iso2chd.py`
+(chdman createdvd equivalent, 2048-byte hunks) + `chdverify.py`.
+
+## 2. Text
+### CSV - `tools/text/csvparse.py`, `insert.py`
+- cp932, CRLF, `,` split; `CsvCategory,<name>` sections, next line = field names; files with no CsvCategory use line 0.
+- Loader [dis] `0x48558` (from `0x49728`; second scanner `0x49860`). Cell unescape `0x48B34`: `"` toggles quote mode and
+  is dropped, `""` inside quotes = literal `"`, `\n` (backslash-n) = newline. **Only `event.csv` is read through the
+  unescaping path in practice**; inst_mission/charamake/... print quotes literally (v0.5 bug #2). `insert.py
+  --quote-csv` is used only for the gundam.dat step.
+- Comma alias: English `,` is written as `0x60` (backtick, unused in all game CSVs); the patched table maps 0x60 to the full-width comma (SJIS 8143).
+- Record id `csv:<path>:<line>:<col>`; `gd:csv:...` for gundam.dat-only files.
+### FES 4.21x scripts - `tools/text/fes.py`
+Pool offset = u16 at `0x12`; pool = NUL-terminated cp932 strings to EOF. String operands: the u16 after an instruction
+word whose low u16 is `0x0058` (message/object label) or `0x002D` (object/name). Insertion appends English to the pool
+(identical strings shared) and repoints every operand (asserting the old value); pool offsets must stay < 0x10000.
+Record id `fes:<path>:<pool offset>`.
+### Text engine - EBOOT [dis]
+| VA | role |
+|---|---|
+| `0x90FE0` | main j14 string draw (loop `0x91110`): 0 end, `0x0D` skip, `0x0A` newline, `{` -> control parser `0x909AC`, SJIS pair -> code-list lookup, single byte -> table `0x3330E8` |
+| `0x90C30` | advance(ctx, font, char, size); retail j14: lead 0x81-9F/E0-FC -> size, `(`/`[` -> size - size/2, others round(0.8*size) |
+| `0x916C8` | fit-to-width wrapper (51 callers): measures (`0x92704`) and scales char width when wider than the box (squeeze, never clips) |
+| `0x925C8` / `0x92704` / `0x927D0` | measure one line / max line width / clip (writes NUL at limit) |
+| `0x909AC` | control codes `{C=RRGGBB}` `{CE}` `{B=..}` `{BE}` `{S=..}` `{SE}`; a missing `}` stops the draw |
+| `0x8FF80` | draw one glyph (page = idx/2048, CLUT = idx&1) |
+Fonts: descriptor pointers at `0x3AE2DC[id]`; j14x14 desc `0x3AE448`; 4bpp texture, two 2bpp glyphs per cell, 32 cols,
+6,953 SJIS codes in the code list `0x3AAC64`, buckets by trail&0xF at `0x3AE2B8`. **No ASCII glyphs**: bytes
+0x20-0x7A map through `0x3330E8` to full-width SJIS. e-fonts (e06x06/e06x08/e10x10/e10x12t/e10x12w) are ASCII
+proportional via a (left,right) bearing table at desc+0x28 (HUD/number renderers).
+
+## 3. EBOOT patches (all in `patches/eboot_en.json`)
+Module: relocatable PRX (`e_type 0xFFA0`), base VA 0. Seg0 file = VA + 0xA0; seg1 (.data/.bss, VA `0x39D940`) file =
+VA + 0xC0. R_MIPS_32 words store `target - segbase[addrbase]`; HI16/LO16 pairs likewise; R_MIPS_26 for j/jal.
+New code uses PC-relative branches only (no j/jal/lui-of-address), so it needs no relocations.
+### VWF (`tools/eboot/vwf_build.py`, `apply.py`)
+- **NEWADV** at `0x8FE74` (dead code: no callers, no relocs in `0x8FE74-0x8FF4F`), 44 instructions + 48-byte 4-bit
+  width table **WT** at `0x8FF20`: e-fonts -> original `0x90C30`; byte 0x20-0x7A -> `WT[c]`; lead 0x81/0x82 -> trail read
+  via `t0`, code searched in `0x3330E8` -> same width; else original routine. Returns `(w*size+7)/14`.
+- Call sites switched: draw `0x911D0`, measure `0x92688`, clip `0x92850`; the char pointer is passed in `t0` by
+  replacing unused `move a0,..` at `0x911C8`, `0x92680`, `0x92824`, `0x92898`.
+- Draw: `0x91488` -> `b 0x915D0` (single-byte glyphs drawn unscaled at pen x: removes the 0.8x squeeze and the `(`/`[`
+  half-cell shift); `0x91408` (0x60 forced to a box glyph) disabled; `0x91560` jump table bypassed.
+- Table `0x3330E8` entries fixed: `$ & < > @ ^` and `` ` `` -> full-width forms (backtick -> full-width comma, SJIS 8143).
+- **SPX** at `0x8FF58-0x8FF7F` (dead words of the old 0x8FF20 helper; `0x8FF68/0x8FF6C` keep their relocated
+  `lui v1,0x33 / addiu v1,v1,0x31ac`, executing them only clobbers v1): space after a byte with `(prev & 31) in {6,18,20}`
+  (f r t, also F R T 2 4 &) -> width index `0x5F` (5 px @14), else `0x5E` (4 px).
+- e-font space: `0x90D7C` `sra v1,a3,2` -> `sra v1,a3,1` (5 px @10, 6 px @12).
+- Font: 91 full-width glyphs re-cut as left-aligned proportional glyphs from the game's own art (custom: hyphen,
+  upright `!`, comma with tail, narrow `/`, 7-px `_`; `1` centred in 6 px; r/f/t at ink width; space 4 px).
+  Widths @14: space 4, a8 b9 c8 d8 e9 f5 g8 h8 i3 j5 k8 l3 m12 n8 o9 p8 q9 r5 s8 t5 u8 v9 w13 x9 y9 z9.
+  `vwf_build.py` regenerates the font from the retail font file; the repo checks its SHA-1.
+- Off-limits for other patches: `0x8FE74-0x8FF7F`, `0x90D7C`, `0x91408`, `0x91488-0x9148F`, `0x91560`, `0x911C8`,
+  `0x911D0`, `0x92680`, `0x92688`, `0x92824`, `0x92850`, `0x92898`, table `0x3330E8-0x3331A3`.
+- Verified [emu] (`emu_check.py`, `emu_pair_check.py`): 152 pure-Japanese strings draw identically (glyph indices and
+  pen x) on retail vs patched; English: measure == draw extent, right-aligned start == x - measure, no squeeze;
+  full-width Latin == ASCII; control codes skipped by the measurer.
+### Strings (`strings_inv.py`, `strings_inv_extra.py`, `eboot_text.py`, `build_eboot.py`)
+- Inventory 10,561 entries; 1,855 referenced Japanese strings; refs = pointer words (w32) and lui/addiu pairs (lo16
+  with hi16 location and "shared lui" flag); `inner_refs` = pointers into the middle (suffix-merged strings: never edit
+  in place).
+- Policy: in place when it fits `slot_bytes` and has no inner refs; else relocate to a freed slot or to a **new PT_LOAD
+  segment** appended at VA `0x16C2000` (after .bss; program header table moved to EOF, `e_phoff/e_phnum` updated).
+  Pointer words rewritten as `new - segbase[addrbase]`; HI16/LO16 rewritten when the lui feeds only this string;
+  shared lui -> only a free slot in the same 64 KB window, else FAIL. Relocation entries are untouched.
+  v0.5.1: 1,836 in place, 521 relocated, 1 FAIL (`eb:333008`, code points at +8/+12 and its lui is shared).
+- Record tables (no per-string pointer, in place only): MISSION VA `0x2EC1EC` (file `0x2EC28C`), stride `0x88`, 253
+  records (0-181 missions, 182-243 stage names `mv_*`, 244-252 dev/test): `+0x00` title char[0x30], `+0x30` u32 id,
+  `+0x34` char[8] code (`me_0400`; `+0x35` series letter read at `0x881B8`). Code indexes it as
+  `lui 0x2f / addiu -0x3e14` + `(idx<<7)+(idx<<3)` (e.g. `0x881A0`, `0x9ED90`, `0x2210F4`). PILOT VA `0x364FC4`, stride
+  `0x54`, 316 records, `+0x00` name char[0x20], `+0x20` ptr. 289 names translated in place (longest 33 B).
+- Overrides: `eb:3963fc` default pilot name "New Pilot" (copied by a fixed 17-byte inline memcpy at
+  `0x239A58-0x239AD0`, OSK limit 10 chars), `eb:3966c4/c8` gender "M"/"F" (field ~1 full-width char wide),
+  `eb:3961c0` "◆Question %d" (◆ = SJIS 819F, not in `0x3330E8`, so NEWADV falls back to the 14-px advance).
+- Name entry limits [dis] (OSK setup `0x85B94`, limit -> OskData+0x30): pilot 10 (`0x23B3E0`), squad 10 (`0xA4828`),
+  room 12 (`0x2273CC`), title 1 (`0xB3914/0xB3984`).
+
+## 4. The lookup-key bugs (v0.3 #23 battle crash, #21/#19 prologue hang)
+- Mechanism: CSV sections and columns are found by **name** using strings in the EBOOT; cell getters `0x48160` (int)
+  and `0x481E8` (string), column index lookup `0x478EC` [dis]. A translated key misses silently: getters return
+  0/empty, so the mission loader built broken objects (crash) and the crawl got no text and a zero/garbage length.
+- Battle crash: data/generator + data/locate column names `eb:392e5c-393038` (keys such as display name,
+  main weapon, durability, pilot, faction, spawn method, route, formation...). Also HOW TO categories
+  `eb:397e58-397eb0` (tips_data.csv; symptom "page 1/0") and charamake categories/aptitude columns `eb:39603c-3960f0`.
+- Prologue: loader `0x9CDF0-0x9D1DC` opens `eb:38a5ec` (event.csv path, `0x9CE0C`), category `eb:38a610` "prologue"
+  (`0x9CE30`), row `g%s`/`ID`, then columns by name: scroll direction `eb:38a654` (value compared via strcmp `0x2A6130`
+  with up/down/left `eb:38a664/668/66c` -> mode 3/2/1/0 at +0x38), scroll speed `eb:38a674` (+0x1C; crawl length +0x2C =
+  speed*10), text 1/2 `eb:38a688/694` (copied by `0x2A619C` to +0x40/+0x440). event.csv lives only in gundam.dat, so
+  the first key scan (fileset only) missed it.
+- Found by: component bisect ISOs (`tools/build/bisect.sh <ver> noFES|noCSV|noIMG|retailEB`): prologue hung on v0.4,
+  noFES, noCSV, noIMG; worked on retailEB -> EBOOT. The battle crash was fixed first (v0.4) after the HOW TO "1/0"
+  symptom exposed the class of bug; the prologue loader was then located statically.
+- Fix: `translations/eboot_keep_jp.json` (88 ids; maintainer file `work/tl/merge/keep_jp.tsv`), generated by
+  `tools/text/find_eboot_keys.py` (rule: original string equals a CsvCategory name or header cell of any original CSV in
+  fileset **and** gundam.dat, plus three whole key tables; `--suspects` lists EBOOT strings that appear as CSV values for
+  review). Verified: all 88 byte-identical to retail in EBOOT_en.BIN; loader code `0x9CD00-0x9D1E0` unchanged.
+- Related: `inst_skill.csv` column 0 (skill-name key) carries the same English as the EBOOT skill-name table
+  `eb:390c7c..` (`translations/text_extra_ids.json`); `data/mission/*` numeric_battle id cells stay Japanese.
+
+## 5. Images
+### GIM - `tools/img/gimcodec.py`
+`MIG.00.1PSP`; blocks 2 root / 3 picture / 4 image / 5 palette / 0xFF info (u16 id, u16 0, u32 size, u32 next,
+u32 data_off). Present: INDEX4 and INDEX8 with RGBA8888 palettes (16/256), swizzled (16x8-byte blocks) or linear;
+11 map textures with a second RGBA8888 picture. Round trip decode -> PNG -> encode (original as template) is
+byte-identical for 11,084 fileset + 313 gundam.dat + 328 .gfp-embedded GIMs.
+### ARK - `tools/img/ark.py`, `ark_patch.py`, `layo_render*.py`
+`ARK ARKF`: TEXS (32-byte texture names), TXOS (0x30-byte sprite rects: [2] tex index, [3..6] u v w h, [11] sprite id),
+LAYO: payload name[32]; u32 hdr[9] at 0x20 = (?, ?, ?, ?, node_count, layer_w, layer_h, node_size 0x50, keys_off);
+node (0x50 B): u32 size, u32 type (5 sprite, 4 sprite/child-layer ref, 1/2 rect/group), name[32] at +0x10,
+i32 w, h, pivot_x, pivot_y at +0x30, sprite id at +0x40. Keys per node: u32 60, u32 nkeys, keys of u16 size 0x34 +
+u16 0x14 + ints: [5] x, [6] y (top-left in layer), [7] colour/alpha, [11]/[12] scale %. **The sprite rect is scaled
+to the node's w x h**: widen TXOS and the node together.
+Edits: charamake.ark (Pilot Edit labels, Gender label x 197->184), p_menu.ark (pause), taisen_0.ark (VS), shop.ark,
+tips.ark (HOW TO categories), result_0.ark (results); all applied by `build_out.py` from `spec['arks']`.
+### Rebuild
+`gen_spec.py` (+ `spec_r3.py`, `translations/title_cards.tsv`) -> spec JSON (wording, rects, styles: Roboto Condensed
+Bold / Italic Bold, Liberation Serif for the EXAM cut-in; ink sampled from the originals) -> `relabel.py` (clear modes
+transparent/sample/rowmode/colcopy/inpaint; outline, shadow, glow, gradient, auto-fit, shared group sizes; pixels mapped
+to the image's own palette; only edited rects change) -> `build_out.py` writes every byte-identical copy in both
+archives. HOW TO: `tools/img/howto/build.py` re-typesets the 95 INDEX8 371x220 pages (`pages_*.py`; per-page checks:
+same size/format/dims/swizzle, palette bytes unchanged, decode == source PNG). All results are checked against
+`patches/images_expected.json`.
+
+## 6. Building from this repo
+```
+pip install -r requirements.txt
+tools/repo/build_public.sh ULJS-00281.iso ULJS00281.BIN v0.5.1
+```
+Steps: `tools/setup_vm.sh` (copy ISO to `~/w/base.iso`, MD5 check, decode fileset.dat -> `~/w/fs`, gundam.dat minus
+.at3 -> `~/w/gdall`) -> `tools/repo/restore_work.py` (inventories from your files, sha1-checked; EBOOT runs; font via
+`vwf_build.py`; title cards; HOW TO sources) -> `gen_spec.py`, `build_out.py` (cwd `~/w`), `howto/build.py`,
+`verify_images.py` -> `tools/build_version.sh` (insert CSV/FES with `--comma-alias 0x60`, gundam.dat crawls with
+`--quote-csv`, font, images, ISO with `--eboot`, CHD + verify). Typical: decode ~3 min, images ~1 min, ISO+CHD ~1 min.
+
+Verification done for this commit: built with `GAS_TL=<repo>` from scratch inputs; every staged CSV/FES file, the font
+and the EBOOT were byte-identical to the v0.5.1 build; 13 images differ by design (spec snapshot from the v0.6 polish,
+listed with `v0.5.1_sha1` in `images_expected.json`).
+
+**Needs the private work tree** (not reproducible from the repo alone): `tools/text/merge.py`, `prepare_text.py`,
+`wrap.py` refits, `tools/eboot/build_eboot.py` (string build from the Japanese inventory + glossary),
+`records_tr.py`, `strings_inv*.py` outputs, `tools/tl/*` glossary building, `gen_title_cards.py`. Maintainers export the
+public data with `tools/repo/export_from_work.py`.
+
+## 7. Dead ends and lessons
+- v1.1 (an older partial fan patch) was used only as a reference; its '@' comma alias and 0.8x-squeezed ASCII were
+  replaced by the VWF and backtick alias.
+- Quoting every CSV cell (v0.5) to get real commas/quotes: most CSVs are read raw, so quotes were printed (v0.5.1 fix).
+- Inventory filter that dropped strings containing bytes 0xA1-0xDF (meant for half-width kana) also dropped SJIS trail
+  bytes -> 213 mission/pilot names missed until the v0.3 playtest.
+- Key scan over fileset.dat only missed gundam.dat-only `event.csv`.
+- Widening TXOS without the LAYO node -> squeezed labels (v0.1 Pilot Edit).
+- The HOW TO topic colour (black vs blue) is not a bug: `0x253DC4` -> `0x88260` bit test of save+0x2998 (read/unread).
+
+## 8. Known issues (v0.5.1)
+- PPSSPP only (decrypted, unsigned EBOOT).
+- Unseen in game: MISSION COMPLETE after a win, network screens, some shop tabs; results "FUNDS EARNED" label ~20 px
+  left of the other labels and the original TOTAL art partly under a divider.
+- Tuning portrait tag for 00 units read "GM ONLY" (JP: Gundam Meister only) - fixed in the v0.6 specs.
+- 13-17 long official titles are 1-16 px wider than the widest Japanese title and may be slightly squeezed.
+- A small mark after some EXTRA mission titles (likely a status mark drawn by the list, not text) - unconfirmed.
+- Prologue 0079 narration wording not checked against the official dub.

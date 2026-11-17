@@ -1,0 +1,8 @@
+# Python 3.10+
+numpy
+Pillow
+capstone
+pycdlib
+zstandard
+# optional: only for the emulator regression checks in tools/eboot (emu*.py, records_check.py)
+unicorn

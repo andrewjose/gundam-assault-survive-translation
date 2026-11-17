@@ -1,0 +1,1639 @@
+jp_sha1,en,short_en,category,era,confidence
+6810b9497b83cdbde0a524b1625357e977bb5bc4,Crossbone Vanguard,CV,faction,UC0123,high
+f3edeb8c925ff1c4df14088bb19a42bac4d228fa,Celestial Being,CB,faction,AD,high
+4bcce45f17b23e8add9b3a53dea18db13f54b534,Anaheim Electronics,Anaheim,faction,UC,high
+e01ca94476dd66ac488aaec68b638cd5974144e0,Earth Alliance,,faction,CE71,high
+0ead7d2b02921de1e79bc680d9bbdb85735e0c60,Earth Federation,,faction,UC,high
+9dd771705eb4a5cb4c6c75e8f7f4e48af537a9f7,Earth Federation Forces,Federation,faction,UC,high
+deabc3ad92c7305700660d73698ed5044300520b,Earth Federation Space Forces,Federation,faction,UC,medium
+1dedb12a29f7ef7fb6c92aef822361ecb3ac1551,Earth Federation Government,,faction,UC,high
+7a36aa4321df9816b0a40fa94185ecfcff7274d6,Federation,EF,faction,UC,high
+4c843f5009862fe7ed0e27506fdcc1097d038c52,Principality of Zeon Forces,Zeon,faction,UC0079,high
+bddbcc219e7b2babed55ce60ae9688c32d455f97,Principality of Zeon,Zeon,faction,UC0079,high
+92b6f56e7efa1c616973cad7ff14a816c2d8c522,Republic of Zeon,,faction,UC,high
+e00d5b5c3bb6f61354a58ecc167823527856b0cb,Zeon,,faction,UC,high
+541b03d4ba4a9737c96542c310afeb90851d10bc,Delaz Fleet,,faction,UC0083,high
+504eeee30fddc3ed124378da9e354d3b26bf09c0,A.E.U.G.,AEUG,faction,UC0087,high
+bcac4fd122aa2333b13382edf0dab1ed90740c18,Titans,,faction,UC0087,high
+8c7ff8cd69e3229777d4efc303427aa97249bf3d,Axis,,faction,UC0087,high
+35131ac697ce60b54169e28945dc7721cf3938ec,Neo Zeon,,faction,UC0088,high
+5e150b275c790269a6b5fbf9a42f09b0660c436a,Londo Bell,,faction,UC0093,high
+fa53173cd0d2a0a3b2e52b879da99541b05e150d,Black Vanguard,BV,faction,UC0123,high
+1f85eac7c17e9a88e7b7e155996167687941c6f7,ZAFT,,faction,CE,high
+599a63bfeef775b8071bb80ce5678bb26b8a26a7,Earth Alliance Forces,Alliance,faction,CE,high
+a5b00bc9e8b6a941e0c527a9945ea019eee60f10,Alliance,,faction,CE,high
+97b7daba9734b73d5bc86712cc287134ef3752c2,Orb,,faction,CE,high
+535557b74024774de33bd2a2024f3ecfe15e2c5b,PLANT,,faction,CE,high
+fd382fbc8a9883873ba3ee53191a5b572d8ca5d4,Union,,faction,AD,high
+db7ba40e4b0854c931540754f37fff32fff31013,Human Reform League,HRL,faction,AD,high
+9ed5e4bad95e77db73b96367b99516bb985accaa,HRL,,faction,AD,high
+a75065e59900b8700988d0cffe707b11de07cbb3,AEU,,faction,AD,high
+760963ce51d9d81864dd1d5a4e06cb3922c12fa0,UN Forces,,faction,AD,high
+66e20c8cf2ae4e0ac93a96056c041826b570dafd,Black Tri-Stars,,unit,UC0079,high
+5a4e8a8aa10ec2e44207d78879694ab0b8676b43,White Dingo,WD,unit,UC0079,high
+6261b46ba0e47f6e91f90caf730c69b3906a0a0a,Blue Team,,unit,UC0088,medium
+d79fcd0fcbe69e746af7831be1f17576d733dc49,Green Divers,GD,unit,UC0087,high
+ec31558e193a461ae81e1c0ad8e4328f2d89bbdb,Ohio Squad,,unit,UC0079,medium
+b3af6d435c5f85088773462ff540e67d788e0fbe,Mad Angler Corps,,unit,UC0079,high
+e94b865ccf9dad67af943006ef141bebe0483740,08th MS Team,,unit,UC0079,high
+0a964d6a6fccb9217eab2a3148c563620f3d35d8,Heliopolis Defense Unit,Heliopolis Defense,unit,CE,high
+09e86104287f1e10d3877de01d1ef65854f4ff9a,Archangel Team,,unit,CE,high
+50443d7f37f23ed2259d0f824c95730e6aa5787f,Eternal Team,,unit,CE,high
+6bed89ba6a13fb0049345a87523a3dd511e497b0,Le Creuset Team,,unit,CE,high
+8a6c89591e07103b6d0dae1d57602f770cbd97f8,ZAFT Special Forces,,unit,CE,high
+dc33987ee000692e2c8ed752e6dd87edbe980a43,Vesalius Team,,unit,CE,high
+05b5175676e06c3b12399ac4693b7ba83bb53b60,Gundam Meisters,,unit,AD,high
+963f4bedf2ecb23dd235df32009fb92b2c90d46e,Chobu,,unit,AD,low
+1e6b01441bb6d5319dff5d8f6cb7b9a91a7b09e7,Overflags,,unit,AD,high
+a9b5d6460600f6f8a4317727e31bd8c8914b1a15,Gundam Sweep Unit,,unit,AD,medium
+dee933a5b9d8677a60a014f62961734dfacf2b47,Operation Stardust,,event,UC0083,high
+81674d79cc69276538be6c4d379830f9bd488597,Operation Maelstrom,,event,UC0087,high
+ca4eae9b95414c8e9932acbdaa4df3f42b4a94ab,Operation V,,event,UC0079,high
+8b4032211cdfc57421bf716f93b9800243a8a5ca,Gundam Development Project,Gundam Project,event,UC0083,medium
+fb45e4f7c05a35d49084291d56b1e388e45d7ab3,First Neo Zeon War,,event,UC0088,high
+cbc7b3b5c52a17e97905c476c37cfb8b83569c3d,Char's Rebellion,,event,UC0093,medium
+87063e1e84a5f49d2096882752f60a1820187006,Bloody Valentine,,event,CE71,high
+57a06931f8c93a22e44cb4549a0a731a65a15251,Cosmic Era,C.E.,event,CE,high
+a9a99d83c2f36ec634e8680d6bd54d9d3069fb99,One Year War,,event,UC0079,high
+2b5b6cd122b922921f04218bad8e086fb677c631,Universal Century,U.C.,event,UC,high
+b583f60143501aaf6b672c3f8f46398f1029a685,Gryps Conflict,,event,UC0087,high
+95cc7948a1ff6aedbca9e28f6f7d44c0433b1390,Delaz Conflict,,event,UC0083,high
+9cf432b36de13af4473f93365ee2b53e7824d981,Operation British,,event,UC0079,high
+9f5c6d862d9b9af46f33b7d2505b068596906c4a,Battle of Loum,,event,UC0079,high
+8d0fe4d4aecb6883bce248c809e93b4dbd3c5a67,Antarctic Treaty,,event,UC0079,high
+6ea6c4c557cb62a3a059d925803ec192b8f165cf,Operation Odessa,,event,UC0079,high
+6f991073f38d45db8bcad37da5e5fe5329611e86,Operation Star One,,event,UC0079,high
+35ed92b11368fe7e299ce8b9fbb0994148d32773,Operation Cembalo,,event,UC0079,high
+6b592363230769232de870605d02406d7d47b0ea,Fleet Review,,event,UC0083,high
+80a39deff87e097b505f620c5efcfae7207b6c37,Operation Apollo,,event,UC0087,high
+f2284997548cf536cf3a9a5e8f456e6f1535e47e,Dakar Speech,,event,UC0087,high
+2f8b2867060a534a6dfe75c7f96341d3bf05b6f1,30 Bunch Incident,,event,UC0087,high
+3988def71ed406ddbcc4e8826f73ac0dd2537bdd,colony drop,,event,UC,high
+a47f2672fcca3d7b803b567fb0f3360d5612f742,Green Noa,,place,UC0087,high
+aae40d82e6777fa212e52acf94b1a01d6b02df5d,Shangri-La,,place,UC0088,high
+a83a5c18bfee8a91779dd57e7a91c2ef72bc567b,Fifth Luna,,place,UC0093,high
+245cf9fba884a52ce8148daa8cf1ee5115cbe3ab,Pezun,,place,UC0084,high
+e62034c7586d74b3e0e2edede40fd969f0ae6a8f,Ayers,,place,UC,medium
+886e05dde3ba99969cd850b2c5121358b6bcaaed,Torrington Base,,place,UC0083,high
+29b8354a18da42dd93d386f35e2c2fdedab8c869,Green Oasis,,place,UC0087,high
+f9a48b6e86c3da1a93c35e816aaa2a57dd807485,Sweetwater,,place,UC0093,high
+4dcb1761b12fdd5042b565671bf6d992969a6d5f,Cosmo Babylonia,,place,UC0123,high
+086ed421326f107e88e5264673d88e34dcf51c53,Junius Seven,,place,CE71,high
+a8da651e947be498aefec4360f20cf914157b02e,Earth Sphere,,place,UC,high
+b797de199a3a9c5588bd0cfa0dc8a7d50af92ee0,Side 1,,place,UC,high
+d67a7998d1da3d310845047fdf446111dd0d2ed8,Side 2,,place,UC,high
+c9801d20be885882939ad7267d9fbdabbf46570b,Side 3,,place,UC,high
+950e6e0bb46e6d19b70cb0097929bfeeebfa7de1,Side 4,,place,UC,high
+47fbcb1742b86f11523a226dd0162d770c85fd36,Side 5,,place,UC,high
+e8cfdcad01848b41be512eb2925d584601ed5322,Side 6,,place,UC,high
+efef57bba602838e5d53e7275cc35be741013cdb,Side 7,,place,UC,high
+6bee1fb163b9a93f03808e96536b412c24555468,Eurasia,,place,UC0079,high
+e884288b1ab2452cfb0dfc706bed5ebbb39cd293,Europe,,place,UC0079,high
+4af60396b22a4fd5cba67582d1a216377b67c4a0,Odessa,,place,UC0079,high
+2f83d9071cb27187dec4998552de451ebfccc426,Jaburo,,place,UC0079,high
+7a1ab55ff3487e17a8bfb29445aa4c674f156006,Solomon,,place,UC0079,high
+17e425eee88bb2f198dd6458c3e2fcba96b32dc6,Konpeitoh,,place,UC0083,high
+3eeac8d850103aa17aa459310d954d1503c42600,A Baoa Qu,,place,UC0079,high
+7827d5603256dd7a2e4a508cb04a0f0858a4d035,Luna II,,place,UC,high
+cbb7064707226f770f494b84d5cd068debf1adb9,Luna II,,place,UC,high
+79986ede5e894c6e5a4d5d01001e9185114a4f99,Granada,,place,UC,high
+4887fe8a4a7d8985cf730b48a16c7eae26ddddc9,Von Braun,,place,UC,high
+cf9d2697f24caabdfc3f35267d22cfeb9739bb1d,California Base,,place,UC0079,high
+796d382e4430e367de7be583855087b9a70c2add,Torrington,,place,UC0083,high
+8bc38a3c51a51086ea15e127d419fb84dfd20035,Gryps,,place,UC0087,high
+099368357fcb141761385a0271d8c292033a49d7,Kilimanjaro,,place,UC0087,high
+cf8374ebcea2635f8ab09455087d4bd2bcdf7daa,Dakar,,place,UC0087,high
+8339628af2f01eece1baa706905b0b6638235d6a,Zedan's Gate,,place,UC0087,high
+aa84f772cec4af7a99eb7b765e53c7298f2c1f3a,Tigerbaum,,place,UC0088,high
+dd52b0aa028d1dc54b06eb4c2528a7b4984a8285,Core 3,,place,UC0088,medium
+d69a26f5cc1e08136a3bf9ed4312f41ac831c3ab,5th Luna,,place,UC0093,high
+9fd68aaf985e983a8e34fc7bbe370cc1ecd381f7,Frontier I,,place,UC0123,high
+3df12470ea794fdd2ae72aa5be681d4ff15378e4,Frontier IV,,place,UC0123,high
+35e5f583cfbeb9b44760fd40adc75045e2e2845d,New Hong Kong,,place,UC0087,high
+4d7124ad36d71adbcc5e07844bd3006422ad9495,New Yark,,place,UC,medium
+00349a5d910ee9e1d89adddda7ea6f6695e72c8c,Londenion,,place,UC0093,high
+293d5a5180a97c65b56c4323d137b1b5b822907f,Mahal,,place,UC0079,high
+7eef50e9addaa8e6c4ec18116e74dbfa9ab2fe91,Iffish,,place,UC0079,high
+5aeafa183740288403225840b80e0d271a888f42,Anmann,,place,UC,high
+21dfe95020087ea3e846907f7130761f6de1c73e,Endymion,,place,CE,high
+806170ed89ceb955ddcd58ad9ebf863665460a30,Kimberide,,place,UC0079,medium
+98cd7b749cd4b143829a1a854a396fc808e7f80c,Lhasa,,place,UC0093,high
+25b8a9916dd289aac1babf780bd955d32603fa5e,Dublin,,place,UC0088,high
+6ade4520541b30db75d2a5c113d2d6a74340ce29,Texas,,place,UC0079,high
+16f3d716ead4af55c68896f970dd5b25db08ffe4,Heliopolis,,place,CE,high
+9a52b82d7cafac3907d3ccd4d15ecc520fc66385,Mendel,,place,CE,high
+d7f83737005d3a12c07a1dcf2cd3e9373888ab6d,Moralia,,place,AD,high
+780a706bed73814b926443038e4a06014a116551,Skies over Jaburo,,map,UC0079,high
+b15e5650ed426e04503e50056539e270cf83de0e,Ruins,,map,Game,high
+18e7efb6803c6fe888eabf0d1bf771a6509181fd,Gorge,,map,Game,high
+d72f7f19d348e129393f7388d480cfea2b9c267c,Desert,,map,Game,high
+f6d3a16ebe86086f1b9d5d3cae2f94f0a4cfe917,Mountains,,map,Game,high
+15d49d745c186d5736769dc812f6af21ed656a0f,Naval Port,,map,Game,high
+8b37e1a71248cb8aec92d453b8622a0470f48ca7,Archipelago,,map,Game,high
+92747e914b712dedba260f0167d35b0fad3b7806,Jungle,,map,Game,high
+5728589f26d67f9200f3392d71d892ec72875220,Underground Base,,map,Game,high
+6472e3ae01be4bc62b26b915a96b2809a6f9975f,Lunar Surface,,map,Game,high
+1a958e69846c2540496b749da7c7430b7d37291d,Snowy Mountains,,map,Game,high
+a5c31eaf96d57e06bf1a632b79409491b861d466,City,,map,Game,high
+4facafd161ce27edf875035552faca227fafd252,Colony Exterior,,map,Game,high
+846f6d1195b793812f78fcf5c368751cfc5dd324,Fortress Exterior,,map,Game,high
+b297e160015171cfdb7926ba2b285b0523f55d26,Fortress Interior,,map,Game,high
+aa0f178cbc94a4f5a654efffc90d9fe15048cb57,Fortress Core,,map,Game,medium
+e4d8a11afb667f1527d241517c8e68f3391a71ea,Great Canyon,,map,Game,high
+c9b57a1dc595fc1ac42affa244351c6b6bfec33d,Wasteland,,map,Game,high
+efc84771c474d82c2ef445ad0fe30863c3cd319c,Stratosphere,,map,Game,high
+da8418c0bcfa57a8b89873118565792298f3499e,Ground Base,,map,Game,high
+418c025c92539004dbb8fa4afcb016e4e7427b36,Underwater,,map,Game,high
+e33d25cc561ae9ee13334a81877aaf8974fc6c10,Colony Interior,,map,Game,high
+aeea72a688eb5b8d9b8b7f5b7f9db8a32800c18d,Base Interior,,map,Game,high
+efe04bc89f1c0cf0c036b981d13791a1af498971,Ice Field,,map,Game,high
+fab3ba8fdcdc9c32e887475ffb728dad2d4a5c48,Fortress Top,,map,Game,high
+d6f402a5f0d378129a22c1b1fc642b8209dc41af,Space,,map,Game,high
+0c8ccc453b5f790bcbf83e3ba6fec2280509baaf,Deep Sea,,map,Game,high
+3e57193fe921e28875a69f385ff692c9ac17b5b1,Arena,,map,Game,high
+309ec3cbe779c00d1bd28178dc517151c71306e4,Space Mine,,map,Game,high
+9ee171d2c6851a4e8359883d7c69c8affd595df5,Plains,,map,Game,high
+6c07cbf068f62f239aa225052d49883582861e01,Skies,,map,Game,high
+6315dd05246d1c5c621cb487977045bced6b6b6c,Open Space,,map,Game,medium
+b7362b4454c7350487d030dae24645bc2c67780a,Canyon Base,,map,Game,high
+c02a142f8486b784d88cabb74b2c5e0973f24b28,European City,,map,Game,high
+1407e6b8319b16dacec50401ee4c6425f6523c96,Colony City,,map,Game,high
+4219bb52a54601c27a679928185cf8855debc24b,Asteroid Field,,map,Game,high
+c7c5da9f8dd96e8d47d2d576c2037f4e6837e534,Open Sea,,map,Game,high
+a2d45496526f989967d2be8f5b68af204c8fcaf0,Peninsula,,map,Game,high
+7ff2a22a167a0f3802b0f181ddee3d8330c1c541,Naval Port & Island,Port & Island,map,Game,high
+9591eb4831ccef5138550c9ae563dac883a56a23,Open Desert,,map,Game,medium
+708cc3a4dba507de580a0feaaff59701632b571f,Orbital Elevator,,map,AD,high
+6ed644966c7731bf22c5054f310a605b3c296538,Rocky Area,,map,Game,high
+7f2e1ec776e291d1305c662e524300b77b2f4175,Forest,,map,Game,high
+83a46aa95a349a087f1290ebf210e44284f0aa54,Gundam,,ms,Game,high
+04d79cc302dad4143b389f1a74bae789f5b15135,Prototype Gundam,,ms,UC0079,high
+05e0cffc3a1bc50a2b5274262318fd7e3c277977,Gundam (MC Type),,ms,UC0079,high
+5a4abe11e38eaa8b09cf00779dd4550f8c0f7ca3,G-3 Gundam,,ms,UC0079,high
+2d93db430a0bea9e2b3cfa4ea1729665b6f5e18c,Gundam Unit 4,,ms,UC0079,high
+0d73b271c72fb459126faa35b7d8628f1d696429,Gundam Unit 5,,ms,UC0079,high
+3007b5681fe62c737735288977c8899a6fc36eb8,Mudrock,,ms,UC0079,high
+e6991682cf622ce68578fcb237e729ac38a23b71,Gundam Ground Type,,ms,UC0079,high
+47a43a086f65bbe9697a0fcff721250b108ba2c8,Gundam Ground Type (GM Head),,ms,UC0079,high
+4171a6fcb32402325ef05c0f73c987636e1cdce0,Gundam Ez8,,ms,UC0079,high
+315fd359fee505d99a3c300c3cd99a8ecefafa15,Alex,,ms,UC0079,high
+8facb3266f3567f8302737aceb619fd29be16a09,Full Armor Gundam,,ms,UC0079,high
+e7909f21475092309c004e3afa9fedf53b29fd4c,Guncannon,,ms,UC0079,high
+6163e514633011fb36908396c82f7b9df2320116,Guncannon MP Type,,ms,UC0079,medium
+1b60e4a1966afa72cb6a69b61111b38751442636,Guncannon MP Type (WD),,ms,UC0079,high
+360c350e94925a8986d35abd149af2c5c9c1c15f,Guntank,,ms,UC0079,high
+e6dcfcfa7bdf3d1ad32394ded2e3a5c9dd2fa5c9,Blue Destiny Unit 1,,ms,UC0079,high
+56120d4fbb13a1445238d82d1b8c431937f671f2,Blue Destiny Unit 3,,ms,UC0079,high
+adcee362d88c604af87162f216ba85f25658730e,GM,,ms,UC0079,high
+9df02ef3a0d11d1801918fe4308404b37e65a9dc,GM (WD),,ms,UC0079,high
+fef7fd65b52555e6e864919eeaa67cae70c8cf87,GM Ground Type,,ms,UC0079,high
+3d573908385fcaca7aa74f0f279641ed8552d140,GM Early Type,,ms,UC0079,medium
+d11b11e97b593c0ffb07dc29e50e8432b11d40af,GM Cold Districts Type,,ms,UC0079,high
+8372801e6f3b34176417a268ee722582fe21b6cc,GM Command,,ms,UC0079,high
+401a76384c2d2a4b6d0b537faebd313e831facca,GM Command (Space Type),,ms,UC0079,high
+402bf51356be374306d8e937c50924485908b1d2,GM Sniper II,,ms,UC0079,high
+b739855bccacb2ed95b44af80009199278fd5673,GM Sniper II (WD),,ms,UC0079,high
+5cebab6c38914faf8c3b1534c4b5d9cf75874662,GM Cannon,,ms,UC0079,high
+d36f5adb8aa364c288c1d2984720f63bc83adde1,GM Cannon (WD),,ms,UC0079,high
+452da2f1c6b61cf4855427f5b81d1858d57ac873,Ball,,ms,UC0079,high
+1b1c1d5030e544724959cbd10c08353ac244baaf,Ball Early Type,,ms,UC0079,high
+64ce0a14d75cbcbde0528af3179687874a5321ab,Shark Mouth Ball,,ms,UC0079,medium
+9ddbd3a3369832a40fea585ce92dce38d76e4e9f,Type 61 Tank,,ms,UC0079,high
+adeb98b59685ecfd89bf87809efd888ff18f2e78,G-Bull,,ms,UC0079,high
+a9f1ad96f10ef383d22700a3ba0ad6530e33ed27,Zaku II,,ms,UC0079,high
+9925ee1e3d71cfb18e61fb05b54b6a2c077c0fef,Zaku II S Type,,ms,UC0079,medium
+c0a1f193a59bdc36925ccc78721473e2e9bbf70f,Zaku II S Type (Char),,ms,UC0079,high
+926f9dc60e0c2c60c497593110fd61e218dded9d,Zaku II Kai,,ms,UC0079,high
+16b933f1d90cd1e87f85688096a0e75a2ab07270,Zaku II Kai (Fritz Helm),,ms,UC0079,high
+f1bb1728dafd304a06960b47ca4db3671a209b26,High Mobility Zaku R-1,,ms,UC0079,high
+71e02eead1a7d61cf5aa431c5b3ecf1ddf82c6e9,High Mobility Zaku R-1A,,ms,UC0079,high
+7e86aabf1327cf2015c55de15ab48bd5f6d58945,High Mobility Zaku R-2,,ms,UC0079,high
+29521431abcbb99fc8671e9e9d96e152690f2eb7,High Mobility Zaku (Elliot),,ms,UC0079,high
+5170426607ad4c1a35b76d5dcb286ee0e3261763,High Mobility Zaku (Robert),,ms,UC0079,high
+0499e2fa0b1e3e3cc247eb7eac90cd413073868d,High Mobility Zaku (Gaby),,ms,UC0079,high
+0b55b6c54fda9b1a83d174904fcfb814ec01955c,Act Zaku,,ms,UC0079,high
+a582e51a9ae4c2d722b82d31696d13c4d82e9e2b,Zaku Cannon,,ms,UC0079,high
+4704bc3613154c84c3ed265594918297b15c6d2b,Zaku II (Doan),,ms,UC0079,high
+cb8f2456e22615cdd1c4fb063d15818ef0c61d9f,Zaku I,,ms,UC0079,high
+2896db643bd99632c92b9632f2db038306a9f852,Zaku I (Ramba Ral),,ms,UC0079,high
+5fddaa0297df996311459caf989eff944af4e37c,Zaku I (Black Tri-Stars),,ms,UC0079,high
+6eaea17afe70a60dcd781e380fcc9fce1a987bc2,Zaku Minelayer,,ms,UC0079,high
+1e94679d9362dc33ca8ae2906329d4ac255c3297,Gouf,,ms,UC0079,high
+42494675a3a2e484b67bf59cee61de264ed581cf,Gouf Custom,,ms,UC0079,high
+03c35ee93df86958f472028181e9ac265830b0d4,Gouf Flight Type,,ms,UC0079,high
+ed0fce158667d64140f462c46bbad3e76e538fba,Zudah,,ms,UC0079,high
+39fcb4a9d73926f59b1f31c9b0c6217f2aec755c,Dom,,ms,UC0079,high
+f836a6499dc7eb10a41ba5e045ee3c4f605c0f90,Gogg,,ms,UC0079,high
+9491613a26afa405afedb4f8543c59254255c61d,Hy-Gogg,,ms,UC0079,high
+3cc43a697cc0b89c36da754e0191dfbdd71c91f6,Z'Gok,,ms,UC0079,high
+7086f17ef949066365984a332190d1f56f52fc57,Z'Gok S Type (Char),,ms,UC0079,high
+9fb170673157d1b2052b576fa13ed0dffc10dc48,Z'Gok-E,,ms,UC0079,high
+06997bd0ba1622fc64bb9b4c3290de0abb8797ae,Acguy,,ms,UC0079,high
+a2cb3b7ffd264902ec60be5cfa3df209a8f3178a,Zock,,ms,UC0079,high
+c8198a13b135d327f1e28b62e23119ac05f5501d,Juaggu,,ms,UC0079,high
+792485d871397928c7ef4b1ed9c69b9e5f09b0f7,Agguguy,,ms,UC0079,high
+5aece1b03843ba36f278f959a9f9ed25bf15f8f9,Zogok,,ms,UC0079,high
+0ed10a2e7ecbc6da30027d315da7066ed6437209,Aggu,,ms,UC0079,medium
+d9e744065356dc841e47511e789f4229ec979455,Rick Dom,,ms,UC0079,high
+8c1a0329d39aec1c2f1c9160266be843693374e5,Rick Dom (Char),,ms,UC0079,high
+88d922555e286edd6ec54283b5261aee87e8220e,Rick Dom (Gato),,ms,UC0079,high
+1bdc4974e04065181ad0bb8fc69bbc2d375836d4,Rick Dom II [G],,ms,UC0079,high
+5ddfeffc76eaebd6ea491fea798f089c5d69ae43,Gyan,,ms,UC0079,high
+59bf4059b72a2db6eb90d55d8e7dde74ee9ff74f,Gelgoog,,ms,UC0079,high
+5772d32b35e611763df634bfd51be241510036e4,Gelgoog S Type,,ms,UC0079,high
+f1d9753993a9a53ab829086e2fc2c961d2df0cf6,Gelgoog S Type (Char),,ms,UC0079,high
+ea288e20ce428fe7e7f7c2a299ad4261452cae1a,Gelgoog (Gato),,ms,UC0079,high
+91fe7668e19bca24717a9211abc3ddead5c8c1ed,Gelgoog (Kaspen),,ms,UC0079,high
+53af55b05f55c7159c91f2da73cbebfee63091ef,High Mobility Gelgoog (Matsunaga),,ms,UC0079,high
+15c76abb29f3078f29569ee19043461356398396,High Mobility Gelgoog (Johnny),,ms,UC0079,high
+44b20b2bba48241cb2c7f3b9e42725034d88bdc0,Gelgoog Jager,,ms,UC0079,high
+a74ee514c37048d4c1b2d1019a8011923ed3e451,Gelgoog Cannon,,ms,UC0079,high
+d391f47cb9a7e54d87dea7997a63160b3d6a6002,Psycommu Test Zaku,,ms,UC0079,high
+29c9f031faefe6904a365db5d7072dbfca8a7848,Zeong,,ms,UC0079,high
+5adcf3eae2963344f0abc54bae9d4fd309f26b04,Perfect Zeong,,ms,UC0079,high
+cf7cbf90ed39659c5ad3a43e55321219c6416497,Kampfer,,ms,UC0079,high
+cfc73f93dda7a69b58c5a76c0dbfdd2167cd0d1c,Blue Destiny Unit 2,,ms,UC0079,high
+4adb1cf614ebfeecd1122edde43ea006def93ffe,Efreet Kai,,ms,UC0079,high
+85e5d9d647a6f8166abe10ab01296f3e9b6fbaec,Adzam,,ms,UC0079,high
+cb3abf857797f42094969fd6b5df0ec7ee970b3c,Grublo,,ms,UC0079,high
+ceeba54ea2f9a3a4e05eb7c6e64f7c6294bbea2b,Bigro,,ms,UC0079,high
+8660bb70b4dedfa85fdb41a174a570f0df6aa065,Zakrello,,ms,UC0079,high
+aec340520216588514fda485b77202a6638db6da,Braw Bro,,ms,UC0079,high
+6c70545b411d6518ba2b1cdd64fa6aad10185e5f,Elmeth,,ms,UC0079,high
+209f645bd7d779cd36e6db2363fed7c5b26171e7,Big Zam,,ms,UC0079,high
+4009657afc6cdbd050aa5616abfcd804cd20bf5d,Apsalus I,,ms,UC0079,high
+6d1f8c43142dbc6812418af4a12f84256ad42477,Apsalus II,,ms,UC0079,high
+15af6b7b0c7875881ea28100fcddd9e2afdaadda,Apsalus III,,ms,UC0079,high
+b61cccc7a24a42cdfc7e9290548d4fcf45f762e6,Jormungand,,ms,UC0079,high
+0e1bcca5b3e060e4f0219d312219a971eb2762d3,Zeygock,,ms,UC0079,medium
+cd8ffa3fbb7169c8b0a701fe427abede320cafa5,Oggo,,ms,UC0079,high
+2d0443f0bd6ea3a78151b799c4282dfe80c896be,Big-Rang,,ms,UC0079,high
+eb847c29acb82644bb579cee7fb31198610f9392,Magella Attack,,ms,UC0079,high
+6994f304561ed1193bd05a98dbb21d2d4daf3710,Hildolfr,,ms,UC0079,high
+cdd9af25f2a09d1b62ca3053e47b0b879c07bf32,Gundam GP01,,ms,UC0083,high
+54661186c9404e9b1bf7c7e8c9e2252c4d504a73,Gundam GP01Fb,,ms,UC0083,high
+e5216d97ba6f526b4a2c42c07f67e8dff881ea69,GM Kai (Desert Type),,ms,UC0083,high
+381d8d4b25fc25569fa4ac35cd74939dc866b78f,GM Cannon II,,ms,UC0083,high
+344e1cdb6fe5dba52daace8c067ac188027890d5,GM Kai,,ms,UC0083,high
+bb6be55ccc2dd0683d4b27873b5cbe12555cc93d,Powered GM,,ms,UC0083,high
+83fabaca6acf0f726240bce853c96d0f9d923685,GM Custom,,ms,UC0083,high
+f6273ae0447464c2e8f790fcf65401419abf275a,GM Quel,,ms,UC0083,high
+36c48f0a7ae0eea47e7e4b760b205d5e44632981,Zaku II F2 Type,,ms,UC0083,high
+2c0f61c232624ab6be7e946fb0fed872214f37c3,Gelgoog Marine,,ms,UC0083,high
+5123072d87eb11ff8af33cbf25b8d023ff59844e,Ball (Modified),,ms,UC0083,high
+cb5ff4087e98b4cabb1004dbdba06b395136b23d,Gundam GP03,,ms,UC0083,high
+64f1f3b63684971425bfd28447e0b50bb5412f9c,Gundam GP02,,ms,UC0083,high
+a91f007eb5559cf2eecbc71ef23b9079bcacdf41,Zaku II F2 Type [B],,ms,UC0083,high
+7dee9e0de14cceeb10909f0409f6a91e8be20c25,Zaku II F2 Type (Bitter),,ms,UC0083,high
+f7aa49a4d2c4f0d7db8a5aaf0df0d7fcee59b42d,Dom Tropen,,ms,UC0083,high
+26ad582214a12bb37844290b59d3dfc8d87bfbab,Dom Tropen [B],,ms,UC0083,high
+8d8a792539b2b1649f3ddc3f1b4b8d6cdb4452bd,Rick Dom II,,ms,UC0083,high
+d0a57d21421e68e41237d1c3025dafed6ffabf51,Xamel,,ms,UC0083,high
+1bd0833d11c7b78fa89ed31ad84ee4fd8abf13bd,Gelgoog Marine (Cima),,ms,UC0083,high
+22026b56fccd878bb95c0f93c708f3bee03b5c26,Gerbera Tetra,,ms,UC0083,high
+31f851c7762b3bf4b7e9527615380f7716c46f47,Dra-C,,ms,UC0083,high
+c2e2d00f94463d67f2180fc0ca836e37390f7813,Val Walo,,ms,UC0083,high
+9e18f69cf4ebdb5271ebc4435cbeff200d151c36,Neue Ziel,,ms,UC0083,high
+abff09f58b96fb36087f2a55552d8da5527db101,Gundam Mk-II,,ms,UC0087,high
+6b83b7df73dfd12081a6bd4c8349604bb7f9fc41,Super Gundam,,ms,UC0087,high
+b0129b7cdfd8a214250a553c627698e52aef021f,Hyaku Shiki,,ms,UC0087,high
+e89e04cd04b9c8de712ea5466d6787ce6d3f55ca,Zeta Gundam,,ms,UC0087,high
+f47674b6d3ce0f0ddaee0ddcaf0c086c30c212e9,Zeta Gundam Unit 3,,ms,UC0087,high
+5d13d82c56836735a56a9eefc1ce54757414ff43,Rick Dias,,ms,UC0087,high
+3b0f6f96528e2ffcca0e6334d0fb5adafad6bcc4,Rick Dias [R],,ms,UC0087,high
+e2aecf998608ab56a968ff8111c15c0302d96185,Dijeh,,ms,UC0087,high
+0ac2bff77fb34f525be4cb7ca760a61122768710,GM II,,ms,UC0087,high
+99e6e81e43f39bceffe79ff30ef3b447922dbe71,Nemo,,ms,UC0087,high
+3ee943b041e41522980982dda873f5e4c7b5183e,Methuss,,ms,UC0087,high
+4a2f8edcdceca51e85cab39bcbe87cfd06564094,Hizack (Titans Type),,ms,UC0087,high
+f22a4310f5489c202fd55425f364e0df972d5a1e,Hizack (Federation Type),,ms,UC0087,high
+a28280bd1188d5314b63c4e19a8a2ce30af63038,Hizack Custom,,ms,UC0087,high
+06b66739545319ccb044fd8ab7567087cc2d310b,Zaku Cannon (Space Type),,ms,UC0087,high
+27f143860f092882cf40cd571d5dd61b7c9f860d,Galbaldy Beta,,ms,UC0087,high
+891ae39dbc9aef82980794e12f4e107dc141c06c,Marasai,,ms,UC0087,high
+5cc5983d33c9d759c3a257ed0b03ca21126d2aa4,Messala,,ms,UC0087,high
+1d7ee25bd4211809a7866827f26c4e0072829322,Asshimar,,ms,UC0087,high
+7ab6770cb966af475b52592d37dd0cf81c99db00,Asshimar (GD Type),,ms,UC0087,high
+1892c7def91dd6691e49bcf174ff40bbc51cbe50,Gaplant,,ms,UC0087,high
+f860d8bbf16aeb2b8d907a84669b0d275550157d,Gabthley,,ms,UC0087,high
+f6780799f12ee9af5b44d664d7eab2ca3fb0db71,Hambrabi,,ms,UC0087,high
+ff1e8a4d5e3d41774fc5e0c4f1f8546b047b335f,Barzam,,ms,UC0087,high
+d3881f667be25da875e07e5a92bc49e0933da237,Byarlant,,ms,UC0087,high
+5817929bc2d65a6ad90d06569217e4ae3db0fe83,Bound Doc (Gates),,ms,UC0087,high
+9d738ef49d062043a4e113172cd939307745ab30,Bound Doc,,ms,UC0087,high
+67fa7f8a9b2d90fea456c4706f55c107715cac8f,Palace Athene,,ms,UC0087,high
+aa73b31b3834b5b3a2644c6f3b682d0062c46790,Bolinoak Sammahn,,ms,UC0087,high
+796024a21291d367231984363d97e8c76405bfa9,The O,,ms,UC0087,high
+8eef858dc83bbb0d08fb86df405ed09322c52baf,Psycho Gundam,,ms,UC0087,high
+db7e149340e261d70a3661185e924ebd5e7a0dca,Psycho Gundam Mk-II,,ms,UC0087,high
+940d1deb1e9663955c058be42f394667f05d4936,ZZ Gundam,,ms,UC0088,high
+e937e8950bce8ed9078ef8cff332968d39356200,Full Armor ZZ Gundam,,ms,UC0088,high
+c15cbc22e85b46c949a064291ebe43db9f521de2,Zeta Zaku,,ms,UC0088,low
+8d153f9cd996540ee3cbe6579f44e39ec9c26992,GM III,,ms,UC0088,high
+6520e2ae39c11107309ce6aa756806868a9596a8,GM III (A.E.U.G. Type),,ms,UC0088,high
+1e5c82a206502c115d9b2602c1f4b7b44f5e5ef3,Cattle,,ms,UC0088,low
+139dbbf292796a77a904469a0ed716d52c27fb88,Qubeley,,ms,UC0088,high
+948d1cbc32a6b29626dd488662e00e484a887b4e,Gaza-C,,ms,UC0088,high
+8fb38cb69eb6c2ea61042cd3ed9a50dd95fccf2b,Gaza-C (Haman),,ms,UC0088,high
+ce43172d594b9c0c59b8c42e71d1497c24a12839,Gaza-D,,ms,UC0088,high
+80d217cf53d2d983f3418c1da4a15b1a90002730,Zssa,,ms,UC0088,high
+8de3ab78978a36c1ae2d995b099cf7c3175e6785,Galluss-J,,ms,UC0088,high
+624bc660536d6861ae1e853bce825700e7f56847,R-Jarja,,ms,UC0088,high
+5aefc6bd8d2aaa44e2bdc229de8e7e0af8a9e006,Dreissen,,ms,UC0088,high
+b954b10b712517e2f78ad05e276be1075c217c86,Bawoo,,ms,UC0088,high
+c7f530a117c79eac120b8d569b9861f76c510ea2,Bawoo [G],,ms,UC0088,high
+f747ca85c16806b2ac96d124cac2cf76a71ad916,Ga-Zowmn,,ms,UC0088,high
+1d4fd19c3ffefd82e48f7662d764d81b7108d449,Dwadge,,ms,UC0088,high
+6b1a15288d2d3a80c816241cc83e4f70afe6ab0d,Dwadge Kai,,ms,UC0088,high
+3df60d797985fd5dd1a41f28b2a722c8b9f1a0ca,Desert Zaku,,ms,UC0088,high
+5366981e4dbff9f96777b2faa24a010263a9fee4,Desert Zaku (Blue Team),,ms,UC0088,medium
+de89cebfbc3ca59801070e09872a52e3b001e733,Zaku III,,ms,UC0088,high
+6bb48e977ee1cb5edd45225fa795c29739852ccc,Zaku III Kai,,ms,UC0088,high
+3c7953f39cf0819a9a0d485e8ed112094753d3f8,Zaku I (Tigerbaum),,ms,UC0088,high
+c6fb06fc6433fbcaeae4fdf6adc588449beeb2ed,Gelgoog (Blue Team),,ms,UC0088,high
+5294058c5befc82d6c02d55963f62c1ba171707f,Gelgoog (Masai),,ms,UC0088,high
+892f1270b5556dd143bce876ecf8ad648dafe19b,Agguguy (Tigerbaum),,ms,UC0088,high
+74e71f04363264bc031d5f3378bcda63a568993e,EWAC Zack,,ms,UC0088,high
+2747959658b3c9138a90ac417b36863314ac282e,Doven Wolf,,ms,UC0088,high
+46b135d73872a85b6009abec4fd8acd6f176ef0f,Hamma-Hamma,,ms,UC0088,high
+db64cf25b0ca3c7ae22fe88946ba1496982ecc99,Geymalk,,ms,UC0088,high
+b01eabd87de0c8c3d1ee788f7759d43164b152fd,Capule,,ms,UC0088,high
+8f91ae71c052715d3f44f4a063357f99944ca6b1,ReGelgu,,ms,UC0088,high
+a408ca38387456ac874361836ffc03df8102e50b,Schuzrum Dias,,ms,UC0088,medium
+b244a6e76ad3990b6f5eba68bc734fbf576d174f,Gaz-R,,ms,UC0088,high
+ae42a11daebb5ce40e0e0dafc78204d388451751,Gaz-L,,ms,UC0088,high
+d16eee1ba015a336f00ef784aeddcfeefa53a289,Jamru Fin,,ms,UC0088,high
+5632ab3bbb1c3a5b23dc1dd2cadca3a036f7f779,Geze,,ms,UC0088,high
+b1f2bd5463dedf759cd388a3dba867b920d9df89,Geze (Yazan),,ms,UC0088,high
+f8a0fa2f4a145f683d6a867f7f526d4b7993ba0b,Qubeley Mk-II [B],,ms,UC0088,high
+fd0be1e30394c71d7ef96946cfa6e411c275f8fc,Qubeley Mk-II [R],,ms,UC0088,high
+9beae4014b99a26f980d3e065f2a8919601cf6cf,Mass Production Qubeley,,ms,UC0088,high
+6f4792cf6898900e2fc6b3ac0c220bd4deb69d45,Quin Mantha,,ms,UC0088,high
+15d4b016cc89d43594f09d8331f4ba3654ad413b,Nu Gundam,,ms,UC0093,high
+42b561d82b666b5a2d3538282a80eebaae2b77af,Nu Gundam HWS,,ms,UC0093,high
+9c66194f70306c07dfe0b642ae7db8fe8e0a9626,Nu Gundam DFF,,ms,UC0093,high
+f8447af82741942e54d732f5e89ecacdc033b724,Hi-Nu Gundam,,ms,UC0093,high
+82a9409fe3bbebf74019e28a01a29fdd3fd70188,Jegan,,ms,UC0093,high
+c63e50dfe961f0901e6c5215932e2433b68e8b9e,Stark Jegan,,ms,UC0093,high
+ff3f6f4df74d90d25285aa2af1953acf4eeb1eba,Re-GZ,,ms,UC0093,high
+b0cf99ea4bd5899ad29d8a92e547d79d97680cd2,Sazabi,,ms,UC0093,high
+5d400bb7658e272c3fc1ff3cbc41e3501968f5d6,Alpha Azieru,,ms,UC0093,high
+bd4042bf19b6b34c5bb80bccee665b1f2a5e6826,Jagd Doga [R],,ms,UC0093,high
+6f63967113dca763283ad4a2f7308cb64cc0208f,Jagd Doga [G],,ms,UC0093,high
+0f91d42b51b9afb175484d7012403c2d03bda001,Geara Doga,,ms,UC0093,high
+a17fd7e147b29d0298abdc50ef7ce632ae6b8bb4,Geara Doga (Rezin),,ms,UC0093,high
+cf72eab4d6ba72b877faf1f58358e4fdde82754a,Hobby Hizack,,ms,UC0093,high
+61119d250fa7c1513b8590927dc65084f442dac0,Gundam F91,,ms,UC0123,high
+3d6560dd2156d90f8efc065781f7224a6090a5b7,Jegan A,,ms,UC0123,low
+55107917ea2d5459c80022f04464ac71f3c9b2b5,Jegan B,,ms,UC0123,low
+a3990ba677844366769511b9ca1dee9b6953a23e,Heavygun,,ms,UC0123,high
+9a0fc0b02513ae375c76d8baaee787fd640ef27f,G-Cannon,,ms,UC0123,high
+9b871abb78ea39c471660602a72ff54f03b2b8c4,Dahgi Iris (Federation),Dahgi Iris (EF),ms,UC0123,high
+89dd027db3ee979727eb01df963d43210443062d,Den'an Zon,,ms,UC0123,medium
+f7944cea2c6328604ecabbfdd1cb9e370dd55e45,Den'an Zon (Black Vanguard),Den'an Zon (BV),ms,UC0123,high
+9b254cfb1c72c4864719ad56e0e0564412276bd8,Den'an Gei,,ms,UC0123,medium
+0b97f20fa2f5fe20dea0038ecc1fde6424457c90,Den'an Gei (Black Vanguard),Den'an Gei (BV),ms,UC0123,high
+7ddf5542dad19b19bca88437d2b531502dc5c3ab,Berga Dalas,,ms,UC0123,high
+a9efa8d4296436227d7a5b844f85855aef849a4f,Berga Giros,,ms,UC0123,high
+20ceebc10c1508a511ab8ae06a7adb561d67fddd,Berga Giros (Zabine),,ms,UC0123,high
+93d362707b125f192a0b1030fb127b2ae769c8cf,Dahgi Iris,,ms,UC0123,high
+39dd5b655349ca5845d903429f79b65376d66d48,Vigna Ghina,,ms,UC0123,high
+0443545ac069c813b6a38181f25b9ae80026f689,Rafflesia,,ms,UC0123,high
+40535d633b98eb4e4da5b4086eda7d4905215faf,Aile Strike,,ms,CE71,high
+74e742ff7b444e72da6f22508015eeb975d109c6,Sword Strike,,ms,CE71,high
+7f6b1d64181090c241a5aa8c6598901e58794936,Launcher Strike,,ms,CE71,high
+d66227cea5fdcf4a56e546e337ee0c15ef32fe99,Strike Rouge,,ms,CE71,high
+b38f4cc1073142c828f4a8b1c1f60af756f33508,Aegis,,ms,CE71,high
+3afca1306fadc405d893425eb3a0f324a40c4320,Duel,,ms,CE71,high
+daec0ac73976871d33335a6c452c8b9a655fcf62,Buster,,ms,CE71,high
+69e101c5fc575a03c52ac6c06c25a83b90aed4af,Blitz,,ms,CE71,high
+61c391ceb78aab78012bb1b1e7b758adbe203b19,Strike Dagger,,ms,CE71,high
+98d8a2eda257d79c924da8020468cbe46f358a8c,Moebius Zero,,ms,CE71,high
+0efe9cd15563d338bad926aaeedc37026c9d9bf6,Skygrasper,,ms,CE71,high
+b95a1a519e99bdd24977e2cc9434077ffe203ce1,Calamity,,ms,CE71,high
+0ed9b3c2905cfb527d9d9717a2f8e68e91e0f85e,Forbidden,,ms,CE71,high
+236f0aa21f4f08ac46991f8f073157b398321c96,Raider,,ms,CE71,high
+88a5669ef3c3fbc426276eb94172966e06734aa9,Proto GINN,,ms,CE71,high
+0706cf8a2b7c02dfd5dfa106885e25dc68cc2f7a,GINN,,ms,CE71,high
+cfa55d3e6e8906cd80083227a5645b018b4063ee,DINN,,ms,CE71,high
+27357ab786a5aed90c523ab70df822cdec975898,DINN Commander Type,Cmdr DINN,ms,CE71,high
+19202ce2fdc4df3ba4819de1202c7476033cc38f,CGUE,,ms,CE71,high
+fdf7d2b26a30f463561d301b5f89bee8d5dc4b61,GuAIZ,,ms,CE71,high
+b76ed54d541cb046debacbec0c917c6405fb9f01,GuAIZ Commander Type,Cmdr GuAIZ,ms,CE71,high
+988d99a98c2c935b1f37c837a239bb5865cefb2d,Duel Assault Shroud,Duel AS,ms,CE71,high
+37605f3d40c37d4a9c6375495359fcf5b8eeb38d,Freedom,,ms,CE71,high
+e4342be2e0486b1e605757ae62b17c06e1a38f4b,METEOR (Freedom),,ms,CE71,high
+084807874538fa3b734379d39083505394db973a,Justice,,ms,Game,high
+e3395cb06a89e9ffb1db70c6219ce40aacb4d345,METEOR (Justice),,ms,CE71,high
+aea80a6d6b3d41438559111812c5f0d17963a152,Providence,,ms,CE71,high
+122cbcc97473f0f7318f36d62acf49f0902794b2,BuCUE,,ms,CE71,high
+ee78f2fc2853275d25d7e5843e230b57a5e4d5c5,LaGOWE,,ms,CE71,high
+d9c6401a843cceb46c9829d44d80dcfeccdfcb26,M1 Astray,,ms,CE71,high
+3c3b003f1f87fdce3f979f3e1b1746e4b094812f,Exia,,ms,AD2307,high
+6ec294919ab608bb60badbc067a806305f9ea2e7,GN Arms Type-E,,ms,AD2307,high
+a8dab2bfb7b8f303f05f4cac7587a22c8b5e9835,Dynames,,ms,AD2307,high
+345036106ff98c902f2ead4777a6c149c3abbf32,GN Arms Type-D,,ms,AD2307,high
+66eee52ce4f10fd1f5287938f6d55ddb70187a29,Kyrios,,ms,AD2307,high
+cc98eaba5063598c49a9f8290b0eea6ab8266101,Virtue,,ms,AD2307,high
+aebe5ac6ab4e4a2e38e0af642eb4cda7d2beba56,Nadleeh,,ms,AD2307,high
+6da4d4c4734b0d86164a3159a49553b53130a1cb,Throne Eins,,ms,AD2307,high
+6a7ba1fec5af428f8247ef476f2f0c19df85ca74,Throne Zwei,,ms,AD2307,high
+4fdd984d046ed7d51b4d8f9fdb6afeaba417e917,Throne Drei,,ms,AD2307,high
+73cb13e8b3f8d6a8421db3bf692ee956dfb58954,Anf,,ms,AD2307,high
+118c44c148086ee4b2f91f4e83366d17eee12333,Tieren Space Type,,ms,AD2307,high
+31fcbb6859898a66ed8c1ec91efae2a001b30613,Tieren Ground Type,,ms,AD2307,high
+b4c90f4d45d3fd4cc90bb269c23fdaa7038beeeb,Tieren Taozi,,ms,AD2307,high
+5fe740db23903ecab130aaba3ef9b188c00f9352,AEU Hellion,,ms,AD2307,high
+60a5f480d070ec10b14ee0ca6fcbb30fee2898ac,AEU Hellion (Ground Type),Hellion (Ground),ms,AD2307,high
+0f5bffaa866c0069d2e8a7eaee82466d2be76212,AEU Enact (Demo Color),Enact (Demo),ms,AD2307,high
+af3d9ee7df968f8b551a9f639efd71f333ecc3d8,AEU Enact,,ms,AD2307,high
+c92fb8fbe87dfb7a646969ccb883b2b39a342234,AEU Enact Commander Type,Cmdr Enact,ms,AD2307,high
+940332e8bf07c2ebff5c0b05472941a01df5df21,AEU Enact Custom,Enact Custom,ms,AD2307,high
+59edecced60eeac13d1570c1563190f5dc3a57e2,Enact Custom (Agrissa Type),Enact Custom (Agrissa),ms,AD2307,medium
+8003dba7eb42f2d62eb99622e9b8ec1b8558c37f,Agrissa,,ms,AD2307,high
+f671bb57499d6a02507567da2cb78d6a6c9401f8,Union Realdo,,ms,AD2307,high
+daeefa336a6d1e1308dd177b1481df6af1fec89b,Union Flag,,ms,AD2307,high
+20f43aebf86d8a51e8e9f3ec5fc6b5f361ce9ab9,Union Flag Custom,Flag Custom,ms,AD2307,high
+9576fd037fb8b133129483ca41ec392dc86b1144,Overflag,,ms,AD2307,high
+985df6a1474a913205f8da3cc388357100306f1d,GN Flag,,ms,AD2307,high
+f1b51192d4d92b9f35a91546f0196498eb8869e1,Alvatore,,ms,AD2307,high
+717384a6b518cb8bb3ce8b66748a6cedc3f9e061,Alvaaron,,ms,AD2307,high
+95ab63b051f5c987dda57bee271aa28307e70247,GN-X,,ms,AD2307,high
+aabd7ea773e91aa55f6ce9d1e5c94d9a8262064b,Zeta Plus A1,,ms,Sentinel,high
+be4d334d1e437dc2007256966b4b96748b3d6299,Zeta Plus C1,,ms,Sentinel,high
+ad070da79b526f62510eb90e0ce541396972e91f,Zeta Plus C1/2,,ms,Sentinel,high
+69ed1ef692fa217d96a23545d1e8bf5ca98fd55f,S Gundam,,ms,Sentinel,high
+488bb2899756a240266ccc678344dfcfdd629f49,Xeku Eins,,ms,Sentinel,high
+706c3376c865752c0b855bf7c4b56bd0ef79ad76,FAZZ,,ms,Sentinel,high
+94157b7ed2b842889189568d20a347f3d73794fc,Gundam Mk-V,,ms,Sentinel,high
+645d74f9fcc56c2c0ad28bd4bf534876ea48ff31,Ex-S Gundam,,ms,Sentinel,high
+cd7105b0a72c0a4f57f71d8cfd9e46ea56532e9a,Xi Gundam,,ms,Sentinel,high
+619a5909b72a608c7821430cc0a359a299b08947,Penelope,,ms,Sentinel,high
+146f091cac495cdc9b04f96fd0a5341a9cee1b4c,V2 Gundam,,ms,UC0153,high
+e7b1e8fcfbedf27116e8c315767434136d5efa91,V2 Assault-Buster Gundam,V2 Assault-Buster,ms,UC0153,high
+8322e835a8879ba709218eca74d898ed3bd21b32,Gottratan,,ms,UC0153,high
+8fdeb8279ff00c6267ca46408603d124d759a847,Gundam LS,,ms,UC0079,medium
+af1f6b9bc7ff50ff38a1967ad5851f479608d07a,Bustliner,,sfs,UC,high
+cd553d9d5788cde7b4e7706abd64273ff80ac13c,Skiure,,sfs,UC0079,medium
+2cb3fd609915245708e476b2e8f3620939ca8ca0,Dodai YS,,sfs,UC,high
+c7028399ec591a07020f59b94f774a0588d0a966,Dodai Kai,,sfs,UC,high
+58050a982134637ad78ecfbb8af010d5990ee0b0,Getter,,sfs,UC,low
+1301983ebb14ae584b7bda3b1e1a5dd02ca6da25,Base Jabber,,sfs,UC,high
+b2f307ea74c3202cad1aab5253f21d5b6dffc69e,Shackles,,sfs,UC,high
+a86cc59a8a24700caf3401034acbc646cdcc61ec,G-Defenser,,sfs,UC,high
+a84a0469e4242264c5bd9b7cf30be37a178d085c,Mega Rider,,sfs,UC,high
+118e4d160ceb3c4a542f8241213191f95b76968c,Back Weapon System,,sfs,UC,high
+f2bc437b437c52c94138f3bcb15bc85e0dcace50,Guul,,sfs,UC,high
+5cd770710f5df600a24205af35f78143a1da5428,Big Tray,,vehicle,UC0079,high
+9d30e5b45df1b867314b6980282ee147842fb4b5,Fly Manta,,vehicle,UC0079,high
+ef8027de1e402040ed494b8b91ce96bc52aab4d2,Core Fighter,,vehicle,UC0079,high
+e216248f25dfb898c333949dfca080465a13bacf,Saberfish,,vehicle,UC0079,high
+24048b23c76df8c05e64e7949589ebc2be188ea4,Medea,,vehicle,UC0079,high
+bf257a5b5e0accec996128fa751cc62d087508bd,Public,,vehicle,UC0079,high
+f1ede98225dbf2df26b672e5ffdb80d58262f9f4,Core Booster,,vehicle,UC0079,high
+b7a854c1688843e8a756f4c4e63b1fe6ee373e15,Space Launch,,vehicle,UC0079,high
+138f6ef83b4932c602b11afc47756b40fba2a03f,Magella Attack,,vehicle,UC0079,high
+0615a8b1cdce9236e9e79740fdc223552323f8ff,Gallop,,vehicle,UC0079,high
+31760328e4e6946e1896b9cf444baf0c3489b3b1,Magella Top,,vehicle,UC0079,high
+7121fbcf76a01afbafef79df9fb4c865bba30978,Dopp,,vehicle,UC0079,high
+0e95e9577896cd2aaee74ff96e974e6190e1a687,Garma's Dopp,,vehicle,UC0079,high
+8bcfd6092145f01900af1b0d0a2483b29532debb,Gattle,,vehicle,UC0079,high
+9c70c0c56ee80ed30d44675f907c6e9d32e780c2,Jicco,,vehicle,UC0079,high
+ba323df5d5402e755ab35b5b71d629a78cb34174,Komusai,,vehicle,UC0079,high
+4ca8ed91c4635309d17f14a90a3845919fc250aa,Moebius,,vehicle,CE,high
+786e230dbd17a524b80a4ffef355477cfca49607,Ajile,,vehicle,CE,low
+5149ecb25097b95ddb060ce21aade9512f7ddac9,Bosnia,,ship,UC0087,high
+061b74389689350b7dea35731246f00d70c0de9e,Sudori,,ship,UC0087,high
+91171aede31582cd0cb83aa8dcc8914d26896abb,Gray Phantom,,ship,UC0079,high
+3ba0b40bda4a731d529a9f11399445af4b407c94,Siegfried,,ship,UC0079,medium
+6587527f44c9d3172b4772fde4a958c2cbb6ac0c,Walkure,,ship,UC0079,low
+b4c60d4678ca3f200da2a291c10a68bb4786e8ab,U-Type Submarine,,ship,UC0079,medium
+7fd388a939c0d32a32accb55d40e05237434e071,Birmingham,,ship,UC0083,high
+99ce35bfc8dbd75dce6fa7743a66a764eafee853,Archangel,,ship,CE71,high
+f2d5b46ff52764d9c3c1f98a01c2bebf0994d403,Menelaos,,ship,CE71,high
+46f7f6dbacd85411b83b6b917a8bfc9e2ec35af0,Dominion,,ship,CE71,high
+e26bd8f248f339fe63c643ac162f6a32617fc5e9,Vesalius,,ship,CE71,high
+266198e5fca5a3b8a20336f1b70b50723352ddf3,Holderlin,,ship,CE71,medium
+b23bd982799b3db2f18cfa1fc5c8379ce36dd59e,Hoisinger,,ship,CE71,low
+044a765be585bb9e0a6fb0d956f50cfb29560d8c,Ptolemaios,,ship,AD2307,high
+daaf04518b39b43de121f9eb9ec140144211c632,Ra Chatter,,ship,UC0087,medium
+e116b9abcfc059646e09b513f0331c1426de1252,Ra Keim,,ship,UC0088,medium
+e711ab3a0edfe9ef20147940e33feca4c6ce9d5c,Ra Keim,,ship,UC0088,low
+9411ab4458e9f72548e2ff2ccef2774b0c5f821b,Thoroughbred,,ship,UC0079,high
+561fcaf41e0920790d534d7ea3ffa45ae3b337bb,U-Type Submarine No. 1,U-Sub No. 1,ship,UC0079,medium
+f9539c56b4f5b4d72ca50c84727b177c0cc751f6,U-Type Submarine No. 2,U-Sub No. 2,ship,UC0079,medium
+2eae45331d336fa6f6f7f3441f1d5cc8a5d57853,Space Ark,,ship,UC0123,high
+78c0dc62a902a53706f7dcf6b903c35d4238e274,White Base,,ship,UC0079,high
+5ac528812dcc6e1ecd4eb4351931728b88840a7f,Salamis,,ship,UC0079,high
+881398dff6933ff2785c0a9288fa032548ead7ec,Magellan,,ship,UC0079,high
+93f094081899abc6703146863717fb84888dbe55,Gaw,,ship,UC0079,high
+ad0ed91eff8f86be14240c000831b24f4d046212,Musai,,ship,UC0079,high
+867cbcface8049331ec9ac423c3e9336849ed7d8,Zanzibar,,ship,UC0079,high
+80bb0a431a8fdf92caec35473b009fd8fc40fe2c,Yukon,,ship,UC0079,high
+a40efe353458f02f2b55804045681e4bacff1292,Mad Angler,,ship,UC0079,high
+0fad5385921582dd58119b63d6579c08a223cde7,Gwazine,,ship,UC0079,high
+c55247f0b3338165455c0114dc13d9ee9efb2c9f,Magellan Kai,,ship,UC0083,high
+298c0e8351351f5858a6252664748b9721cd7ba5,Albion,,ship,UC0083,high
+ae414b690c630b547c1dd74efb912ba8337ac720,Salamis Kai,,ship,UC0083,high
+fa6f66d0f6df29c1bc43875c15e4271959f2ff3a,Musai (Late),,ship,UC0083,medium
+b3611c216f8a63fd9d5536f46dc3cb548f38c853,Nibelung,,ship,UC0079,medium
+131ef0e15d07b4ea9ad47b004f98317a598a0600,Peer Gynt,,ship,UC0079,medium
+47559f0bdded8aa8fce6071f00e395c9ba0ce7b3,Lili Marleen,,ship,UC0083,high
+167f166dd377117a46bbfe3a2ace90a45cdac08c,Gwaden,,ship,UC0083,high
+a0bba92ae37563c26c6f9b106f7713ee856d8db2,Argama,,ship,UC0087,high
+e9fb7d93af717f166d75b7d319c6b1e02a1747ff,Radish,,ship,UC0087,high
+cd4d6d6743f82d95620b0430fb9e2b56c61f7f61,Audhumla,,ship,UC0087,high
+ff32e84c7ed21a335f399e2a63fb5a43433d9104,Alexandria,,ship,UC0087,high
+59b5e1988d0f598ce4c929b5435fe0ba88baee31,Garuda,,ship,UC0087,high
+bc0450d6a4a5955ad7e34cb4027f1af2f922eeb8,Dogosse Giar,,ship,UC0087,high
+7d50b4f2d8d2bf1c58dbcac447521ef35180d080,Merowd,,ship,UC0087,low
+d0b1be03e0eb58dc1039ba11875ab8a1986d6555,Gwadan,,ship,UC0087,high
+b9ac07063b54e4128410a6dac2866bb2408a4b6f,Nahel Argama,,ship,UC0088,high
+42afb3aa00db7f17f33e08067734b0c5815409a0,La Vie en Rose,,ship,UC0083,high
+9a0faa04a7ade1beb4b61324fbd2dd713afe13d8,Endra,,ship,UC0088,high
+b27f1b8212b1f149ff0a770570d046ba4779bf67,Sandra,,ship,UC0088,high
+b1cb19c3d03fad56ebff453aee7961c19dfd4d44,Mindora,,ship,UC0088,low
+92e4beeafea55608052414518b3902c4b77b09e3,Sadalahn,,ship,UC0088,high
+bb8aa37bb866457c77f9068f174533491dd65386,Ra Cailum,,ship,UC0093,high
+839a54925ed1bb8fa45b75c916b57d213f5b730f,Clop,,ship,UC0093,high
+806d391d58a5df41596b3f993df012eb29032c7a,Rewloola,,ship,UC0093,high
+2d273418dc377d05b81bf745998ba0bb6b5d0424,Musaka,,ship,UC0093,high
+d456425c1030362381e774cb14bc81db95f57dd1,Space Ark,,ship,UC0123,high
+5c0fee5244c149b13e17c76584f50426c68f0b7e,Ra Gusta,,ship,UC0123,medium
+2495873378f40b3f01de813556e118f192acecc2,Zamouth Garr,,ship,UC0123,high
+54bcda1edf9cb383277c5e91aef4149c6c2da1ea,Gal Brau,,ship,UC0123,medium
+d2e603107365fb34cb03095da049edf294134b17,Zamouth Jeth,,ship,UC0123,high
+63fbb273b0d89e0672e8c4ae4694a3bfdda985e7,Agamemnon-class Carrier,Agamemnon-class,ship,CE,high
+a66e3240cc4da00c4a479dfbaf8b879b7d306725,Alliance Aegis Ship,,ship,CE,high
+9324e89d1d6858f40d592442ca799106e71fb2b4,Dominion,,ship,CE,high
+f5ee327f0d804f4229c64f837f3e0fa70aa4c406,Nazca-class Battleship,Nazca-class,ship,CE,high
+39dafce758df7c9f0f59f443c2b69f2acefeb5da,Lesseps,,ship,CE,high
+af801a07a88ff8945f76878a89a155051a212fbc,Bosgoroth-class Sub Carrier,Bosgoroth-class,ship,CE,high
+bcff5a6342eabfdc872b738fd07be7e26730b4ff,Eternal,,ship,CE,high
+15a7fadd2f1f24a74b761885ba4de69314f782c6,Kusanagi,,ship,CE,high
+9e01fedfc8aeaaff78c053643d406ac1700f1d7e,Orb Aegis Ship,,ship,CE,high
+e2c6080924d689254b5cd888b5c8118acf865741,Virginia-class Transport,Virginia-class,ship,AD,high
+2eea0c62d9ad0810d6e92bc9479006c88368b0c5,Bugs,,weapon,UC0123,high
+8517c631c242a85ec9a03ba67dce6e50e134f309,funnel,,weapon,UC,high
+5aedb4fb844093b23d23aceadf22d992c2250349,bit,,weapon,UC,high
+6e7edf204c97a6ac0d7d6f17ae04551ba8d01388,incom,,weapon,UC,high
+ee24e3e9401020a9eb1b776152bad15d83c120c3,gunbarrel,,weapon,CE,high
+8994dd2a3a37c96d7019363fe24da0e7b899a98b,DRAGOON,,weapon,CE,high
+4375b7ad4745b72b7fd0f3ecc1d21df854f9530a,mega particle cannon,,weapon,UC,high
+085fab71030baefd4f1848d3941e9f0b6f73685e,Gottfried,,weapon,CE,high
+4f229d66c71a3fffc065174133125c31ed7ef62f,Valiant,,weapon,CE,high
+cbc1001244fea7d253da07691ed8353fad665dd9,Igelstellung,,weapon,CE,high
+73e09f4328da67630872013f56aef2bd500e52d2,Lohengrin,,weapon,CE,high
+65b461d1bf4b028f9dce8f0f33f82b403e859d05,Helldart,,weapon,CE,high
+cd76771b310ba2532ad80b4aad6d5d1b05f3f10d,Amuro Ray,,pilot,UC0079,high
+dd059fd4f99653977221f81e49b94f9c752c544c,Kai Shiden,,pilot,UC0079,high
+8db5f2b7632600e9931e4335c17ee0ba610282d1,Hayato Kobayashi,,pilot,UC0079,high
+9b1a4ea9fd8083ce0c528e9249d8be4c1879a6ff,Shiro Amada,,pilot,UC0079,high
+2f7b232f330f52c9c8bbff38928f5128df345e16,Christina Mackenzie,,pilot,UC0079,high
+946f21db06de4915d6945bca5243768edd1f1cd5,Char Aznable,,pilot,UC0079,high
+3e9fd0556d51b3a2bd0bcb99c1b099d4ab571921,Ramba Ral,,pilot,UC0079,high
+280188c148ed2c55a4c7ee2961f4893c92f236c4,Aina Sahalin,,pilot,UC0079,high
+e5b38a27184e8966d473486f502469dda32db59f,Bernard Wiseman,,pilot,UC0079,high
+bc3c8e5454e6cc0e0e71195ece75f3c5f63ee475,Lalah Sune,,pilot,UC0079,high
+83d412ecd0d09313d9faa7692def2f6e8d0a01a1,Dozle Zabi,,pilot,UC0079,high
+1f8ba769ccd714c547cb2760776f5de24c22fb3d,Kou Uraki,,pilot,UC0083,high
+7cc190ea16a242c16b3be32a117f2506b3b56d89,Anavel Gato,,pilot,UC0083,high
+300304e78a22cc927300361054fedfe2f92b3554,Cima Garahau,,pilot,UC0083,high
+3fd1a38096d3ab663a515bbbda8ba116ec617df3,Kamille Bidan,,pilot,UC0087,high
+303b5c15aac6fdee377dde77ec065f0f71f65d1a,Quattro Bajeena,,pilot,UC0087,high
+b68ae4b1dfd2687959009c7912eeb5c909eba22a,Emma Sheen,,pilot,UC0087,high
+f4de7a0efa75af10367c979a281136a787140f7f,Fa Yuiry,,pilot,UC0087,high
+463de223ed6c05e27bedf7b54aedee2ff0edca07,Reccoa Londe,,pilot,UC0087,high
+b1655e13fc3df95c573bf18933eaa03e237fb589,Jerid Messa,,pilot,UC0087,high
+4d7a8696910fa295e20117dc36c79c327daedfdc,Four Murasame,,pilot,UC0087,high
+f75da14914f509ac606d7d669a7f554082c2f91a,Paptimus Scirocco,,pilot,UC0087,high
+7f9b5f2071941cb1703a4de739340dc584feb185,Yazan Gable,,pilot,UC0087,high
+bf71446ec3b91267c2680e601137fbaf5f35115a,Rosamia Badam,,pilot,UC0087,high
+47a76e49a354d8dc6b36a39a615deb699f3dccaf,Judau Ashta,,pilot,UC0088,high
+713fc00586f96f08e0d736dc44dcff4ecf6638c2,Roux Louka,,pilot,UC0088,high
+0f1d76e3d05d74f18cf3197b362566e8a1dfe920,Elpeo Ple,,pilot,UC0088,high
+cbf5cef04caa3e72bb091b6797d04274cb645950,Haman Karn,,pilot,UC0088,high
+558ed42f748f0a6cc9491b734e7e0530132d8192,Haman Karn (Normal Suit),,pilot,UC0088,high
+3b8761da00235930f94ed833cdc93379151455e8,Ple Two,,pilot,UC0088,high
+13fcfdda4536a2b9158fc61135768117855cb0e8,Glemy Toto,,pilot,UC0088,high
+c5b674d4b17b6eec3a5f43a3feaed23e0d0169cb,Mashymre Cello,,pilot,UC0088,high
+5f07e2582072ce541c5eb810d3e6469fc68cbfe8,Mashymre Cello (Enhanced),,pilot,UC0088,high
+0e7c3e6d9b48609668ef285963281754f20843e2,Chara Soon,,pilot,UC0088,high
+ac326a50d383589a60d15b5e1b39066fb0cdc6c0,Chara Soon (Enhanced),,pilot,UC0088,high
+7d8abb435a58f5a0099142218f9bdfa2de551468,Hathaway Noa,,pilot,UC0093,high
+f0abb54d75c58e37317ee8f60da39729e1273003,Quess Paraya,,pilot,UC0093,high
+6040812fa057e9ce0ea4fdd074b9869337339700,Seabook Arno,,pilot,UC0123,high
+93c626de0c7ba6a213f1834de230fe49e0bd25d3,Birgit Pirjo,,pilot,UC0123,high
+57459e60ea26a02a7c97bbdba29675082fceac30,Annamarie Bourget (Federation),Annamarie (EF),pilot,UC0123,high
+918dbc2b9dcdc55be105625f089e1b84e0486097,Cecily Fairchild,,pilot,UC0123,high
+121739a0d024eca3a202096aa17b2ec8be5288db,Carozzo Ronah,,pilot,UC0123,high
+58e53e071b8e7a1f8f948a10846bb178eb5f440e,Zabine Chareux,,pilot,UC0123,high
+a4a00796c4aee85a9b112bb69873be24bf4f7309,Annamarie Bourget,,pilot,UC0123,high
+1383521fa9e6d443077d8def7c5d0100b1c811d7,Kira Yamato (Civilian),Kira (Civilian),pilot,CE71,high
+9889c6f7f742b7f237bd551cbd0ed0e4c4e37764,Kira Yamato (Alliance),Kira (Alliance),pilot,CE71,high
+8dcaa59a307e066c48b9ccb919aa20b48f7306b5,Kira Yamato (ZAFT),Kira (ZAFT),pilot,CE71,high
+be1b4a36e056af371629547e92199c5ef6544c72,Mu La Flaga,,pilot,CE71,high
+e31b5a004d54cac252a9aa743155f96d3f471e5b,Orb Soldier A,,pilot,CE71,high
+0bad11b7a7d44a77c19094dfb142b5a929f17daa,Orb Soldier B,,pilot,CE71,high
+e5d1f2b5cd7e1733b4314263213da669f41c2c3c,Athrun Zala,,pilot,CE71,high
+2fe910c8586d9965b9d23385096c9c2b4f4d86ee,Yzak Joule (No Scar),Yzak (No Scar),pilot,CE71,high
+3df2540d6e7224881e745e9b9e2f3256b8ada870,Yzak Joule,,pilot,CE71,high
+607089192085872072e58e9ab46194a210a3a3e3,Rau Le Creuset,,pilot,CE71,high
+c021c5c0e0849f1398f0bf552c9d73f2f7a22cf1,Andrew Waltfeld,,pilot,CE71,high
+6caf738f4687e233665e9511bc62452e8d23423d,ZAFT Soldier A,,pilot,CE71,high
+7329114fd477904e4c5141c91bbe8a0aa58b0c6d,ZAFT Soldier B,,pilot,CE71,high
+09f7d2a00a32e958667c5e6debfa8741c2a795e1,Clotho Buer,,pilot,CE71,high
+78230f956bd8b7918101d5789d91a123a768f68b,Orga Sabnak,,pilot,CE71,high
+25aca41dc17c65af44a42925c6a21bd8fd7fc9e7,Shani Andras,,pilot,CE71,high
+9f22e51666c63c51370c3e9c4e92e23426ede400,Alliance Soldier A,,pilot,CE71,high
+b02f56f3feeaa502aa0d742e872c19237053a4a7,Setsuna F. Seiei,,pilot,AD2307,high
+f991569e14eaacaf133c46ddb28bdc6077b5a609,Lockon Stratos,,pilot,AD2307,high
+6e50a8ef3523f7c492831cf3244a5269f247f0ce,Allelujah Haptism,,pilot,AD2307,high
+ab52a4278900791d847709ad51802c3ecd30ea1c,Hallelujah,,pilot,AD2307,high
+7840cc97c6e1f1da734ea43ff0427f807b64b555,Allelujah (Awakened),Allelujah (Awake),pilot,AD2307,medium
+f0354c0bbe8ad389d2c5bc95a3fb5c1394a4d1bd,Tieria Erde,,pilot,AD2307,high
+2a2df4f9b01cc7d948e6de3ef63a65dc0b04d3c2,Johann Trinity,,pilot,AD2307,high
+69df448518ee46bcbc55de1d79387ade6d97ffbf,Michael Trinity,,pilot,AD2307,high
+84041492183691939533ea8d04bab0a77b90bf40,Nena Trinity,,pilot,AD2307,high
+3377379b0132920df1558b6a013c4ec522de5c15,Graham Aker,,pilot,AD2307,high
+ddb2097d5709344c90aa3a1dd4a959a8b5d7a0f9,Patrick Colasour,,pilot,AD2307,high
+88f40f317566d989a9abdef6d4407559d3d12fbb,Sergei Smirnov,,pilot,AD2307,high
+671022f51c4499a6452773298f8c96d955ca9300,Soma Peries,,pilot,AD2307,high
+0ad691876d8c06ac2dc81fd9959fad0fad15377c,Ali Al-Saachez,,pilot,AD2307,high
+79a60966863a34873ce967aaf782f6d347af7184,Alejandro Corner,,pilot,AD2307,high
+4cb23fd2ddbf80010110cfece17ada4119aadcb6,HRL Soldier A,,pilot,AD2307,high
+6944f62af49d84969a05d70a0a539bc7091a2d92,Union Soldier A,,pilot,AD2307,high
+543fd9e0f9c45f9ac60cb8977428781e46e69b25,Union Soldier B,,pilot,AD2307,high
+8686ff361ca443d0f41fa16715550828c81c5bb6,UN Soldier A,,pilot,AD2307,high
+3376ca09d21fde14650943539d9258f6b27167b5,UN Soldier B,,pilot,AD2307,high
+1dbb29a1f66509ab1fce0040b06a45987779abbb,Uso Ewin,,pilot,UC0153,high
+a7d9bdc432d2382008a499537c7040415fd7d1b3,Katejina Loos,,pilot,UC0153,high
+418dd12663f2476bbcc87beed75ce24e2cc83a44,Katejina Loos (Insane),Katejina (Insane),pilot,UC0153,medium
+feddf0f4e576282cba17bb8addb40492aefd84c4,Blex Forer,Blex,pilot,UC0087,high
+9828597deff5b4628db8997fe5d40149cf8de2ca,Meitzer Ronah,,pilot,UC0123,high
+69c79cb4bba8643c9df6957e3fa72f2acd77e3f0,Jamitov Hymem,Jamitov,pilot,UC0087,high
+b2b4b27559296637bee26630b33d1bcd7a71b1ae,Scirocco,,pilot,UC0087,high
+1e9b6b5379bf4bcf664537ccf438ab78588a8855,Flay Allster,Flay,pilot,CE71,high
+bd2c1c2f2c1a88e8d6176b73cb8787011b698699,Kacricon Cacooler,,character,UC0087,high
+0cc1000d032667df941f3053b56d5b2b2f6f3391,Bright Noa,,character,UC0087,high
+3871a5a7fa1423c389d76bdc1fae9a093736dd6f,Lila Milla Rira,,character,UC0087,high
+dae8d597e9316fd601f24fbf6938cd35d6eba58b,Bran Blutarch,,character,UC0087,high
+cb383e7961fa540d62de54df3c78ac89725c62f1,Sarah Zabiarov,,character,UC0087,high
+0a64ff839d8e315216622914da605ea0f9c71818,Mouar Pharaoh,,character,UC0087,high
+b4b8fd69815074bcda15ad410b5d5a4271ffc8bf,Henken Bekkener,,character,UC0087,high
+7dae58914f989a7008a6f6fab67c4b0aa7866739,Dunkel Cooper,,character,UC0087,high
+959a41f01d97c6f0e2382a2e2ffdb4a49b7ee64c,Ramsus Hasa,,character,UC0087,high
+662bafc3dafaa255b468f8ffcc2de0e2624b1b6e,Bask Om,,character,UC0087,high
+dc72c9ac75d705cf0062b0d91cb98635c96bc5f3,Gates Capa,,character,UC0087,high
+3079bc1283b3f904d5a1c58644d82855177b5dc8,Dorel Ronah,,character,UC0123,high
+e2a20936c747374b9ffd3ddc11f78ea7cbc481ad,Leahlee Edberry,,character,UC0123,high
+820f7a210c45d6c44cac5a99ccdbb95e0b788c2a,Berah Ronah,,character,UC0123,high
+c33350269bfa4acca8bc6bde9200879764fb46ac,Iron Mask,,character,UC0123,high
+69d0e842edfd7b344161e4f1d981092333b72e5f,Gary,,character,UC0083,high
+63a9687d064dafabe591b9eefcc9f4c4e2fa42e2,Adamski,,character,UC0083,high
+0e6f7585df578069639b985decc3b9cc518df77a,Eiphar Synapse,,character,UC0083,high
+8cc8b01e0846dea3d59dc04f9e84d5be16bda3c0,South Burning,,character,UC0083,high
+04d6d05e8816d3872ab355a43ef14f99b267f002,Dick Allen,,character,UC0083,high
+ee986dba20c512e50b342b9ba15867c7c26a9ff4,Chuck Keith,,character,UC0083,high
+2c54c6a8240002ffdd9031a33fcef5568c154c44,Laban Karcs,,character,UC0083,high
+07e700d5bac695510aa621abc8989d37e6c0387b,Bob,,character,UC0083,high
+b6eb3aa24c4a3aa29ab24275eed0acb89a27799d,Neuen Bitter,,character,UC0083,high
+4f220b76e14c4e802c8a22698a88902dcf38d48a,Nick Orville,,character,UC0083,high
+10279ba6a86b1358b543e9fe92034d1eeac58f37,Alpha A. Bate,,character,UC0083,high
+8582a934c6ba5becb20cd9c52c8ba56d8933ea3e,Chap Adel,,character,UC0083,high
+f7b6deb28f8954d5174d8375f4bf7fb1c4f09263,Bernard Monsha,,character,UC0083,high
+67fa0ce57c3f473151792b64cc7d516b0ad51a62,Alpha A. Bate,,character,UC0083,high
+00e111bb3564c423fd0eeda3e340736a1b45b470,Karius,,character,UC0083,high
+eee856dc623d25d46a4df68e27faa83f0f2442d1,Aiguille Delaz,,character,UC0083,high
+3fed1f45ca945540ff793640400887c71cdb5edc,Acous,,character,UC0079,high
+afb0c545d3144807848326889ab41bcd4729e4e7,Cozun Graham,,character,UC0079,high
+0c62a2c6a25accbe41429b71f730144a220c71fe,Revil,,character,UC0079,high
+8b7bb2e2781c7abd5e2c25ef1cecf440ff5f0c7c,Gaia,,character,UC0079,high
+b34dbb3a0dec4c6335e5b749dfe1007e0433c38c,Ortega,,character,UC0079,high
+10738e65979ae25047eb02286162fee57e09019a,Mash,,character,UC0079,high
+3ff843029e3cb39d8872de4be9a7b83bd1be4b60,Matt Healy,,character,UC0079,high
+c155f11775ddf192bfd80dceec06ca40047052b7,Larry Radley,,character,UC0079,high
+3571522ea940db7b7f031fc1f0778e202ddb1e41,Anish Lofman,,character,UC0079,high
+07a4e6fce684618591c69466b84c8acb4184bfae,Akahana,,character,UC0079,high
+880fcfa40e74c53d86778522ca789969fa513a5b,Gerhardt Schmeisser,,character,UC0079,low
+cc802aa6d68fa09167d36763b7999c01398d28f2,Flanagan,,character,UC0079,high
+e1b0ec02f78bb2f2111a7f5d4c3f7f917edc8459,Boraskinif,,character,UC0079,high
+2dbf6ca51d3d080ccf85107cb96b77fc427c9621,Eiger,,character,UC0079,high
+eb9eff89ed2ac26bd5b3ef7fb97c22ae73bd64b7,Sleggar Law,,character,UC0079,high
+ef6e435938071d836908e9421942e0394a974b24,Ruth,,character,UC0079,low
+ab784ef9dd796110db4992c674a0798bb53d8fc6,Ford,,character,UC0079,medium
+a5c15ffba603ce26d9f4252ccc408fd4913ce971,Mallet,,character,UC0079,high
+7a12ae6c3cac4176641d958c23601558e020cdf8,Challia Bull,,character,UC0079,high
+29afab000f7f48c7caf68eb21807b4be81a2ce0e,Wakkein,,character,UC0079,high
+81dfb3cad851e34ac69cce12fb078c946ca22faa,M'Quve,,character,UC0079,high
+1a99db3a63ac52d312fa648370c45cefb304a56c,Johnny Ridden,,character,UC0079,high
+95508280ef8abbb606937c58395001c86275768a,Shin Matsunaga,,character,UC0079,high
+de26806a6e617e12f1674b17dde85025a991f6a8,Elliot Lem,,character,UC0079,high
+314f60d57d3171dc8f3734d814176adedcf47394,Robert Gilliam,,character,UC0079,high
+296bff69c9e44898a75354d23408b435efc98e4d,Gaby Hazard,,character,UC0079,high
+06a25a8b73d6ec0502a0a2444104facd595d472c,Terry Sanders Jr.,,character,UC0079,high
+f827865653edca75d097423604afd1bf25181cc4,Karen Joshua,,character,UC0079,high
+9d5fdbc947cb0ca5df8fe6d58ffb1edbbdd9e324,Norris Packard,,character,UC0079,high
+66a2e239987400528c22658074aa094d783da9c3,Aina (Decoy),,character,UC0079,medium
+9ae89b16b836054672151852bdfcb0e7b9700d42,Ginias Sahalin,,character,UC0079,high
+4e8bfe7bf27f36b6d48ddb1f40f18986791dbd18,Mikhail Kaminsky,,character,UC0079,high
+7945ab3829de95772be822879fb73d73fc73df74,Gabriel Ramirez Garcia,,character,UC0079,high
+6cc5976877623ad8210d09beb326fe6f8e6a5cd9,Andy Strauss,,character,UC0079,high
+28f7115fea592f29f15ccfabd61ac74ed1bdc3e6,Hardie Steiner,,character,UC0079,high
+12df033c7a6cf04f60dcd089417819b332d1e4c0,Gemon Bajack,,character,UC0088,high
+fa3a6abf12055bd71cb84f3d68a5e1927a049f14,Elle Vianno,,character,UC0088,high
+49259f96df126b4ea4a9a3213ae56fe80968f69b,Desert Rommel,,character,UC0088,high
+f96f5f5ab7ab121595b5eecdc95e5fc117a44ac6,Masai Ngava,,character,UC0088,high
+5821740d35aba36f4e08236da3a9b44a1bca40b7,Ero Meroe,,character,UC0088,high
+8261060558f2200e5bc74c5a0fd27d0665d4898a,Dido Kaltoha,,character,UC0088,high
+da46b5a96d4517339bcbd03c24d77a909849bbe3,Gadeb Yassin,,character,UC0088,high
+4905d7b543088c9bacf530edac9940bc2ea6c65e,Arius Moma,,character,UC0088,high
+62fc7be4cbbba5b7b393eebdbdde789c8adcd2a9,Rakan Dahkaran,,character,UC0088,high
+d6c960e94c80c45a5615cabd16ae630c51b1f768,Beecha Oleg,,character,UC0088,high
+59787448761267b25b50406aabbd3e6d4db551a5,Mondo Agake,,character,UC0088,high
+d23f638e02941f6ae9e3b41d8b48441457fc9f1a,Illia Pazom,,character,UC0088,high
+4f0249e4ca55e57c1a2bd72b786da60a04017ce2,Nee Giilen,,character,UC0088,high
+c8a5ab3a38305ac7c6f14c5c66f53ef248fbfeec,Lance Giilen,,character,UC0088,high
+45638c8389ac11c1d5856359318f2dc2b77e6410,Glemy & Ple Two,,character,UC0088,high
+6d28a64e631c56792f8efd26bd9a4b09963f7db5,Auguste Gidan,,character,UC0088,high
+62a6ddd4ac8dc4eddcebd731476131b7441b1607,Amasa Pola,,character,UC0088,high
+1fb7794d7910fef1baf568efe08110300388c6cc,Dearka Elsman,,character,CE71,high
+6f586eb214dc648fa3ef2f6e04d9ca833eeabde8,Nicol Amalfi,,character,CE71,high
+b3be335aecc68c3c7f6cd2b97765ca2a5a72a315,Kira Yamato,,character,CE71,high
+848e51b961b54742315b7505b17382c8cf7d75c5,Natarle Badgiruel,,character,CE71,high
+b0493c51708fc570d1605bd3621ec79a5a94cbff,Murrue Ramius,,character,CE71,high
+50ac67f841aa41a9c3ef739ecd6bbd2fb47666d6,Mayura Labatt,,character,CE71,high
+4b3791ba90bfa48380d02058492e673ba877e620,Juri Wu Nien,,character,CE71,high
+9cb459be17119e9910492f6333e1ce3b1ac2d275,Asagi Caldwell,,character,CE71,high
+509216098d44f5c94e21dbd70a09dc4da0a86383,Lacus Clyne,,character,CE71,high
+c820edf4850d230ac86c3d2f119fbaac411420e6,Cagalli Yula Athha,,character,CE71,high
+ce94dff3d58db228192e161194706c0caf284dbb,Miguel Ayman,,character,CE71,high
+fab7eefb322a127113a5da0ff0a9f5c5a75a2b2f,Azrael,,character,CE71,high
+5e656e9fcf98017c3538eb9a2e8337a62b13af07,Howard Mason,,character,AD2307,high
+54eab8aa940268f8a5cd5f2c839cb42f51a8ca34,Daryl Dodge,,character,AD2307,high
+9760c39620338713a0d3da7c2d32060569e7e44e,Setsuna F. Seiei,,character,AD2307,high
+df9e000f4341fc052fb26558aa979cae9e051276,Demeziere Sonnen,,character,UC0079,high
+21e82f0eea68e29784ae2c86808e466bd453d346,Oliver May,,character,UC0079,high
+3c78825b75f505dcf8c8532198b5589db1d922f4,Werner Holbein,,character,UC0079,high
+10dd7e9baece616bae1477e8c2ef0acdad5748cf,Monique Cadillac,,character,UC0079,high
+9852e8984fd5324a79fb85430532be4aa128da96,Herbert von Kaspen,Herbert v. Kaspen,character,UC0079,high
+9ae45165ffa5f93705252e35f7e3e24975242941,Kycilia Zabi,,character,Other,high
+98cdffe19e9bb1f3a1f3dcb97eca5930502e5eef,Nanai Miguel,,character,Other,high
+db8c15e165b665a498956402e18d6d6194193306,Sumeragi Lee Noriega,Sumeragi,character,AD2307,high
+f8198fc827bc9a47c0a1820880c5770dcca008dc,Lasse Aeon,,character,AD2307,high
+d2c1385198031e53a15096d4ad39ff22cf82129d,Kati Mannequin,,character,AD2307,high
+e825d775830266a13413744f3932142af5ea6474,Quess Air,,character,UC0093,high
+dd90c37c7881fe11422fbef03b56bad9c813f499,Mafty Navue Erin,,character,Other,high
+584c9d16e6b8c81ed24684343bae988696b6a8c2,Part-Timer,,character,Guest,medium
+363e2711ea5741f6477960331d2e8a58e5caa191,Editor A,,character,Guest,high
+2e6d024d413fe534b389920e1a9a1261f9cc7b67,Editor B,,character,Guest,high
+9fb62778b734f3e8d7e6a83ae608c2f6b0b0701b,Dedeo,,character,Guest,medium
+872fcbfc72a9707187585c79b99be8b2cb2282c1,Muto-senpai,,character,Guest,medium
+5eae0a414c586344f12c2a11e47e7a0677bd4855,Inaba (Holds 100),Inaba,character,Guest,low
+25bd3e9fc483606953fc648e4af4195467b2d5b4,Bunbunmaru,,character,Guest,medium
+96494e10342ca6f35b214591e8eb241211a28673,Basara Sato,,character,Other,high
+298275bcf3b12552945994de9e3df31c5aa48817,Kamikaze Nagata,,character,Other,high
+ad6d286955a4d8b249c45b75576ec39befe3d773,Fujinocchi,,character,Guest,medium
+389dd99493e4c28f545188db8d117d06ffb89308,Francois Hayashi,,character,Other,high
+3c7b1fb49fe08d0f6335c943e29176edd4376863,Hamamura Tsushin,,character,Other,high
+7937e6a05fa3ec543e08431ad9c6bbcc63cac3b7,Gyunei Guss,,character,UC0093,high
+eff90cb60af022192d9ba61131c89ae8c7533909,Kayra Su,,character,UC0093,high
+7d4b2b1738135c73736beae9b7f05ea60f70fad6,Rezin Schnyder,,character,UC0093,high
+c27b1d2798c2867f7a27d5fc59fdc0a1e388fb8d,Adenaur Paraya,,character,UC0093,high
+29af9af61cb4f0b46dd8179b4ee4e2ff08ebd4a5,Chan Agi,,character,UC0093,high
+ff43a8d1765d3b67a7fd864d64697ef6560e9262,Apolly Bay,,character,UC0087,high
+4021ff32a068b243ed8129be006238029d308ef7,Franklin Bidan,,character,UC0087,high
+bc379f4a7d4634a25bd8ccffd8051c1460ec54da,Sayla Mass,,character,UC0079,high
+577c20a75168f120e81519a3e67dd9cf1923e749,Mallet Sanguine,,character,UC0079,high
+22c727bc8afb008d018b5f1114538f98f9ac9c31,Luce Cassel,,character,UC0079,low
+638e21ee40aa840b5b1294cf55d95f2f7463fda7,Ford Romfellow,,character,UC0079,high
+f5174549b8e278b44bf0264d63c88d11632c8311,Char's Decoy,,character,UC0079,high
+8738a3de1716f603ef9a7790d85ccbd21835166a,Yuu Kajima,,character,UC0079,high
+1e5389a625be0f1859e70e3001801c487d7132a4,Philip Hughes,,character,UC0079,high
+388c4be6769a1c4259f7366fad443150139e8f75,Summona Fulis,,character,UC0079,low
+055a963ef49ad2cecb3d4a54cee4504abb24d301,Noel Anderson,,operator,Game,high
+7c0a01cdad461f649734de9a6ffe7f37e27b2bd5,Hoa Blanchette,,operator,Game,high
+527bf222623703f552e956f13380b65a3e138cc7,Yuki Nakasato,,operator,Game,high
+a679d922e9a6af1cff115730bd70b9cf2b45355d,Ann Freeberg,,operator,Game,high
+95ba7e213300d1878000b0a146a51a86515d52dd,Ellen Rochefil,,operator,Game,high
+d1edf90594257d07d7bee90873da0d7dbbc434ef,Miyu Takizawa,,operator,Game,high
+d26b42c596d70aa9f21cd58e0989cc4dcc1412c7,Female Soldier,,operator,Game,high
+c2387893c929f4599c09f5540bd2d3b8ba6f3d87,Maureen Kitamura,,operator,Game,medium
+bd3c612edbff0f23916a69f10a4c86642becedf7,Charlotte Hebner,,operator,Game,medium
+bd9fb01ffb9876afc11d8308f76d4b5bfd82f4d3,None,,part,Game,high
+4855d44ca82d1c1b92ba3a2813c409dbfb4a0db2,Active Suspension,,part,Game,high
+5ff72623a7931f6152a1bcd7022d04f1b99a4ccb,Enhanced Suspension,,part,Game,high
+1229f01e27d38e5a672bf302e26b595575d40cff,Quasi-Psycommu,,part,UC,high
+d84ec17cd2957b774994b39f6cf57d583167c1dc,Magnet Coating,,part,UC,high
+4d5adc9f7b6c5650cc899fda3347823bc1f0e548,New Magnet Coating,,part,UC,high
+402dc02c5f695f67034d533cae6f2b72bd93b06d,Bio-Sensor,,part,UC,high
+2c3574c23ff414e86d1307cbc532d72b0b0aed2b,New Bio-Sensor,,part,UC,high
+f604d0dea92b4d420bb75b4ac3933dd6d8e9ea44,Psycho-Frame,,part,UC,medium
+8226ce6321a165d1e83bf29a37d388e1f9dd1766,Full Psycho-Frame,,part,UC,medium
+e6677de04e11d924dc17155cd177eaa2e044a4e5,Bio-Computer,,part,UC,high
+7457f05a50d621cd82b1312e4178ef743c929a56,Neo-Psycommu System,Neo-Psycommu,part,UC,high
+fad18f76988a23e61909249b64e0efe008b30687,Movable Frame,,part,UC,high
+181bf0debcfa26372d8de85232b3ae0b06c1390f,Enhanced Movable Frame,Enh. Movable Frame,part,UC,high
+e782db9b643cbbb3a19f945087dca8b929f25964,Panoramic Monitor,,part,UC,high
+d4901f3a009f2cea912f2616d10d4230a767ca66,Hi-Res Panoramic Monitor,Hi-Res Monitor,part,UC,high
+1039cae6918626781e1e7e335c29df6859d1d687,Long-Range Scope,,part,Game,high
+a036f413491e6319051bdfdc6905e801fed55795,Anti-Beam Coating,,part,UC,medium
+d293b70d923699b8d041c0975bc1379d00d2729e,Beam Coating,,part,UC,high
+3b35607b7d10efadcc24d2fe13c671baaece4863,Multilayer Beam Coating,Multi Beam Coating,part,UC,high
+d1bd2994a11c24183b6925d9176d91f5ab664edf,Lingering Thoughts,,part,UC,medium
+519d38a873b354fcd92bd31b80c845d9b73a63ad,Linear Seat,,part,UC,high
+6a7bb1f6a0ca45b31c33ba023c104bdeebd69849,Enhanced Armor,,part,Game,high
+4d089b00b1215c080f335084407aba9e5cdc1df9,Chobham Armor,,part,UC,high
+ebd59f87dcafe913a2e60f54a2f2c07ce5fce470,Hybrid Armor,,part,Game,high
+1854d98cefc1447a166d248beed9835e5e2993f7,Hybrid Armor Beta,,part,Game,high
+1297fece9278ba30a9cdd0cb0092055d2251f088,Special Fuel,,part,Game,high
+6041e38ab114c704f2f5ed91edc3763fdc2e3a1c,High-Purity Special Fuel,Hi-Purity Fuel,part,Game,high
+f68673ec56e55a02b857850c75604e0041fd86d9,Booster,,part,Game,high
+6abead8d07b25a9a22b70421a9f8821ac93707f3,Large Booster,,part,Game,high
+b3a70f0cbbb9e596b63f00c3cb400973fcd637d8,Movable Large Booster,Movable Booster,part,Game,high
+b69654cc5187ed7ca60a6a60295ae1c41751d9e6,Small Propellant Tank,Small Prop. Tank,part,Game,high
+29d31fc749fa3c1858628c32a6e8773a9e951912,Propellant Tank,,part,Game,high
+93b241fbd12f1701e3a22fd5707b5ce84b478c82,Large Propellant Tank,Large Prop. Tank,part,Game,high
+3abb7832fcfe922223acfe190fc4bb4e97a42a74,Minovsky Drive,,part,UC,high
+d0a5af492403bfb17496441899b3ae22f0508c9d,GN Drive,,part,AD,high
+a114cf43ed6e578b9096f3e900e0fa29a6f48022,GN Drive Tau,,part,AD,medium
+5e910232ca09d0a78b32e10d28b86e54316476a6,Control Vernier,,part,Game,high
+6548e1bb5ba35931c5ad877bc02f6f41ebb34ba9,Omni-Directional Vernier,Omni Vernier,part,Game,medium
+9df077aed68c3253e7233b5464f2e47845971343,Custom Shield,,part,Game,high
+836814686330309fbc15d9516b53286e537fad43,Waterproofing Unit,Waterproofing,part,Game,high
+508c5613175726cdf4ed45bb32dcb1a4297dbcac,Sandproofing Unit,Sandproofing,part,Game,high
+dab90d3bd176ec6918163d6a04d1b00b5892aa0f,Heat Disposal Unit,Heat Disposal,part,Game,high
+288a39c8a5d8a8a528141518dd640f436202591e,Air Cooling Unit,Air Cooler,part,Game,high
+9c4a6c8f6267c6fd6d632cda533c5776d5d51a00,Cold-Climate Radiator,Cold Radiator,part,Game,high
+6eab87f2d1fad845cd13d6573cd451a86cd6e443,N-Jammer Canceller,NJ Canceller,part,CE,high
+fe580079a49b12059f2b508843fe84b8c40d970b,Spare Magazine,,part,Game,high
+4a80bc0d75ea4275b629b466f8e475a7237ed032,Weapon Rack,,part,Game,high
+4b647a989aa0501d0219afffa588e9e5f0c27720,Enhanced Barrel,,part,Game,high
+a4073c1238fbb7a67a95b92cc909477d7082ee19,Hidden Arm,,part,UC,high
+18f511a96177834fe1392b498ef68719e966f2ff,New Manipulator,,part,Game,high
+fba3f7732f9334aed6ce789a9f20dc931869cdf0,Missile Guidance System,Missile Guidance,part,Game,high
+df0c4aafe151b44d6c0bc93e98535c717a7e758e,High-Velocity AP Rounds,HVAP Rounds,part,Game,high
+a4ce9fc50b9fff15ef4e1634fa5c97843095482d,AP Incendiary Rounds,API Rounds,part,Game,high
+842493011e575ce7d8fe744d87799759948a859e,Special Explosive,,part,Game,high
+9a3ab5eec9d93635af46958affea04f32b8e71a4,Psycommu Amplifier,,part,UC,high
+4d2a25ff0e1f77f90858ddb042dd0aee003266d2,Psycommu Link System,Psycommu Link,part,UC,high
+bcd32dceeb0c3536485b8d68c2d97105747d82b2,Energy Pack,,part,Game,high
+fb4e46e13c21c8dfd3bb7852a3e691709e5b8201,Compressed Energy Pack,Comp. Energy Pack,part,Game,high
+7645ce321b04fd1f19422bb7bf5ea7d0984230a7,Junk Parts,,part,Game,high
+4de89280156cd59c3419a8bd417b37c1fbbf16b3,Haro,,part,UC,high
+0f49c706832d94a828b3f79c57fd9e150f140832,Original Haro,,part,UC,high
+330ebcffefa6b19122413d9a97cb49100ff9b7c3,HARO,,part,AD,high
+74b3308d34124704cb3a5553898075fb5db1f7bf,Kira Yamato's Custom OS,Kira's OS,part,CE,high
+7da4e331340522d3aa91927f6ea91c742f3b7bce,VEDA Access Key,,part,AD,high
+9d95a2a8fcdd9b0969c7a5960570db5ad51ef721,Degeneracy Reactor,,part,Guest,medium
+543ed47edda040a3f41b2fd35dcf50677048ba5d,Motion Memory Unit,,part,Game,medium
+aa928abaf72c83f4e18c5d1d29029b49ba64125c,Support OS,,part,Game,high
+0939cffacaacd63a3ac9b2011273adaa8533299e,Brainwave Monitor,,part,Game,high
+c02bd9f2c0f425839d5355d48af7bb7b4e0a8f37,Tem Ray's Circuit,,part,UC,high
+927069067331062bdc908bc0b9c14c870c398728,I-Field Generator,,part,UC,high
+48638772878a962d54a8b8205adebb52cf52d2f5,Compact I-Field Generator,Mini I-Field Gen.,part,UC,high
+d045db6874021b8def44a900d64610a51f74d5c7,Trans-Phase Armor,,part,CE,high
+ce3e1132db69c0931ad53847e961172935ab91a5,Phase Shift Armor,PS Armor,part,CE,high
+58bab22016fef9f32bb0876947276dd83921e315,Stealth,,part,Game,high
+20a6d48da738a96221584ed77cea9e0e275d6688,Chaff/Flare Dispenser,Chaff/Flare,part,Game,high
+adc2e62454d11ede3b45d73fd40e040efb5f3831,Weekly Famitsu,,part,Guest,high
+4758d0141286185611c551f24f10bad3a4bebe15,Newtype,,skill,UC,high
+51e92a7496c31068ff6bb2328ce76b3ba1ddcb51,Cyber-Newtype,,skill,UC,high
+246d0e173b1398481119efeaf4bd6fbd3b20aecd,Coordinator,,skill,CE,high
+b888c9269485a31d2437b6da3449634762ea3595,Boosted Man,,skill,CE,high
+7a6891ec18eead1f36bc37ce2495794c0cc7ee45,Gundam Meister,,skill,AD,high
+a134f2b19031a34a89a9a2d4d60fde387f2712c2,Divine Skill,,skill,Game,medium
+aaa7fe322ddc743314cba7324f5ff75ece80a212,Ruthless,,skill,Game,high
+023016d68decf54dd48f6cca1adf77d133fadef8,Merciless,,skill,Game,high
+338a94c187e6d1044dac1a5c02caa3291a0f4853,Guerrilla,,skill,Game,high
+2dc3d3f59dcabad03bac091448d13fbb37cb2c08,Saboteur,,skill,Game,high
+4d2909005444fc5d8ccf562dca61b56c0ed0d6d3,Willpower,,skill,Game,high
+5e90012d9373438bbd23609ed6f68d105b14c1c0,Hi-Mobility,,skill,Game,high
+a95df5ee19ccddc48575cdc7bd7e7ef2ceeb483b,Stabilizer,,skill,Game,high
+9deb90dae17c0ccd6693f42bc4aa77eca3e0a258,Sniper,,skill,Game,high
+b0dbdaa16c13db4c49461669a697a326c88a9fae,Hyper Reflex,,skill,Game,high
+59c181c7bea7b089ef841bcd1d6ca7c19a4fd831,Nimble,,skill,Game,high
+be7dcc0264b8008a42e415a735714d1cea1b6c4a,Pummel,,skill,Game,high
+53c7e993202fcf872f6b503712b6ab381fcdc8a4,Quick,,skill,Game,high
+4fc3ee386308a18b4554c540588608224422547b,Assault,,skill,Game,high
+467de5d1598095dc334b291c20df9eb9d5bccc08,Empathy,,skill,Game,high
+29a688001dd10bcf39ed1426058be120832c5746,Scavenger,,skill,Game,high
+8a5773917a83265f81229b96b010daa4aadd5c0f,Focus,,skill,Game,high
+ba3a803c2571a25f0880904b596cc73cb818ff66,Pierce,,skill,Game,medium
+e07ca227064fcf5da62156206668cfe90fb24c1a,Gale,,skill,Game,high
+953826b59e018772fc14addd9b574c301df3933b,Dexterous,,skill,Game,high
+11f05f763d88987a65db0dcc1c595350f6fb9d62,Calm,,skill,Game,high
+61a1d88c40d92cfe8801ca89ae0191f9cae3a04c,Scouting,,skill,Game,high
+ee6bd62031ced088e31d8ae998a9363b7b29ef12,Parry,,skill,Game,high
+81316f1dc2164ea3d159e6c7e472cf8c57915bf8,Capture,,skill,Game,high
+f037e6a968ce617c763ab56ce7ae8214f94edff6,Repair,,skill,Game,high
+b2a9084ea5cd013087598c1cf041abc4a6592c48,First Aid,,skill,Game,high
+a63d40baf6060801d779a1eeab4daaf15b9d096e,Passion,,skill,Game,high
+d74a482b4793083608b3378fcdcf52f6773d7321,War Cry,,skill,Game,high
+c0c2969f9869f5d5699972095cb7eeb1722343e2,Rally,,skill,Game,high
+0fc54d34d50bfaa7bbe2d8e33c38dcb11c4d61a5,Mystic,,skill,Game,medium
+2e7327e571472610d51f6a9a831a0419df759023,Comeback,,skill,Game,medium
+100aad7c8d9a7804f1fe65b0f469051633952ad2,Enlightenment,,skill,Game,medium
+41bafa4abc605b3eb7605eb1eeb08040c9f0ba52,Resonance,,skill,Game,high
+075d73a30c690413140ac3f5b8691c7547f1e526,Never Yield,,skill,Game,high
+6e3cf47b5b242de68e62a153fa0d566577523657,Frenzy,,skill,Game,high
+220305253f1f6fac6c1af44cce8103320758e97d,Fury,,skill,Game,high
+45f884de7fd4337192d2614277463b97074cbe54,Unyielding,,skill,Game,high
+099a310e09204c0a75b110c02cfdb03c1810db12,Iron Man,,skill,Game,medium
+a2b45843a6e6a9f1be90fd6d0c8a30b1efdebb07,Awakening,,skill,Game,high
+9e7b682009efd42b3a5c3d022a2f2f89b18991e0,Innovation,,skill,Game,medium
+f3373e5c0ed6982d3c15a588e37951ac0a170743,Re-Enhanced,,skill,Game,high
+8faffc698bee089b85f3c3219b3c33c6ed6f859f,Wrath,,skill,Game,high
+5b703665425493541f2add186f9c1bdc4d093c4e,Healing Wind,,skill,Game,medium
+5b4f4945f6b8b11d355e93009fde96705f825ded,Warm Wave,,skill,Game,medium
+4793e7d9abcc396f302314ffda6dc4ec40120b53,Regenerating Light,Regen Light,skill,Game,medium
+4e0190565661fc0a0f79377820e3feb06006deee,Coordinator,,skill,CE,high
+afadc00a8bc93772d62c84a1ab3a7a39ef6fd1ef,Healing,,skill,Game,medium
+fbb5cf2b19bb0a0ec6646427501750da6c8fa7b4,Prayer,,skill,Game,medium
+fc814e691b4431c7f1b204a7dba93bdb7697da81,Private,Pvt,rank,Game,high
+6ea4cc2c46cadaff28f3538d2ebb8eda296471fd,Private First Class,PFC,rank,Game,high
+3090fc9e3efbfec6158e55353c4f33b8ca7d8099,Lance Corporal,LCpl,rank,Game,medium
+a052b645eba5c343114e46371d550c8c833c296d,Corporal,Cpl,rank,Game,high
+8592a965bbd6e4c236962cc5778d6acf2e0f5079,Sergeant,Sgt,rank,Game,high
+d6352590cfa7436bbc46f568868672833e134f4c,Sergeant Major,SgtMaj,rank,Game,high
+02fd86a5a9b89c3448b5af1398a87014fae69a12,Second Lieutenant,2nd Lt.,rank,Game,high
+4bdce1f8470658127965cc08ea3e464170d83585,First Lieutenant,1st Lt.,rank,Game,high
+30ec33b921cb0d1295fbe06bc2f93a804d26152f,Captain,Capt.,rank,Game,high
+1201b65bcd562a3126e0948aeec7143a9f5fa35b,Major,Maj.,rank,Game,high
+65eb78fb6bd1b4aee5deaf8f2f2a73a59c2955cb,Lieutenant Colonel,Lt. Col.,rank,Game,high
+1a481baa221aa64315f8ed235513ec590dd7f55a,Colonel,Col.,rank,Game,high
+40124f11f87d61e0beb6fafcf73ab5de9bb3a298,Major General,Maj. Gen.,rank,Game,high
+a26623bfea87ce046638444c0dd017e2129d808d,Lieutenant General,Lt. Gen.,rank,Game,high
+e63d0d8e3522a2bcf0684a25753ecbadabffe92a,General,Gen.,rank,Game,high
+d7be4a91e533f15ea2400b04b7d15c8c041a3295,Commodore,,rank,UC,high
+3aba74f4d49d042c47483c7ee681695dfb09a209,Supreme Commander,,rank,UC,high
+dc66239bebf74b352f07b74223a6258f067c3ea1,Sovereign,,rank,UC,high
+b0ad51e820eb01ac9e0f0843456aaa7a57ba1357,Stamina,STA,stat,Game,medium
+2bf024954a7d5f7fb763d60f2e8c8ad81d63b8c8,Shooting,SHT,stat,Game,high
+c119e51ec78f9f1158e73a1300af2231d505d34e,Melee,MEL,stat,Game,high
+502035a89b8a7141565a7b2fa4de16ada2880b94,Accuracy,ACC,stat,Game,high
+bee8929fdc31b4a577225cf01d9ecb3d80685d3d,Defense,DEF,stat,Game,high
+7a19377aaa162dba3d70042d9384fb2ee4cc2091,Reaction,REA,stat,Game,high
+fd417d065226b73797a6dd7470c45d84f840a877,Agility,AGI,stat,Game,high
+ea20c5ca5b2eadc1b4ba0b2f4012f0c75a871d11,Technique,TEC,stat,Game,medium
+435ff2a78e8f397448324aa94fb74fc70d118c3f,Perception,PER,stat,Game,medium
+1f8de94acc8dc98cf4f438bf607540a699bb3380,SP,,stat,Game,high
+cdfb8be4da84dcf959a7b201ff11e7b3e13b7bd7,HP,,stat,Game,high
+2153da81444361c654d01b60ff19c4a312060ee1,Durability,HP,stat,Game,high
+c65f03c49bf34e0909c624ca383d2d9e4236d813,Balancer,,stat,Game,high
+a11f093b06bcb69dbbcca744b7f1580f7717db6c,Thruster,,stat,Game,high
+2c70bb0de45b48125e50127a2831ea5e2b89fab7,Earthnoid,,term,UC,high
+4655b53b3d0b12db8332d787c1fa39470fef847b,Spacenoid,,term,UC,high
+1c703b953179cb680c8e5b804d2cadd03c74cd51,Cosmo Aristocratism,,term,UC0123,medium
+86117e7d4132c6ba9d5a0d446d5b8bae325e00ba,Ronah family,,term,UC0123,high
+aa59785f90cd0eb0d2bd035f220e9503f48813cc,G-Weapons,,term,CE71,high
+55e902549dbf99e0c4e9aa1ecb9ba8f6bafceaa3,zero-sum game,,term,AD2307,high
+118890e7a775fa2090030ae591597ba987f65e2f,Zabi family,,term,UC0079,high
+718463f7db668c5fe79b30c25fa4fd89cbd5d1ee,Observer,,term,AD2307,high
+3d689dfd19ae04eaf83e27e16b9bf3f00c30afa7,distortion,,term,AD2307,high
+328e7837ff84eb2669df00525c1c16043fa90b2d,Tuning,,term,Game,high
+f8267a559abc6e528e87bb7be08b36ee0a2fd92a,TP,,term,Game,high
+f9fe562c0fddab5421e734c04dcbfcebe15deca9,Title,,term,Game,high
+9be18a871551dd22ce9492135379e3dad51479ce,Squad,,term,Game,medium
+ca0310837ad36e290fb9f33988bdad130b35b5c7,Leader,,term,Game,medium
+27a238f43013d59f641cadd63044c4f3b6212af7,Wingman,,term,Game,high
+8236ca0d165a215a7c27e762f89c52ae7f45fe9e,Capture,,term,Game,high
+af717abd6bc9963f540ba670f2a1a216f3b2558f,Development Plan,Dev. Plan,term,Game,high
+b4c608977dd0e739b1f471e18c22917fe086b5d8,Situation,,term,Game,high
+e0d24c11521bee429c9f2bb32830045b7fee3e02,Custom Pilot,,term,Game,high
+c841e2c9d053d96095db7a316da498748acfaa95,Guest Pilot,,term,Game,high
+3a568aea691a442677a75661f637917c1afff5da,Ace Pilot,,term,Game,high
+fdca7352e6dc36b4fb83912871789784c145b365,Custom Parts,,term,Game,high
+372289574a61fbcf24425bff0c171c89e7490b35,Main Weapon,,term,Game,high
+6c3a2b658258ce652475fef1cf8a2183121b53ce,Sub Weapon,,term,Game,high
+18d5d438f55987fe80e6b5b7eb00a72ce2bfaf9f,Melee Weapon,,term,Game,high
+649c5712df4c95a80e828b2fd5ca92c4e855a127,Shield,,term,Game,high
+d9176d18c463d586d36364d5ea1d6b11cd538747,Hyper Mode,,term,Game,high
+004ef60e4a95d2766f50050c54a1a628f839fdb8,SP Attack,,term,Game,high
+e703b2fe0b1a426652d7d4068e6aa6aeaeb47311,MS,,term,All,high
+8fbb0201dc9d99cbf13e01f085335e0b63948c24,MA,,term,All,high
+a88b3f15768e3ae72f0def936d771f674664113d,mobile suit,,term,All,high
+887027e316c794d7c004abc8ffb89767b2e928a4,mobile armor,,term,All,high
+426a8fd82c2dc34a88a10ecbb30a117855d891de,SFS,,term,UC,high
+4b4c04bbec6de76ecb7738dcd50324be2e23a1a8,psycommu,,term,UC,high
+f307b8702fd0b88a00eb80f9b5ef5526f52c53cc,Minovsky particles,,term,UC,high
+e19e0dbba7feaf49ee71110a62d7967da449f38f,I-field,,term,UC,high
+2a69e02954c0462f7f72299ed1b8fc92cd0af891,GN particles,,term,AD,high
+8ba0642b14fe99b8f51a1cef773cda3bcc25e0e7,VEDA,,term,AD,high
+bcf688d5e95708d0bd76e11227b7bd7028de8e5b,Trans-Am,,term,AD,high
+812b6debe05042316d98404ee725fadd9ab84437,Natural,,term,CE,high
+1a5ca4fb2a74995642c3057e79480064ce79a1ea,Supply Point,,object,Game,high
+7030e8cf1ba0dd74d76290222ceb89f2e5ee7bc2,Bulkhead S0,,object,UC0123,medium
+4c6afe5f212c40039bdecc967b296e77ba99ca9d,Bulkhead S2,,object,UC0123,medium
+745d31263b3cc850ac7af8e81cbc5a14e190cb54,Bulkhead S3,,object,UC0123,medium
+7cb3f894c82eb53b4f29e93ab4a8f1ba732c0d70,Bulkhead S4,,object,UC0123,medium
+1702edb9b96fd70a3e60347ad26d72b603ca7926,Bulkhead S7,,object,UC0123,medium
+506eb8140eff4fa4361baaee3f2a66384fad8c3f,Bulkhead S9,,object,UC0123,medium
+2a4b78874db3f2e283d9cc0137df6a08378d6c47,Bulkhead S10,,object,UC0123,medium
+cf878b226b48d52c38d1bc8edb6e0ffc37ccc7ed,Bulkhead S11,,object,UC0123,medium
+d37e95480a0ee1dd9c86d6dc679eae8b6dfecc28,Bulkhead S12,,object,UC0123,medium
+58d385f21746efcc85393bef9292cccf63a846b5,Bulkhead S14,,object,UC0123,medium
+69549b24a92b14a1648b4ca09515973ee9264feb,Bulkhead S15,,object,UC0123,medium
+1d03fd3ddf60afc9b70b32436392906536ee2f3c,Bulkhead M0,,object,UC0123,medium
+5498b57fb877d73ca4d45220053f10ce6cb5469f,Bulkhead M1,,object,UC0123,medium
+3caca2ab54696158bfe79a87ef43fb34be6deb78,Bulkhead M2,,object,UC0123,medium
+63ede27f7c16b2bf176e9e71cc513ed8de444c99,Bulkhead L Upper 0,,object,UC0123,medium
+3c59f55564b6040ca0b6337602668742697448d2,Bulkhead L Upper 1,,object,UC0123,medium
+243bed87e7b3d178d7d30396fdeebb832610b922,Bulkhead L Lower 0,,object,UC0123,medium
+7131e477703ebb878017b672b8c884e4b03b7220,Bulkhead L Lower 1,,object,UC0123,medium
+4917e5ca9b9050b2a8f8fbb56da9e6a36170d082,Bulkhead,,object,Game,high
+d98cf92ebc9c16093589ffb8cf46444fb3782dee,Moralia Army HQ,,object,AD2307,high
+2056e999c4d80e3d413aa77020c6b96f915a46de,Dummy Balloon,,object,Game,high
+e1ca6166b204a7b53fa6d65b36d8caa63567f513,Comm Facility,,object,Game,high
+5fddc8d90dca4d5690f09cf6609ba13ab1d1d04b,Escape Point,,object,Game,high
+97a019764a51a199b0acfa6808c6293a49a0bda9,Depot A,,object,Game,high
+61867588230d52f4dcb51211799209e0242ad4eb,Depot B,,object,Game,high
+092582e36dad9aa9a921759966dba584deae1080,Depot C,,object,Game,high
+755bc6101f63b1190bb73ecf29853a8dbd4d4838,Depot D,,object,Game,high
+e87e23d0a4d2f19923848eddc5cd1c2412a3b965,Colony Laser,,object,UC0087,high
+a62a20f1d49ba6f2da241a0989b0824d946d9515,GENESIS,,object,CE71,high
+0166dbe56bb131edc1392d0b5bf0b3fe56321f09,Neutron Jammer Canceller,NJ Canceller,object,CE71,high
+853d90fca2392891f1f80123a48d5c13642c9117,space colony,,object,UC,high
+e25aa51ad68972c1d52cb914d34538f716b7a28c,Solar System,,object,UC0079,high
+939a334d8e0380711536ebf740226f6e38e175b7,Solar Ray,,object,UC0079,high
+8f73952abd529288f0900f1d4659465c29b32a2c,colony laser,,object,UC0087,high
+ee701d91119415aa4b230360f6573c604316e901,Gundam Container,,object,AD,high
+ce7122b8a3087f6d2084cbdb593b0df4e354638b,Northern Song Vase,Song Vase,object,UC0079,high
+598fda8cd3412904cf4d8c32c6d54e61002c1fc4,Nuclear Pulse Engine,,object,UC,high
+fad792c7aa985f8c0b65acb6a02957d2584d93c4,G3 Gas Cylinder,,object,UC0079,high
+d452dacb33f7c261cfdb19dfd2f9c0ab468202f8,Guest House,,object,Game,medium
+29cd094b3d4f6f36f9f24fffc5158a79bdf6fe53,Research Facility,,object,Game,high
+7273f0e19f89842aab545333e1b09ad91adc8a26,Mine,,object,Game,high
+9967007260defeec3feb3b861a47af8f24b5f9f6,Space Mine,,object,Game,high
+0e1236727ff23af640900bc6b0c32f4dd0dc5a4a,Time Bomb,,object,Game,high
+239ee69a84b9b7eeee7e5595d241f51db19375e4,Nuclear Missile,,object,Game,high
+3e09879e4563ec2cd7a0de15b00858522d5e3733,Container,,object,Game,high
+5087d8c4e6de31eb3844ad550b7e4b0a99123570,Unknown,,object,Game,high
+975af70d66fa44370fed27b7d63a8a67f7c9aa62,Island,,title_word,Game,high
+7b2c791a469048b0e33e21eea1983222eb6985a4,Aquarius,,title_word,Game,high
+209506e4e0b2345646bdc20c40dbd75143751520,Devil,,title_word,Game,high
+0a2c12a3a4d00e69805dbe3db384d5b24d21522f,Dawn,,title_word,Game,high
+bed770a3f6fbc674ec23ea60999d6b649bf0e929,Pale Blue,,title_word,Game,high
+916adfe10a90136086b6f4125a2147f989b16c0c,Assault,,title_word,Game,high
+fbec8e7e0d962fd9dc30c6cd857b614c32a79bd9,Fruitless Bloom,,title_word,Game,high
+a18c329c4f3c32e589e7c80305b3822104d66c3d,Attraction,,title_word,Game,high
+0df01b61503c6392433fdc9ff0b42ac5c27870b6,Milky Way,,title_word,Game,high
+8e3545a4fe1282246f42e4e8fc3b77045a2197f8,A Certain,,title_word,Game,high
+4d3d66a8bcc2efa26a55700afdc96ecd84ebb4c4,Aries,,title_word,Game,high
+abdf9c276a8a069ae1c86be09e3ecc05988a689e,And,,title_word,Game,high
+c798a066c80b6421a6ad8b46d005b32172d4f4ff,Eagle,,title_word,Game,high
+3f33a675eec83b71e4e3f7d5d7430b911e5e33ca,Yellow,,title_word,Game,high
+a64ceb670b30edfcbe12cfe0e39863cb699b9a94,Swift-Foot,,title_word,Game,high
+c12a0c11275fb7bf4c3d087b003cbd6048e2acb1,Archer,,title_word,Game,high
+c96932f333b04b0eaccbf1804e2d5da3fd2f1651,Lightning Bolt,,title_word,Game,high
+41e5c22816bcaa134ebed37bc0c22e65bad6097d,Ancient,,title_word,Game,high
+7a5f28d4c8ecd7e6a68f28b5970045e92a89991b,Imitation,,title_word,Game,high
+97871c41f7bcaeb1155b6e83f9e8f10afbec14be,Valhalla,,title_word,Game,high
+952d02e6f079e0e1caea642c0fb00d48a6696916,Western,,title_word,Game,high
+66714d8d37f54fe4111d772b29c4f41570c34572,Space,,title_word,Game,high
+d849cfdb572cecb5a7a46b83e6af83798bb60411,-Born,,title_word,Game,high
+781d83267952cc44e907e7483399e47e74f82ddf,Betrayal,,title_word,Game,high
+49ec774e516fa8d0561734e0cc67c5038a906149,Satellite,,title_word,Game,high
+32a1663fb5d6e09d779f290338479e9162cb6de0,Hero,,title_word,Game,high
+5d0a30b6b1a9851d6ebeac78f1537c35ce2dd33e,Edge,,title_word,Game,high
+5c825073dad7b278874857f6c6591e08dfac8894,Effect,,title_word,Game,high
+4f56cbfd4758d9aef85886980dcfa71deb887f0a,Electro,,title_word,Game,high
+a69701aa14985dd05280d187b5b05c0f3108ad74,Angel,,title_word,Game,high
+d8d4976aa7dfebe944e92d5bd6317e2c8e29e0fe,Golden,,title_word,Game,high
+8b0e818527a0dd1c0c6b4e2257be2517f71fca37,Prince,,title_word,Game,high
+aea2f0fad404c10f5004089c4ce11ba7f0545255,Champion,,title_word,Game,high
+a9a59a8b612834ff46c05bed1ec15be99f1dc91e,Queen Consort,,title_word,Game,high
+6daa3776ef030b51951b232b08812a2bc9ed0bae,Madam,,title_word,Game,high
+5aa97ce43755006f215ad2f950ec2c8704a5555a,Young Lady,,title_word,Game,high
+98262d0cf4ea1a43bd1c797a1a7b6a0859ab1fff,Dancer,,title_word,Game,high
+f4b402344ff9f70dda522d19ccd0afd6e77905bb,Big Brother,,title_word,Game,high
+d4a53d4472503322c16be897ee96cfa2089aa4f8,Big Sister,,title_word,Game,high
+0c3adcf20b3bbfed12dceb89a0d7edf5dfcfb23b,Of,,title_word,Game,high
+a8c850f9a5e911e9783e6a4d9c2be5ea56b6004e,Orange,,title_word,Game,high
+8f8fce506a81f5466d62e53296d2d53663e3246a,Girl,,title_word,Game,high
+ebfb5ddcc474cacdd4a97429e6f877f48cd129c7,Hero-Outlaw,,title_word,Game,high
+e7d5814a0f2773f16c5bbffd8e6787d9c6b5c06f,Pirate,,title_word,Game,high
+3cc99f5289fda63e1123ba05857a2f67220a8722,Monster,,title_word,Game,high
+8dd4a30b0f64cbb36fa890539b3da3d0c2c01dd9,Counter,,title_word,Game,high
+42d1bac30f2b22ce96af4cc3380af310c392be09,Heat Haze,,title_word,Game,high
+f229831d826598c49cc0644300678eee97c00f7c,And Also,,title_word,Game,high
+8922db8bc4314be844826979cc9002473494e207,Capricorn,,title_word,Game,high
+cb30d4ddc693181adc4328b242778813b9e8c1e2,Mask,,title_word,Game,high
+9a52d1c0f84ce45f36d78c9783f146c0f5eaed9b,From,,title_word,Game,high
+e657019cf391a288e61feadb9245dafdfecea9b9,From,,title_word,Game,high
+8e4d2b3324903f336fd4db17c61564646e279fe4,Hunter,,title_word,Game,high
+db532595e310e9e363000c812d5663eb864d54e3,Flawless,,title_word,Game,high
+2c71879faea61768165fc20cffeb635c6e66718e,Perfect,,title_word,Game,high
+917b2025d4ba9b579b16a7475387c95f4cb89bca,Machine,,title_word,Game,high
+e10885980a22c4ee297e6d39d1b017505390bb6a,Machine Gun,,title_word,Game,high
+0ba203238b2f380e16ed9cf288d5f2a7a4518fd1,Noble Prince,,title_word,Game,high
+cc2288157115ca8133a195d7026bd3fa3300be1f,Knight,,title_word,Game,high
+a3828a380e97a624092e9798c94c2ae181c9c486,War God,,title_word,Game,high
+8a11a3574a51591b3938e5b0ab66e8266b113554,Scar,,title_word,Game,high
+5f7059b9203947ae50f0c72d540b20edd1f79102,Noblewoman,,title_word,Game,high
+9bfbcdb066c4262ad88bebe3c5c9094c41acc77f,Cancer,,title_word,Game,high
+a9fd86dbe18743ea02261d561d766fd6c35dd0b4,Ultimate,,title_word,Game,high
+d59b937a86fbaa5a5ae86e47cefa8b64bc2f7be8,Cutie,,title_word,Game,high
+dd09fa02797b06ede095dcfa9f666871f45763e8,Astonishing,,title_word,Game,high
+168614cf36a99835c3a2f053628f87a6d8086c93,Mad Dog,,title_word,Game,high
+c9f7034f22355f9beecc1e67bcc958abbb2cb020,Evil Star,,title_word,Game,high
+f9376ee80b757efb9d4a57b5e3b9ede08bb3c2f7,Berserker,,title_word,Game,high
+25c26fddd7a6ca722df09eccaee6b36d87a3aaf4,Intense,,title_word,Game,high
+120ab5b7c4055a377310a07cc8e077308ecc3591,Killer,,title_word,Game,high
+37493f2f10f9624ac5d66491d5eea4a641a0769a,Kirin,,title_word,Game,high
+a275a782bc577aca1dbdad67fffcefb5cbe236c6,Galaxy,,title_word,Game,high
+e0d925decf93b592f16af56f57c3698325ab975f,Milky Way Galaxy,,title_word,Game,high
+67bd7185b6d9f490380e9392094bd0e50b0bba20,King,,title_word,Game,high
+bae6f4b471bdf698b81953fd03dde6c04a436b52,Queen,,title_word,Game,high
+0c7f225225353ab6182592ac25d78161a3cd209e,Good,,title_word,Game,high
+f1c3489b56dd7c8f1f0e6c8f344d148c39e10468,Spider,,title_word,Game,high
+3601524a0fe39e3f7e060158d227bfa35b47b9ff,Gravity,,title_word,Game,high
+2aec8571d122fba3856748615545af8e27ca70ec,Green,,title_word,Game,high
+46bd09a231400df246b2af007928e703199c22b3,Green Noa,,title_word,Game,high
+b730ef84089932416dc8313b78117f8274b398d9,Crimson,,title_word,Game,high
+b7b333923cf044fcf4df037d0e841d9ea7d52795,Krugis,,title_word,Game,high
+46ecf71db73e213451cf33af3680af740ba1a572,Gray,,title_word,Game,high
+c0996b711bfd0ae7f2a2cdf27166464c914cf5aa,Crossbone,,title_word,Game,high
+4cd2bdbd3d015af1dc7f1f56cf25243fa9a17956,God of War,,title_word,Game,high
+b3e752e0356b6c0c4a6dd7f79e571a2cb1e7c4b8,Legion,,title_word,Game,high
+f3d591541b637a8eaf03ec17f8bab5e1590cb8d3,Annihilation,,title_word,Game,high
+54beadf2bcb776a5839db1bcfa097e17511f2418,Moonlit,,title_word,Game,high
+28e7e8513fc0902f239792f63c981bb75a579f5e,Breaking Point,,title_word,Game,high
+dc4e48891900a90fef9aca1f90fddd396e07a274,Limited,,title_word,Game,high
+b4cc36350de1874951494203a3a50cda090eebf8,Black Tortoise,,title_word,Game,high
+6bc0cf62c0a578eda501820a37e79192e8002259,Chic,,title_word,Game,high
+35e509825184486bccf02490fa7be053142b93d5,Puppy,,title_word,Game,high
+d341662d492c3eca9858c0fa9b578cd279214bc6,Duke,,title_word,Game,high
+74f7faa3ba97298f46fdbc5c843adf0ed7f7a15e,Marquis,,title_word,Game,high
+24114ab15c7bd2b2e1ddaa8f9d97eacd3932ea72,Fearless,,title_word,Game,high
+d2bac1cf59411e4aba3d9ed0ad8a8aadd5c938be,Mighty Arm,,title_word,Game,high
+0dd7c53b79d8fd0b925bcb5e881c20644294e615,Gold,,title_word,Game,high
+92e75db2373f267b134d25b073fe7831931d345d,Lone,,title_word,Game,high
+121933292239327f55e4c4cdb60dd78ffe4642bb,God,,title_word,Game,high
+81251bc5eeef0e3ed4c4d6c6261b7629e1a9d5b7,Children,,title_word,Game,high
+9601c02cdd38c2766658e8479b712321ece2eb03,Kitten,,title_word,Game,high
+074db41e57a6f2499694237d1bb1b92c1e2ddc77,Five Stars,,title_word,Game,high
+8aed35bbcdf7bbe3b5974765642500fcbccad8c8,Hitman,,title_word,Game,high
+5bfcc56bcf579a8cdefaa5abcf2512b4159fb469,Colony,,title_word,Game,high
+ef4c28fcf2d00567f03896a63461ac27d29d1b53,Gilded,,title_word,Game,high
+e47690defab223926aa7103fc73e04d42c8f3560,Computer,,title_word,Game,high
+406612af4c7469257bce450c47d2b7f92ac56a3e,Strongest,,title_word,Game,high
+61121dce60e09bfa629445ecedfe0d5afc657eff,Cyber,,title_word,Game,high
+6d83b8a95eb5b1954450f9a42eed125cc6843e84,Survive,,title_word,Game,high
+422f37cc15fbcba9c2e53f502042e228768e5706,Zaku,,title_word,Game,high
+f08e14b73763828add46a5ca3b2decc8e6b983f8,Sagittarius,,title_word,Game,high
+9cc1eea8d2beb3d037f959c0529727caba603707,Slaughter,,title_word,Game,high
+da39d0efc353ce399635451729a72cb2fce8af4f,Cactus,,title_word,Game,high
+4ca91338a30d52a5163ab50d524fc81ae58ee7d3,Sun,,title_word,Game,high
+5ae74b46a16d8e49306ca8ece70ff4e2e841afdb,Mountain,,title_word,Game,high
+540860b1504167d603965af358dfb68e352dbe25,Trio,,title_word,Game,high
+8a1788d6c71e9979e3ca69545d8e88979631c21f,Usurper,,title_word,Game,high
+1ee313ac80a1249ac5e91db49bc673efc5db0077,Tri-Stars,,title_word,Game,high
+c9fe20116aa0f3880f77ec3f964c0db9e0ee3dcc,Sieg,,title_word,Game,high
+b870e911e988b6e39a2812ac8d1367fe2736edd4,Gemini,,title_word,Game,high
+e968807984bb238e3ac3e83d75622e81bdacffa4,Gentle,,title_word,Game,high
+6ff56183bec4384e56e1238ebd9fde90041aa49e,Hell,,title_word,Game,high
+b3bb3e28de49f2873b8bf1ff80382111e685e261,Lion,,title_word,Game,high
+2eb2a9c0da7879eb7164281d53cdf3b8510e15c1,Envoy,,title_word,Game,high
+f5f5dbc2a5e736b29d1a59ca3793ab82cc572c5e,Viscount,,title_word,Game,high
+1f01055009ce45985db467b6cd99fe0baf1ccbb5,Quartet,,title_word,Game,high
+2aef7f3a3cc6e9e8067363259585391dcddb8e45,Son,,title_word,Game,high
+3a11732e7db36983b2e9748ab624d73ae6e5640d,Descendant,,title_word,Game,high
+15ea9352a1c8a9cda04ab24204e0726d77740ec0,Era,,title_word,Game,high
+f3341eff0ed45991098873ef50865deacb4a53f5,Jet-Black,,title_word,Game,high
+6602b9fcfea282f1fc82857c5cf02621649a645c,City,,title_word,Game,high
+6c3792ef779fd8899246c4ce54303878a7acd384,Reaper,,title_word,Game,high
+993965ff272c52c1b98c488f592014fb0ba834a6,Extinction,,title_word,Game,high
+a9d41d4b8d684ed87c8def0b93713a7f16a96157,Correction,,title_word,Game,high
+e16017e6ee46c52c850a1c3609d7ebb4023e12c4,Sugar,,title_word,Game,high
+4c728bd2c4f8eaebe3f91d972a6e3d9960160fb2,Lady,,title_word,Game,high
+981897a30a780591d3da981010e45361dbc425fa,Native of,,title_word,Game,high
+cdbdc8095d574038e641135ebd808979de72a7f2,Asura,,title_word,Game,high
+0e958ddec96371605008e500bada31ee3642f668,General,,title_word,Game,high
+ee165a4f2f3feec718338945ed800d95de256158,Microcosm,,title_word,Game,high
+936e95ef6ecee05f537892011bfd2e2bb3eb3d11,Queen,,title_word,Game,high
+12d16481a43341481f4f852da1b20ebd53621998,Vanishing,,title_word,Game,high
+b79a2bbe355e5ce55210172b1d7efad2716aaecd,Girl,,title_word,Game,high
+a796f0f2a962785b75626e0f641c277c91c5b67e,Silver,,title_word,Game,high
+128ea9cf6223267c044aef65e6461e7a9b7ef821,Fierce,,title_word,Game,high
+21d1c92049815d62b9a03881c3fe38e4acf28d9a,Platinum,,title_word,Game,high
+af7d70c5426504682e40c634e3182e832a373c1f,Scarlet,,title_word,Game,high
+deb4075a3fbd9e2765c954e6fc3c79af9621de55,Gentleman,,title_word,Game,high
+39c0c64fe54d5be8a2fc17001bd90e08beaf357e,Godspeed,,title_word,Game,high
+5b78cedfe14043c809cc542e109b688ed752202d,Thunderclap,,title_word,Game,high
+531989dd43a3c2aff3c8de512d11e4abae69cd6c,Sweet,,title_word,Game,high
+45b8fbb9a05b0481a8f00f9ad54f497f9c6b87c0,Comet,,title_word,Game,high
+d701831e35069b31c3c2cfc3a879e45fe59bd001,Lover,,title_word,Game,high
+49ef3d871fa6fff0cd4ab7c33642f98227b2b883,Scorpion,,title_word,Game,high
+35b33d40f56e44a7670cba2f3ce2f41c4152d197,Vermilion Bird,,title_word,Game,high
+3edeb6f9d45de2b698df6f8077bf75b6ee266906,Star,,title_word,Game,high
+4e76e059d638104da7f86f22058756530b3c985a,Style,,title_word,Game,high
+d8f3f71856517258f73e346ab3b4bcec4ee4b474,Spider,,title_word,Game,high
+abfeeecbc9e3c42c3a138d791c69d7bea2582a1f,Speed,,title_word,Game,high
+cc4443ac28d071491c4cd29effe5de0f65bfa974,Smile,,title_word,Game,high
+fa6c60c5e1742e8e3453b0463f485ae0b3b5e87e,Slime,,title_word,Game,high
+664deee2f2de0846589a69538da3eb6155c45c7f,Justice,,title_word,Game,high
+3d42a5c4a227a7a6579d95a38d978338d0d42a3d,Western,,title_word,Game,high
+cb06e9b616c4853eeb57fa7abb4d238b3eba2cb9,Azure Dragon,,title_word,Game,high
+3e774e91318469f8b053e904ad186f68248d1cca,World,,title_word,Game,high
+49eed80f10b57ccbae05055ac25c6d34fedd89ce,Zedan,,title_word,Game,high
+44c49ba73df9773b62180a3d801710f1fcc6f722,Snowfield,,title_word,Game,high
+8d2e50d0218c66f264a959a5f2b27743d20e74c7,Absolute,,title_word,Game,high
+af1756022734bb88be5fe0fb5cdf77390a6b21ce,Despair,,title_word,Game,high
+c8ec604d346d8c22994e8af433821b3b8e0bc844,Seventh,,title_word,Game,high
+adb8019ae663712fd53ccc8a3cac9c36d9cb3d6e,Celebrity,,title_word,Game,high
+ba61ac0583adf3739a051bcbe545e429d3915e38,Zero,,title_word,Game,high
+6a2d02af7c78045cbbd08c6b49046f01b24c6f04,Flash,,title_word,Game,high
+5bc7002c14857f4defdaded8d860a8d3d9447ce8,Warrior,,title_word,Game,high
+b967de3ce059515ed73c06b23c8c85568b44f16c,Hatred,,title_word,Game,high
+e2250eb460034c0c72cc20495106cd1d04523b8d,Grassland,,title_word,Game,high
+c49506568c507457150e489be2fc8f2a4279d23e,Twin Stars,,title_word,Game,high
+891f9f8e09e646264a4d4d295d5b0671074b219e,Sword,,title_word,Game,high
+4808201079aaeeea13d5a83633ccd2bd3f7526e8,Interception,,title_word,Game,high
+82346e6347c13048e8eb274ac044cbb81791c396,Archbishop,,title_word,Game,high
+dfc09e48b136c1dd1e431dc26978ac5f36bd234f,Sun,,title_word,Game,high
+b0fb71319c8fca7a59676ec6d74ee11a6dabd7d8,Taurus,,title_word,Game,high
+46b78e377c15fffcb0a0e348118f3a1264e12ec5,But,,title_word,Game,high
+75070b67c0d87e8856a5e4968afba9abf1fbfe2b,Dust,,title_word,Game,high
+510a526b92bee2859dc2628d8a19ffaf33980857,Twilight,,title_word,Game,high
+302dfe1984b59985c326c9de5de78ec6e9412f20,Dandy,,title_word,Game,high
+46785bf861c8d0caf0ec05932cc83bc08018731f,Being,,title_word,Game,high
+6018a4f743c66400d3100d9f9d7ebc720b423950,Boy,,title_word,Game,high
+c192866ffe31111a7e4cb06bda11bd2f19ecc187,Baron,,title_word,Game,high
+0ac9a2e4180687aae2667e7d6a52dccecd4d2a2e,Master,,title_word,Game,high
+08f58b839323d673335540e3dd03ce00f22074ee,Dandelion,,title_word,Game,high
+5283fbb47025e3ab1dd78cc88a73f1564338aced,Ground,,title_word,Game,high
+7d39dd861dfc46a652e5bac5746619d2c50165ca,Chocolate,,title_word,Game,high
+fc8a8a49a45ed156bd0b0817e9a9f079f80b5ba4,Children,,title_word,Game,high
+f1969ad1c9a38bf3a9dfddcb501f9cca22530300,Silence,,title_word,Game,high
+19a2ab887cb01f3fbc575984c009b6c9ea253a5a,Wielder,,title_word,Game,high
+04a5722557282c021dd653aae41e3d1dc7d2b055,Disco,,title_word,Game,high
+b20addddda3bd6b1c94d530daedca22a36865f9a,Demon,,title_word,Game,high
+fbbe2c68e05574f885d604124fba1d1bd93156da,Ironclad,,title_word,Game,high
+de55538e13fdbc38c4c0da3f11415ffcab33690a,In,,title_word,Game,high
+0b3e8bfa7f8c196d676de7eedd9e8b9e9ad97841,Devil,,title_word,Game,high
+117de321fa41a883b617eacc1b5ee3b084fe437f,Even,,title_word,Game,high
+ad378968d8aaf022ef943fcef569846c45f2af70,Delaz,,title_word,Game,high
+173a6db4f8bdd565172ce2d44c0e729a55a11242,Terrorist,,title_word,Game,high
+94ee81967fd9e757338982a0299ae62e96f9e32a,Heaven,,title_word,Game,high
+f1dc5c999d80eed708fa89bfda0bb1409a8ba919,Angel,,title_word,Game,high
+3d864a4275cf0ad54f85a4735c92922210c0b4f3,Heaven and Earth,,title_word,Game,high
+574dec0d8fc4dd82f2ded03f967c2611ed8397a4,Legend,,title_word,Game,high
+d8fb48fda484dcc473166050617a7845c4aacb1b,Battle Commander,,title_word,Game,high
+0eb90aef0e75cf5f92f642b5a01c140edcb195b8,Eastern,,title_word,Game,high
+cf749063ab3b052dd5d1c7ae59b67703f302bcd6,All Directions,,title_word,Game,high
+25d12e779edbfed0905b92e996b473590fc2544f,Sometimes,,title_word,Game,high
+0f3f549fcbf340667c44aaf331a7247613257d80,Eternal Dark,,title_word,Game,high
+5d766bc6d05c8bfade2609d65858ca260380c2c0,Triangle,,title_word,Game,high
+0caecf7cc0a4f9758e6fd2b3293935d7a28abd21,Dream,,title_word,Game,high
+0d23f1da5230c06f28c54b807247b3a175599d23,Trickster,,title_word,Game,high
+94eca9a7fd4067bf9f0c6ad921e3b72dce6757db,Dragonfly,,title_word,Game,high
+77b1e890f1d3fb1ad4a0519a656da69ff9a703c4,Knight,,title_word,Game,high
+878871420943f22d5fd32418bb759b9ff41e803c,-less,,title_word,Game,high
+ba5e23f38eab5aa6f86c827dc4d944f3e916fee3,Nadeshiko,,title_word,Game,high
+00964a85ef946f1a1b7c8791b65b07918c85abc1,Becoming,,title_word,Game,high
+b916d64e58b83eab9b1a3f865eb2ea7999bc54b9,Weakling,,title_word,Game,high
+677a706f2584a17f9f597aeaa11de75c17c164a5,Southern,,title_word,Game,high
+bf6a18442e1492c07e85eedd8001010b0c0bf5de,Hate,,title_word,Game,high
+f97899eff832f63cc5b42816794196f648af294e,Duet,,title_word,Game,high
+bcd40c21b11113231326eb5852fa13eaa5475e61,Dull Gray,,title_word,Game,high
+e377eb19e32a2b3e9f5f831d38833d2c84ac15ae,Twin Stars,,title_word,Game,high
+52f5c9aab694edd74a89971689dc74a0e2502168,Swamp,,title_word,Game,high
+9e4bf8170130aa1c2f43c7a08e37e56f8c0f8ede,Rider,,title_word,Game,high
+237453040afc4d3ce687f61d1f10eab7a5198e68,Berserker,,title_word,Game,high
+ad0446c7f1270338d74ffa0e287b086ea58bd04b,Perfect,,title_word,Game,high
+7522010251df13e6916f15bb949a3c497623ce61,Purple,,title_word,Game,high
+5e8bf7cc0c6feac49af1984faf204741b3189df3,Harmony,,title_word,Game,high
+e37eb09553fd10df3f850548db200c96e426d762,Destruction,,title_word,Game,high
+40fc86acfffe43e2eb2e1534c508e1fa55351746,Doctor,,title_word,Game,high
+5216f811ad4db5320c1285ed0e88658c9ca89733,Count,,title_word,Game,high
+a93459f6d4a3a0257ad2bc8b74f3d24046561e3f,Explosive,,title_word,Game,high
+1f53a59649eda53b37e1ce21e5f60a573c6aaaf6,Monster,,title_word,Game,high
+fe95b32f88537e0326ebb52b54ac0451c369a00d,Courier,,title_word,Game,high
+eb3ddfe1f92a19a129c91051f1ad9a38cf2bad13,Conqueror,,title_word,Game,high
+36fbfa5d8a988a9f03ee852d9b3768ead33d2918,Honey,,title_word,Game,high
+0e89efb08d38820914ac63d6097ad10ac7f27a90,Ruin,,title_word,Game,high
+c20813aba82d915958e3e9a8eadf8cad11a19ab5,Rose,,title_word,Game,high
+898cc398f3222a844b2780a555ce5bc3307d1199,Paradise,,title_word,Game,high
+da26409c393777a2fb3a6b3b96f2a5723245d709,Virgo,,title_word,Game,high
+1960bc5e5a4159f6b614cf1ea40ec76ec2d52259,Valentine,,title_word,Game,high
+513397e2333af6ee1cafe6232cae6017b3731fc5,Power,,title_word,Game,high
+12507cb6494a25c4c032463e6661780fb380b6cf,Vanguard,,title_word,Game,high
+471ec736df6a58cd22a8605f63bcf76a90893e7f,Panda,,title_word,Game,high
+94e2ec934e12be57d8e63e37b8c625b20c77619c,Venus,,title_word,Game,high
+7dd5d5d560fe34fb0474d2e9a9f6979729ce930d,Spider Lily,,title_word,Game,high
+190cd7d14b544a3665c32a3a033a1af1d599ff4f,Tragedy,,title_word,Game,high
+24a54f3d7bfbb61fba92f409fa09dc16a62024ba,Pisces,,title_word,Game,high
+f4b72cd76485e21b90ea82e833f3b50f889a081e,Sunflower,,title_word,Game,high
+934241e9617a3aa3e542fea3966856753580e427,White Tiger,,title_word,Game,high
+c69656a4db1ec747d5d34c9c478f312fdaf743f8,Beauty,,title_word,Game,high
+bd29b990833da790c5c54b157ac74257db028cfc,Glacier,,title_word,Game,high
+a2ae5c802365896a7f53767e9f62c76903a7b2b3,On Ice,,title_word,Game,high
+12506a444a7b82ee964324d5f90e939d760a4382,Pink,,title_word,Game,high
+b6a02bee466ffbde7af65a734e2a5a23e349d87b,Dying,,title_word,Game,high
+74710b84cd7e3bc8b1e186cda16e7507d9d32091,Fighter,,title_word,Game,high
+a704b10443e7cf19caaf1801dbb8206c73a1d9f2,Falcon,,title_word,Game,high
+e913302192a7717495d15be98c26731b33eb9570,Phantom,,title_word,Game,high
+a469f60cde4d25ba433fee310307d042b9663339,Wind,,title_word,Game,high
+600c53144fe808020ec1b3d1702d8bf496474dfa,Feint,,title_word,Game,high
+75650cc294cc88cf891276a2360de79b34dd1f90,Immortal,,title_word,Game,high
+e1b09d249c0af96cb5d1e1ee76dcba6d8e35a02b,Unbeaten,,title_word,Game,high
+fa2eda3e29c40396dd03a1b243a31c7f82f139e1,Stepping Stone,,title_word,Game,high
+f5083d9fd3f93f1fdf087ccfe553d73ae23be4b6,Flight,,title_word,Game,high
+a836261e70675366ff11c675ee56c5c2783f6b08,Plastic,,title_word,Game,high
+db686b3d8dbf2ab6f22cc7342ed2c0e3bd3ebbcb,Black,,title_word,Game,high
+5888817e1d6e0b49b259c6f0b7d6fdd2d4a5ad75,Fleet,,title_word,Game,high
+e6f0ab2541b5b809fdd499e575146b81113ce9ee,Prince,,title_word,Game,high
+6b0b07681d9760d585cb223051b3fe65ba68f596,Princess,,title_word,Game,high
+631e310cfa90cc125ae916c03d62e87c3a8d445a,Blue,,title_word,Game,high
+c567eabef079c53d97aec2be7bdc250d8c832f16,Veteran,,title_word,Game,high
+87392e6012cb7ae3ed8834f458df2005f4481043,To,,title_word,Game,high
+a791ab513ffd737be0797807157872768207b0b7,Heaven,,title_word,Game,high
+785fa6c2a26b3fffd02e6a5852108eddaccaa60d,Boy,,title_word,Game,high
+b8a4b07af8481b9a1b4e408fe831282927083ff7,Portable,,title_word,Game,high
+6c1ac7ae0af4fa019b5f1225091ada0b23268e94,Roar,,title_word,Game,high
+2953b6cd784b1ecfc9b50e44ad538da098dced8c,Kid,,title_word,Game,high
+5eb36749418e07cec71e5a3701d3f4ca2df18cae,Ghost,,title_word,Game,high
+b7b7a89be67727b7f7a317a4c1250ade277f8fd6,Northern,,title_word,Game,high
+87b66047f96e2491fd5479d651fcf64bc694ea27,Young Master,,title_word,Game,high
+b87d8d1d75a63ae03f72c7abb08f26a8c61cc70a,White,,title_word,Game,high
+71c7f36f465973d6a49f89824a5e31f2fb61bd72,Meister,,title_word,Game,high
+bfd2501efe4e9fc9330f1337c222b948d7bab3e7,Dancing,,title_word,Game,high
+423932f89fa221addf243d7089dfd0ed69919574,Macaroni,,title_word,Game,high
+42298befae283a6c2005dcab3d92a7914356f808,Machine,,title_word,Game,high
+7f373042a8723456f87691ffbb614055f9bcb3c4,Magician,,title_word,Game,high
+57fb0ff109316845c794980214bd1ed3c7f87235,Demon God,,title_word,Game,high
+0817e83e2a8c47a6c01cbb3a5147c3a7d17be28d,Master,,title_word,Game,high
+2a170b7791dfcc907ab14d8e3153a346e37bda2e,Magic Bullet,,title_word,Game,high
+af7c03a28f59638d2875bafcf6a652afccc3c12d,Clad in,,title_word,Game,high
+90f8ad67152e70beda0c8bbeec3c91e7c5701431,Maniac,,title_word,Game,high
+19ca84d704f240220ef68f3d736484426ed43e9c,Mandarin,,title_word,Game,high
+93479ec328ca0c0cb7035d051b002e118ccdb422,Miss,,title_word,Game,high
+36b5404ddf6a0860b1aeb4666c44863dee291b37,Mister,,title_word,Game,high
+601eae1229d02bcf33f442260e47b0668aedaa07,Mrs.,,title_word,Game,high
+a41cc6939cf91fbb4f278e734e5e24c0f4fe184b,Morning Star,,title_word,Game,high
+e15363cc6962379b4d9676373263879421a78fed,Moon,,title_word,Game,high
+4f8cc579c030f9c8efd7d99eedc0fbb544bbe377,Infinite,,title_word,Game,high
+e3106ccedd0791117c999606bd89428359ef270c,Merciless,,title_word,Game,high
+ee87728ece5efd9cebef2801039b49e253dcf92e,Invincible,,title_word,Game,high
+a7ab93efe24a9b72e71493908a62839079003fbb,Undefeated,,title_word,Game,high
+b1e42b58d5b66ee9f217b0d180eeca6384ee2dca,Goddess,,title_word,Game,high
+0ab6d559c1413a199f80bdbf0346a6e68455ba0d,Obliteration,,title_word,Game,high
+fde5e26cfe28d5df8fbf185b2fd6095dee59e647,Dark Violet,,title_word,Game,high
+95f3647d0c888d380ecb17cb2fc9d48b4993ed6a,Memory,,title_word,Game,high
+87ccca7b190c8eba944907262a27e6c075ee3d71,Child of,,title_word,Game,high
+00a9e6f16a5ed5856fbf1180c4d60c8afc0b90fe,Beast,,title_word,Game,high
+4d0f9743169235502b527dfb14f1ea492f8f8c4b,Monochrome,,title_word,Game,high
+c9bafe8a01d40ea7638d22fa3836bd29c8691d81,Ashes,,title_word,Game,high
+9a1bc639a475e135c74300244af35993fd5e533d,Wild Beast,,title_word,Game,high
+cabc5500c7d20d20aa38ce3b3c197bdde82f4fbd,Yggdrasil,,title_word,Game,high
+3749367ca042f72f3260fcdac4193b2d572173d8,Lily,,title_word,Game,high
+8afa9d945d0fd9dada6f60f9b54170f7162ca1de,Dusk,,title_word,Game,high
+38831bded28fa5053497224c10d51c51cd5c5e57,Yokai,,title_word,Game,high
+9780482d2fcc93ad866ebe354ef1ef5f4c02784b,Fairy,,title_word,Game,high
+22525a7d2462e7179ff0d60b21f0c483bbe0a5d8,Mercenary,,title_word,Game,high
+070ab4df88ac956e0fb7cf2a9916d83187c0cea7,Calling,,title_word,Game,high
+c8f6502ceb8de5edd5c502b57cd2f24b8782ec14,Underworld,,title_word,Game,high
+6df85a699cdd6f13eb3c85d0b28f6bb89ae15c92,From,,title_word,Game,high
+3d8eccae22375554d620460b4dd7c4ccd8b0a03f,Four Stars,,title_word,Game,high
+01b450425b32368757c0e0e3328a912c176f4e6e,Lion,,title_word,Game,high
+51b1ab8b843bdfe6838230ada789c85ffe5cdafe,Lightning,,title_word,Game,high
+23de8d72bc5d423ba04b635c336ae2072fd981d2,Lucky,,title_word,Game,high
+0b5f582f3b6dccdeaa1dc2fc979a982a6ec03032,Luck,,title_word,Game,high
+0d00638d96318256dd3a8cb11b28fa68471a4cae,Linear Motor,,title_word,Game,high
+558f1be4280bec66294c1af132ab98c52c64f5ee,Libra,,title_word,Game,high
+fe82906620a84fb2e3c0fb83bbbecf8daa730e3e,Shooting Star,,title_word,Game,high
+5e0498e1157dddc2fae5003fbec51d2cb3719a3c,Bizarre,,title_word,Game,high
+fc88ae4f4335bd3017284ef827869b0a5e060c4a,Hound,,title_word,Game,high
+81f64c9504c8e4056eaca196d524a4d84c650fd4,Brigade,,title_word,Game,high
+cff7c0f8ffc0a41e7875077aa2108c415766c845,Gentian,,title_word,Game,high
+0720c6c24c03753c836424c5746aa36b23c5ee0c,Lapis,,title_word,Game,high
+3e88e887410c71b242f5684c3d183b3c43b01666,Leo,,title_word,Game,high
+ad729146ba99ac288ef5666ccfd080749a74c928,Legend,,title_word,Game,high
+1242759b9846495f3fcc9708bc59947c06709d72,Train,,title_word,Game,high
+15179d1fff193d3aaca7bc516048e098902c6b1f,Lady,,title_word,Game,high
+7e233bffcd917e6f1d89240e2a5ed0a0a4b63abc,Retro,,title_word,Game,high
+ced19368859f6563233e837ece1ef60ea24dcc58,Lotus,,title_word,Game,high
+70b153c1a1090e75b451341c94e80c43af68f01f,Londo Bell,,title_word,Game,high
+ae8a2dc77aeedeaaeb94f4732d6809efdc5f693b,World,,title_word,Game,high
+55e87bc5b010f1776f20c2e499e7a736f849a9ae,Young Grass,,title_word,Game,high
+e7023055b8768508baea955d3bc582fe0401b5cd,Planet,,title_word,Game,high
+86f7f9211105b1ec516c2c13c59d9bcce480d385,Eurasian Front (Great Canyon,,mission_title,UC0079,medium
+b37fecac59d71eb2339df2b5333c01c293124a56,Ramba Ral's Attack,,mission_title,UC0079,high
+0aeefc798a2e18c4096043f9c500d767448c7545,The Battle of Odessa,,mission_title,UC0079,high
+eed776e23da39cd8bbe963498b4c4f28d9270b52,0079 08th MS Team (Federation),,mission_title,UC0079,medium
+dc5cce85f3d3fc1ef4fe9bf9cb1dd935bb11fce4,Tragedy in Jaburo,,mission_title,UC0079,high
+892bc68300de86f2f0c9d7c7229f0c4c8e5d99ef,Lurking in the Deep,,mission_title,UC0079,medium
+ae1a6f3dadd158d6f9c64750fdfa30f3ec45253f,The Glory of Solomon,,mission_title,UC0079,high
+2a2c1db9f23b0d294f790a6eab5d23759c252a4f,Lalah's Dilemma,,mission_title,UC0079,high
+51bd3b984b3a518565803b92a794b420acf4866d,0079 War in the Pocket (Federation),,mission_title,UC0079,medium
+ffef47b8164ad5408ceb21fff234e30f41a9f964,Space Fortress: A Baoa Qu,,mission_title,UC0079,high
+8c2eac22473e7d78f129d547fdeb84e3f6b44e4b,European Front (Forest,,mission_title,UC0079,medium
+ed36f9a94be6c7104dcd1e16fbae6dfc2e98e508,The Blue Giant,,mission_title,UC0079,medium
+885e5bc5d8f5d879d38092083a83793493460241,Defense of Odessa,,mission_title,UC0079,medium
+63a1b3e654748197b41985742972e73cf1fab9f4,0079 08th MS Team (Zeon),,mission_title,UC0079,medium
+e9cb0779a36a3e306b14f1e6132512b5588e4ad3,Operation Jaburo,,mission_title,UC0079,medium
+0f1ed0ca828b893e21149154478ed4c7f086e2e8,Those Who Walk the Seabed,,mission_title,UC0079,medium
+e4195f88409299eaff8880583fc566b9173253a5,Retreat from Solomon,,mission_title,UC0079,medium
+5470b28dc61ad47332233deed728739ce68a0732,The Newtype Threat,,mission_title,UC0079,medium
+219418016e54b6e089efb056caee362aca5fa02e,0079 War in the Pocket (Zeon),,mission_title,UC0079,medium
+a1c40c27dc07fb43156bf1ca019673cf0dbdbb39,Defense of A Baoa Qu,,mission_title,UC0079,medium
+4d73f58b8e70acc5e60eb8bb47f9213330b5b9e6,The Stolen Gundam,,mission_title,UC0083,medium
+d6ab72ba01c5e8da5ec9ba91a63812d3d7c13866,Endless Pursuit,,mission_title,UC0083,high
+f63c028c7782fc59262ea5b61b6e324eb9cb17a6,Battle in the Burning Sands,,mission_title,UC0083,medium
+644a40f5e01c017253a3b0095e93301cf7dc5c81,Space of Intrigue,,mission_title,UC0083,medium
+94318b07a6a21a9c0d285c26ee9acaf4c63615f6,The Nightmare of Solomon,,mission_title,UC0083,high
+f48a9aac5b0fab850e9c1a58c54758e8d0ec7482,The Storm Rushes Past,,mission_title,UC0083,medium
+421bcae14ffab498769b0579c6bfe23ed91218d6,Raid on Torrington,,mission_title,UC0083,medium
+46b9cb32d8efb74a9a10cfd7c696f3c5cbf78328,The Afterglow of Zeon,,mission_title,UC0083,high
+b1b50d6bccc8a17ec58686c5c5eb527a49c24871,A True Warrior,,mission_title,UC0083,medium
+0b1000c704fde237483a6008b80bc114ce7f632a,Dragonfly in Space,,mission_title,UC0083,medium
+5310a1082d848b9935be8cf43c9253df36ef7da3,Fleet Review Assault,,mission_title,UC0083,medium
+23e1bbad6dba57ac868dbf293521060e2f6de38c,The Black Gundam,,mission_title,UC0087,high
+7ac7cd1556c7ce712febc45e73a0c6accad10731,Entering the Atmosphere,,mission_title,UC0087,high
+2b6f3f4ba964c3189c542da07fb87cd5c41c4cbf,Through the Haze of Darkness,,mission_title,UC0087,high
+a10fd2cd4f71feef2df44bbb0afc7740eff1d2a8,Jerid's Desperate Attack,,mission_title,UC0087,high
+9a4bb54f98c7f1ff35258df737f062ba0263b490,The Messenger from Axis,,mission_title,UC0087,high
+f66786f69f405d168e1002cd1d2b9e9360c4d617,Storm over Kilimanjaro,,mission_title,UC0087,high
+98d416e184a5ceb9a6eb988e33d968073d8f9db8,Riders in the Skies,,mission_title,UC0087,high
+f40fcfb2d02009897ab98808cb00e0a24d575078,Father and Son,,mission_title,UC0087,high
+d6b54be87ce940b1f27819320a8ba679b980066a,Cinderella Four,,mission_title,UC0087,high
+e56cfe1b0e5bf100f95b0fee0244915564e71c30,Moon Attack,,mission_title,UC0087,high
+e4cdaebb08f5a78a23a5bf75312cfe0d3ccdd911,Unidentified Mobile Suits,,mission_title,UC0087,high
+05d82049fae18e7b8d533cda0b48fad1a6ce1fe6,The Day of Dakar,,mission_title,UC0087,high
+c5cb0e52830f38a4a292ebfd60138ff6b29cf073,Jamitov's Assassination,,mission_title,UC0087,medium
+9066ace8ac69749eb997051b013cca3e9d9b7f94,Casualties of War,,mission_title,UC0087,high
+25cb662667938e92e80461cb6eb5a7cfd5c1b9c4,Activate! Double Zeta,,mission_title,UC0088,high
+5575c39274a592ba534613e44c6b5c9abe7ddf79,Stop the Earth Descent,,mission_title,UC0088,medium
+afe841c924e9d521ef8ff8386b7c97befd4b0277,Earth Ablaze,,mission_title,UC0088,high
+6bf1c56b8be0dbe7301ce7b941697a522edf9dae,The Sky is Falling,,mission_title,UC0088,high
+8b1e40a9994bfd8605b295794e1e6c28323e3083,"Warrior, Once More...",,mission_title,UC0088,high
+6ba48bbcc99c9a851cca15cdb836367fb01e5814,A Descent into the Maelstrom,,mission_title,UC0088,high
+9e0af3d9b7ac8a396d46756065346604aca8341a,Invasion of Earth,,mission_title,UC0088,medium
+dc55cb78d46b248d2d5ccd26e1d5d4d319a5ffbb,Defense of Dakar,,mission_title,UC0088,medium
+4545acbacc3ba49d2d97ecf12a9ba029d4aca193,Tigerbaum & Core 3,,mission_title,UC0088,medium
+24996439c67a1e1fcf9e1255b24d5a5412f8ae09,Pursuit of Neo Zeon,,mission_title,UC0093,medium
+3863487165662d4239e08c2669b0b119e3d242b6,Defense of Luna II,,mission_title,UC0093,medium
+75f72446a74e29bbc9e0e11de9d0ff3b86b66352,Rainbow in Space,,mission_title,UC0093,medium
+f2ffff46c79140f1b531dbc551f6cbc127f2b86f,Operation Earth Freeze,,mission_title,UC0093,medium
+b06c34d655f0847d4131c5aac58ab0b1b105a5d2,Diversion,,mission_title,UC0093,medium
+db4446776ef489b92cc8d97bf6834d2370c865d8,Seizing Luna II,,mission_title,UC0093,medium
+f344f1282a89ef930128700c8ca16375c40e4031,With Cursed Memories,,mission_title,UC0093,medium
+86218659679b025707b600d81eb053c0bedc85d1,F91 Activated,,mission_title,UC0123,medium
+6d2a5d720e5ba9dd65a2ca4ff4b0f510b294536d,Reunion on the Battlefield,,mission_title,UC0123,medium
+23674059e364f1ab4c0de01e201b0f8378c382c1,Rafflesia Project,,mission_title,UC0123,medium
+ecd59dbd8e0ec59e4d2c8ad4d6df2d65493d9d6c,Raid on Frontier IV,,mission_title,UC0123,medium
+4684899c30e6ce3e24d3f94371619c0c4b70d484,Seizing Frontier I,,mission_title,UC0123,medium
+d5404c878a748862ed8d87fe91fe080cdf7b3e40,False Peace (Kira),,mission_title,CE71,medium
+4543330bc70ea67b5791ad5cdc0db67251b9f99c,Silent Run (Kira),,mission_title,CE71,medium
+bc7461ece5af76b556c6e33add1094c5ca80f5b5,Beyond the Clouds of Sand (Kira),,mission_title,CE71,medium
+a1712b6dede2481f73d542425e5babf2e4bd2bf3,Flashing Blades (Kira),,mission_title,CE71,medium
+50928999e4c280bf4495c3553f5410b012a85ef6,Decisive Fire (Kira),,mission_title,CE71,medium
+67735b1829e07f21fe8eccbac56e211c12655c51,To a Future that Never Ends (Kira),,mission_title,CE71,medium
+eda8c7cb548daaad12267079ec1cc4f2f9edb6f9,Silent Run (Athrun),,mission_title,CE71,medium
+6d2a82f71aca8c75a2b6acfb3ea441d6f124bdac,Stars Falling in Space (Athrun),,mission_title,CE71,medium
+71369775424910aa013f34b62d9502bf49fca0f2,Decisive Fire (Athrun),,mission_title,CE71,medium
+a2c1548e07ab5a1ba2629706a008340a56059e8d,What Stands in the Way (Athrun),,mission_title,CE71,medium
+962f9f1ee744b2a961fde6b3617ae55398094040,To a Future that Never Ends (Mu),,mission_title,CE71,medium
+664365fc546d97327b0e397756271b22dd6e36ff,To a Future that Never Ends (Le Creuset),,mission_title,CE71,medium
+de94599200e2cfbb2ef81a8f69acfcf5b72183a8,False Peace (Kira) EX,,mission_title,CE71,medium
+968e956fa0b1ee46f456c098c25a68dc0ddff8be,Silent Run (Kira) EX,,mission_title,CE71,medium
+980137d757fb5ebd545ae5bcf8a6d03b087cf22a,Beyond the Clouds of Sand (Kira) EX,,mission_title,CE71,medium
+6e9fc41bb3eca836e666209a73246ff304d0225f,Flashing Blades (Kira) EX,,mission_title,CE71,medium
+d5ded8d363663682a08e206f3bcea717aec74d84,Decisive Fire (Kira) EX,,mission_title,CE71,medium
+7c55bb7a46b8b46368c65df1515dd429ffbcc4ce,To a Future that Never Ends (Kira) EX,,mission_title,CE71,medium
+07f22156db873f85bbb9c1c81c9974f510a3e35d,Silent Run (Athrun) EX,,mission_title,CE71,medium
+207f38627e2651758507524bf6d4438813c09ee7,Stars Falling in Space (Athrun) EX,,mission_title,CE71,medium
+ceb7632ed8aa2a3df2020df0da9574069ca44868,Decisive Fire (Athrun) EX,,mission_title,CE71,medium
+d80c34f31f01d54b19da48f569642f284374bc92,What Stands in the Way (Athrun) EX,,mission_title,CE71,medium
+5d05d1a89957c4a2a6eb41e97554d213649ff5f9,To a Future that Never Ends (Mu) EX,,mission_title,CE71,medium
+0a00bdc0f27f808be9c0108bbe2d2c1c29b06ae0,To a Future that Never Ends (Le Creuset) EX,,mission_title,CE71,medium
+ace89c2eeb2ec1e0c6742a9d357b2660357e40a2,Celestial Being (Setsuna),,mission_title,AD2307,medium
+0e257150d1d0f79e24fb1e00908779a6a24dbecc,Gundam Meisters (Setsuna),,mission_title,AD2307,medium
+f517f582f592eef3bc25660d014988a38e31ea6c,Seven Swords (Setsuna),,mission_title,AD2307,medium
+278a3019baa3077ec8348b1b8d6340b3c122b241,Broken Wings (Setsuna),,mission_title,AD2307,medium
+dcd6d705381663a67ea3036b0a2b4ce6707321bd,Endless Poem (Setsuna),,mission_title,AD2307,medium
+35dbc7f4b3972582a679a584ddc93835096d714d,Broken Wings (Lockon),,mission_title,AD2307,medium
+ed60b7cd6e3ee56d6cd8b1eca435678e2e56f736,Stop the World (Lockon),,mission_title,AD2307,medium
+d4485c93d34c65a5cad37187a55ca26b8adc5786,Operation Gundam Capture (Tieria),,mission_title,AD2307,medium
+6d054f1d398863ec639d4bedad8b220420abd255,Endless Poem (Tieria),,mission_title,AD2307,medium
+03bdb0bd96966a9ef86663468a1e4cd79df21a59,Operation Gundam Capture (Allelujah),,mission_title,AD2307,medium
+6870de515cd44f1d46cddeca224b1bf0be60fa72,Endless Poem (Allelujah),,mission_title,AD2307,medium
+63cc18b5c2d7b799ae8aba087cb97c3e9b1f34c3,Operation Gundam Capture (Peries),,mission_title,AD2307,medium
+74ee877ef4bcbbc256a3f2f301580e3ab5b38e07,Broken Wings (Graham),,mission_title,AD2307,medium
+e31071c452222f9a67b12cce81e36664872afe85,Stop the World (Saachez),,mission_title,AD2307,medium
+3460f8de36ab74eef0083a90212d7f5f5b78cb27,Celestial Being (Setsuna) EX,,mission_title,AD2307,medium
+91fa2c1c49aff772197726ff071cdaa0caaff390,Gundam Meisters (Setsuna) EX,,mission_title,AD2307,medium
+728b16255341b991db63d1806b46f77328ab0c51,Seven Swords (Setsuna) EX,,mission_title,AD2307,medium
+5791d033f446206b4ef9ceb9a9d1f59721ec6065,Broken Wings (Setsuna) EX,,mission_title,AD2307,medium
+41a92ea751965849c655c31135efd7f63abc7c35,Endless Poem (Setsuna) EX,,mission_title,AD2307,medium
+034916350a1b8aecd5fc225dc76e13ceef092316,Broken Wings (Lockon) EX,,mission_title,AD2307,medium
+a0e9772b861920923af6fc35ee3651e51568ae3e,Stop the World (Lockon) EX,,mission_title,AD2307,medium
+e00271be253ab3079437ad561190975e63d0bb95,Operation Gundam Capture (Tieria) EX,,mission_title,AD2307,medium
+2e5c3912127620c4e30d328f7c9a300157024786,Endless Poem (Tieria) EX,,mission_title,AD2307,medium
+dcd484d66971eece021d17cc8b9bd5344330eceb,Operation Gundam Capture (Allelujah) EX,,mission_title,AD2307,medium
+67031506d09ac983416f251a8b56c4b0153e6f04,Endless Poem (Allelujah) EX,,mission_title,AD2307,medium
+41deb2674af4d1cca124a9ab0e111b98102be1d4,Operation Gundam Capture (Peries) EX,,mission_title,AD2307,medium
+2d5d2cd0e4b0a0c7f1e5bc1812b3e9f7cd0c78f9,Broken Wings (Graham) EX,,mission_title,AD2307,medium
+926992ecb07a36641191a4ffb0faf5d0379340b7,Stop the World (Saachez) EX,,mission_title,AD2307,medium
+68165dbdf58b894ce77e0e9acfa6d6a9e9b0aa82,vs Hildolfr,,mission_title,Other,medium
+01b74ad912d0cc5e3fab73a2c98de402f5a1ad53,vs Zeygock,,mission_title,Other,medium
+d566954b062511dbdad8944af6440977ba036d7b,vs Big-Rang,,mission_title,Other,medium
+1aee2853e7843c88344fe248731ddf8c374ec14c,vs V2 Gundam,,mission_title,Other,medium
+4a320f0ceef1422e9de4d320572e4923005ad8d8,vs Gottratan,,mission_title,Other,medium
+f9595a0194f96c5c7f43b4eef35a4193704b3e04,Famitsu,,mission_title,Other,medium
+12080591fb2c1b1d0621a5fb6403dd5b2a436b5a,The Giant Bird and the Pegasus,,mission_title,Other,medium
+cdfbc4fda39218e5dd8c89c5218eedd5a1cf73ad,The Lightless Seabed,,mission_title,Other,medium
+23347c32bf9e8694b6912fa06925a0c482c59a1c,Star Fleet,,mission_title,Other,medium
+698c9879bab644c8f53abb0cf5b9500a45af5212,Lunar Fleet,,mission_title,Other,medium
+5f809d2cec63503c7bfe0ab5390d442da4566198,March Across the Sky,,mission_title,Other,medium
+45a2d7fb0a3127259a2e41ad4952d500d13d6300,Death Match on the Asteroid,,mission_title,Other,medium
+6b92f2d5277598a55e30186f954eb94e809312a1,The Sea Dyed Red,,mission_title,Other,high
+a5949aa8aa9a60a3db88d47b5e41f2363c77e88a,Space at Dawn,,mission_title,Other,medium
+728484456877e7cef6789992a9464feed8c87ac4,Asteroid Attack,,mission_title,Other,medium
+f834c1e0e07b5869dd629ba843869a82129f3b38,The Ghost of Solomon,,mission_title,Other,medium
+a5f8e009b401a8c9df38900bf441d0c5e17a682e,Terror! Big Zam Activated!,,mission_title,Other,medium
+b8506d0f17cdbae44fce6ce7c18b8252569ca557,Project Apsalus,,mission_title,Other,medium
+505aeb1767836c05ef6c3921e8f2286d6fa9a170,Complete! Perfect Zeong,,mission_title,Other,medium
+6783257be27c774f87f58d0625bab30a9cde2f90,Apocalypse,,mission_title,Other,medium
+099df0ed52d6842c74c3f714af637806e24daf1d,Dendrobium,,mission_title,Other,medium
+3c31473d995bb5e1b248d50cb14e0f3036101951,The Spirit of Zeon,,mission_title,Other,medium
+ae53ae74dcd4478917c478fba2e0810849d4960d,Project Zeta,,mission_title,Other,medium
+eab9c32c995075722174eaa8f41b4c479724efb1,Assassin from Jupiter,,mission_title,Other,medium
+d4cca6bfbf09639acb6ce3f7e68e7002fff633ab,The Jet-Black Giant,,mission_title,Other,medium
+26cff7d31df5777fc34de09de4630c3e0cd34007,The Violet Giant,,mission_title,Other,medium
+b9e9257b60a23f3712739d191cff2fb012d54250,Gundam Team,,mission_title,Other,medium
+f18712b2b91d677cd10c5634ef8185119a19f93f,The Three Goddesses of Axis,,mission_title,Other,medium
+834788d15df2bf568872994d5ce1b2cdb4d32d7d,Symbol of Neo Zeon,,mission_title,Other,medium
+58c7e50749b5d29f1a531343874c4fec61ba5b9c,Nightmare on the Moon,,mission_title,Other,medium
+406252e07592890d080142a30b1dbe49833ba60c,ALICE Evolves,,mission_title,Other,medium
+0f477827eb0c58d8af011f434ae7197049f35144,A Fated Pair,,mission_title,Other,medium
+693e4d5f50dce6c5e6a26d3b8535639f65a7a845,Guardian of the Sanctuary,,mission_title,Other,medium
+491ba70a4f66f195394fcf3a55c5f7facff11c3c,Beyond the Nu,,mission_title,Other,medium
+882e7fdfd8eb1b32eda99b731b6f65caf000cfe7,Heir to the Nu,,mission_title,Other,medium
+ff54f54fb5ad89f9aea372ad74f39a45bfbb1ea5,Odyssey,,mission_title,Other,medium
+28041182acda84079c7856b65dd8cbe81e36f160,Signpost to the Next Era,,mission_title,Other,medium
+604259ea30328d2796c9cab5fca201568dd19869,The Specter That Haunts Space,,mission_title,Other,medium
+c373e08aeb190d031cb5bbddbe44454f011c1c62,Symbol of Freedom,,mission_title,Other,medium
+18e9fb7ec6f28e68e87d9fe08f5baadf777d3cf3,The Best Partner,,mission_title,Other,medium
+a06065a0b2ff92086f9c5b53ec313b7bb516f44e,Dissonance,,mission_title,Other,medium
+3a9cbd3274c9fb3cccfd86af93580ceb1cd63bb6,Perfect Harmony,,mission_title,Other,medium
+5ee7a26e001209df8b6799b19bf09500cdf13d56,Trinity,,mission_title,Other,high
+0bad5c569cccbc7428618befec38bba85cb4ad92,The Sniper and the Swordsman,,mission_title,Other,medium
+4aaf474672ee45e1a5f4e4d9376620c71f78f06d,War Incarnate,,mission_title,Other,medium
+ab15305a3e57bdb421e426d28d49330371db81ea,Distortion of the World,,mission_title,Other,medium
+18d97265b7e85d55f1cf699bb0f8a17a478a5d3a,Big-Zam's Last Stand,,mission_title,,high
+aef448da570ff26667a3c3f05aff99c10473408b,The Funeral Bell Tolls Twice,,mission_title,,high
+4c86cb15df031abc16e19d1150b68442ed266975,Haman's Black Shadow,,mission_title,,high
+008bf87f4c46d286124ff0be945f0c40309a1884,Tigerbaum's Dream,,mission_title,,high
+bfd4ac478c34f254162de54bafbd01c1d5903222,War in the Pocket,,mission_title,,high
+552901f280583ace40ed1fb4dff07169318dec18,The Shuddering Mountain,,mission_title,,high
+189aaf5bebd07715cb7bb8d314fb3d4b4f192ee6,Shining in the Storm,,mission_title,,high
+9e7b12a020e8f69d77a6ff75ee179a0158a28a6d,False Peace,,mission_title,,high
+3169e8037e00dd5118d33485938aea76fb2755a1,Silent Run,,mission_title,,high
+423e42f19fda37ae301b73902c698b81a60f849c,Stars Falling in Space,,mission_title,,high
+ee57397033a25d1aa61e0c8ebbbca999b5efe035,In the Name of Justice,,mission_title,,high
+0366e635af6f2592c53572ebbc43eb5f25c92f20,Beyond the Clouds of Sand,,mission_title,,high
+f2449bae5b88e7a41d06288c7c9b05cb1683537c,Flashing Blades,,mission_title,,high
+f1711fafc066e23e29de4b32ac945b5d87ee8938,Decisive Fire,,mission_title,,high
+74ceef63de65b0b51b32b605898b5466759e395f,What Stands in the Way,,mission_title,,high
+85c6a5a6f511172ef95e971a49bc6575814718e0,The Final Light,,mission_title,,high
+f93d1f924d719bbfb4aacd9c9da25b240fa8b8a5,To a Future that Never Ends,,mission_title,,high
+88314d6a2ff579e75dfe7332b8fcdc13b140f8b8,To a New World,,mission_title,,high
+7cf50d9539a3f882074375537101a3438b2914c5,Seven Swords,,mission_title,,high
+2d1e72dd1c2b6db1a9f7910d75dacb6514e47cb2,Operation Gundam Capture,,mission_title,,high
+d82ae8f863814ddf8a18d0b25beb58c976205863,Broken Wings,,mission_title,,high
+2b94911cdb984e1dba096c87653842460e9cba4c,Stop the World,,mission_title,,high
+c3bd917400a67a108712c43d966d7fc33f1dcdf6,Endless Poem,,mission_title,,high
+7b7216087eea8c7d2e17209668cedc1e99d59c09,Setsuna,,mission_title,,high
+53332d4cb771b6da287960107c0ccd45274e9120,Wings of Light,,mission_title,,high
+a8817a525afb25c2f7a66f45f832a0f303bd07d1,The Canyon Where It Began,,mission_title,,medium
+8ccf773896bb6dee8ac2c96a9937a69172618f2e,Recon Unit Sweep,,mission_title,,medium
+14b58a3ba126667d8fdaf3f17bd0cfdd11f88b6a,Operation Rubicon,,mission_title,,medium
+4c0dceb43ab1c5d39381af575f03ca8ef362f155,"Judau, Launch!",,mission_title,,medium
+21f0c0e9d23492a762dbe68058342fa9179735ec,Homecoming,,mission_title,,medium
+3f874ee31024ccf6c51ddd3a0a7b1ffd7dd82577,Blade of Malice,,mission_title,,medium
+278bb81cb782ec3360ca1a1573733686165ef200,Night in Dakar,,mission_title,,medium
+0f9e66fb91250dd8c8999d01c7e492b0ded0291f,Strong Will,,mission_title,,medium
+ba837fa3e6431666b728778d08b013cbf34030f5,Pursuit of Neo Zeon,,mission_title,,medium
+0ac6fdbc4070a413dedc5e35678f65168e4e4d2f,Defense of Luna II,,mission_title,,medium
+176fc6afb87ddb438623a9d742282455beb784f6,Seizing Luna II,,mission_title,,medium
+93fe6529b4d0b885406e379ef3271c0d3885f582,"F91, Launch!",,mission_title,,medium
+21661e41974503cf4c9ae10ac5352fcaf58e0ac7,The Flower That Lures to Death,,mission_title,,medium
+ba3466b53b9028aba8923aceebc5538a92fc567c,A New Threat,,mission_title,,medium
+df81b6cbfcfdc4c5d2144af76ecc6417596efa35,The Path to Walk,,mission_title,,medium
+ce2373ccacfaa448d3cb9709e19b0834bc96783b,Wavering Heart,,mission_title,,medium
+3022a7700d29739a8a1f26aa1e0951718208c2b1,Space of Hatred,,mission_title,,medium
+1a33f9c1e71a714fa417cb63e57ca485a6fcdada,Chains of Despair,,mission_title,,medium
+126bbb9f0067722e9089967863fa8e12de19f118,Power Exposed,,mission_title,,medium
+af25320efb91bb0d5922f1f4d028876dd4aa6574,Those Who Resonate,,mission_title,,medium
+0b4332cac71131001240549e205891d98aad0ce2,Two Hearts,,mission_title,,medium
+b3fcf4ea5d70fbc8f93108ab9c13cba7349b11d6,"I Want to Hold You, Gundam",,mission_title,,medium
+8db5e52964c02dd64030e06e549ceb98871fc1e4,A Howl Dyed by the Setting Sun,,mission_title,,medium
+c51c9e2b72ad3c1e4a263583147962cf3f6f93df,I Saw an Ocean over Jaburo,,mission_title,,medium
+43b5de052e3833cc09dd7b6a9107f2d88bf9c8a2,Souls Return to the Thunder,,mission_title,,medium
+44cfb16b35f5a8689869ee3e0ddca0ddc4c12705,The Pezun Rebellion,,mission_title,,medium
+7200d576ae0c81dbf592b2704bc875620f64be6e,Battle for Ayers City,,mission_title,,medium
+a4ee756f1646673824cdb9d0d6edeea532fe94fa,A Showdown Called by Hate,,mission_title,,medium
+c2cddcb27b9ce99231f6dad751d411e3144b85ef,Smash the Famitsu Fortress,,mission_title,,medium
+bc25f382ec72df0297e377906974945470250495,Meisters,,mission_title,,medium

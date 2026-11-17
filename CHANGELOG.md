@@ -1,0 +1,44 @@
+# Changelog
+
+All builds so far are internal test builds for PPSSPP (they use the decrypted EBOOT). ISO MD5s are of the builds made
+from the maintainer's retail copy; yours will match when built from the same retail ISO.
+
+## v0.5.1 (2026-11-16) - ISO MD5 `497ef18ccebcbf3a445190bde209775f`
+- Fixed a v0.5 regression: briefings with quotation marks showed doubled quotes (`"" ... ""`). Quoted-cell escaping is
+  now used only for `event.csv`, the one file read by the CSV reader that unescapes; every other CSV is written raw, as in v0.4.
+- Repository: first public import (tools, English text keyed by record id + hash, EBOOT patch runs, image specs,
+  three-level docs, scrub check). See [README](README.md) for what the repo build reproduces.
+
+## v0.5 (2026-11-16) - ISO MD5 `097b8cbbbbb5db8590a2d1bc25628e1b`
+- Fixed: first-sortie prologue hang. The prologue/epilogue loader looks up `event.csv` columns by their Japanese names;
+  those key strings in the EBOOT are now kept Japanese.
+- Prologue/epilogue crawls translated (`event.csv`, the only text file stored only in `gundam.dat`).
+- Quotation marks in CSV text now show in game (cells written quoted with `""` escapes; see v0.5.1).
+- Results: SCORE / FUNDS EARNED; pause headers "Victory Terms" / "Defeat Terms"; wider word spaces (tuning list
+  included); VS setup labels all one size; Shop Skills "Limit" header; Shop Titles tabs "Group 1/2/3", "Other".
+- Titles: "I Want to Hold You, Gundam", "The Lightless Seabed"; "Flay Allster" spelling; 31 glossary names added.
+
+## v0.4 (2026-11-16) - ISO MD5 `0e69079dee402702d3979e7d3a6bb23c`
+- Fixed: HOW TO topic list empty, and the crash at battle start. The game looks up CSV sections/columns by name strings
+  stored in the EBOOT; the 68 key strings that had been translated are now kept Japanese (this also covers the
+  mission locate/generator columns and the aptitude-test tables).
+- Translated 289 missed mission titles and pilot names (mission and pilot record tables in the EBOOT).
+- HOW TO categories in English; OPTION, VS and SHOP menus redrawn at one size; "Faction"; VS lock/damage rule names;
+  "MS deployed" popup fits in 2 lines; name-entry prompts shortened; skill-name keys matched.
+
+## v0.3 (2026-11-16) - quiz bullet, Gender label, HOW TO part 1
+- Quiz header "◆Question N" restored (translation override); Pilot Edit "Gender" label moved left (no overlap).
+- HOW TO pages: first 45 of 95 pages in English.
+
+## v0.2 (2026-11-16) - refits, anime titles, own images
+- 252 text + 58 EBOOT dialog refits to measured widths (overflows 910 -> 19); wrap.py span bug fixed.
+- 35 mission titles now the official English episode titles (anime audit); glossary rebuilt.
+- All images the earlier v1.1 fan patch had translated redrawn in our own style: 172 title cards, 20 UI atlases
+  (pause, shop, VS setup, my room, squad, tune); Pilot Edit labels un-squeezed (LAYO widths); pause/VS label order fixed.
+- Fixed: the EBOOT build wrote "?" over one binary record (eb:3bac94) in v0.1; "t" spacing; default name.
+
+## v0.1 (2026-11-16) - first full English build
+- All CSV/script text (10,159 strings) and EBOOT strings (2,128) translated; names per official anime English.
+- Proportional font (VWF) with real per-glyph widths; full-width Latin drawn as ASCII; comma alias.
+- 136 untranslated UI images redrawn (Pilot Edit, Yes/No, stats, restriction stamps, results, title cards, mission
+  banners, cut-ins). Default pilot name "New Pilot".
