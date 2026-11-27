@@ -9,6 +9,7 @@ Tags: [dis] read in disassembly, [emu] executed in Unicorn, [byte] verified on b
 | retail ISO | MD5 `7406e7f7b8ad4136583431bd94da759b`, 854,491,136 B |
 | decrypted EBOOT (PPSSPP dump) | SHA-1 `9a3421424c3b020b2284ffd22a165a30dd066417` |
 | retail `fileset.dat` / `gundam.idx` / `gundam.md5` | MD5 `3d71b730...` / `3d4071f4...` / `ef7d9e51...` (no-change rebuild reproduces all three) |
+| v0.6.3 EBOOT_en.BIN | SHA-1 `8b6e4167f1a297ea190b1559791e5c7d6d0634b9`, MD5 `8f2ca6bef9915f91408a62a5d42f65f3`, 5,153,568 B |
 | v0.6.2 EBOOT_en.BIN | SHA-1 `6874e6d7dff79ef6ba0add789c1bb819f74edc78`, MD5 `08bad63ddf800ae0a2c05daee0a9c0b2`, 5,153,568 B |
 | patched font `data/extra/font_data_j14x14.fnt` | SHA-1 `ac263cecefaf46302a382e33e7aac2f3f7d3a8f1` (341,824 B, same size as retail) |
 | v0.6.2 ISO / CHD | ISO MD5 `8f5326d596d57389f9dbc778ec25ea01`, CHD MD5 `a724dc5dfe14737a197bb994c06b5304` (repo build reproduces the ISO) |

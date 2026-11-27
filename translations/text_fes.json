@@ -1144,15 +1144,15 @@
 "h": "46c4c3e132de6d8d189cf8903aadce77a6081395"
 },
 "fes:data/script/ma_0050.fes:1387": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE} {B=W}{C=334572}($50){CE}{BE}\nis withdrawing! Cover its retreat!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} {B=W}{C=334572}($50){CE}{BE} is\nwithdrawing! Cover its retreat!",
 "h": "2cff0d07c77ba97eb88c0bc4649518a505a83b04"
 },
 "fes:data/script/ma_0050.fes:1629": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\n{B=W}{C=334572}($50){CE}{BE} shot down!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE}\n{B=W}{C=334572}($50){CE}{BE} shot down!",
 "h": "afaf843d111f7ce30d74409cd5e1349578119296"
 },
 "fes:data/script/ma_0050.fes:1741": {
-"en": "{B=W}{C=C83C3C}Hizack (Titans Type){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Hizack (Titans){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE} shot down!",
 "h": "9d93713b445f08912898eaecc71c2919e70e6166"
 },
 "fes:data/script/ma_0050.fes:1850": {
@@ -1164,11 +1164,11 @@
 "h": "a7865080d0e24476a98b736053849255c5d66eea"
 },
 "fes:data/script/ma_0050.fes:2043": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (Kacricon){CE}{BE} and\n{B=W}{C=C83C3C}Hizack (Titans Type){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE}\nhave appeared!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (Kacricon){CE}{BE} and\n{B=W}{C=C83C3C}Hizack (Titans){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE} have appeared!",
 "h": "0704cc67c9d0a54c8746afbb5fd2d3a2ae959c12"
 },
 "fes:data/script/ma_0050.fes:2209": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\n{B=W}{C=334572}($50){CE}{BE} has retreated!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} {B=W}{C=334572}($50){CE}{BE}\nhas retreated!",
 "h": "86ed54c1fecf2e147641b215a7544efa303f38f1"
 },
 "fes:data/script/ma_0050.fes:2326": {
@@ -1412,27 +1412,27 @@
 "h": "c49b18a7220bcbb808d7c6e6a8a89499de5ac934"
 },
 "fes:data/script/ma_0100.fes:2543": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "e7f107a206cc44b79dd954535f601d33b3684115"
 },
 "fes:data/script/ma_0200.fes:2962": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "e7f107a206cc44b79dd954535f601d33b3684115"
 },
 "fes:data/script/ma_0250.fes:2354": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "e7f107a206cc44b79dd954535f601d33b3684115"
 },
 "fes:data/script/ma_0300.fes:2388": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "e7f107a206cc44b79dd954535f601d33b3684115"
 },
 "fes:data/script/ma_0500.fes:2359": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "e7f107a206cc44b79dd954535f601d33b3684115"
 },
 "fes:data/script/ma_0550.fes:4144": {
-"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "e7f107a206cc44b79dd954535f601d33b3684115"
 },
 "fes:data/script/ma_0100.fes:2623": {
@@ -3444,7 +3444,7 @@
 "h": "64a9083cb0e54a196d12960a8408073b0556fc82"
 },
 "fes:data/script/ma_0200.fes:2868": {
-"en": "Please\ncover {B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}!",
+"en": "Please cover {B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE}!",
 "h": "c1122b335e45a9ecd156d3db9b678079444bfe10"
 },
 "fes:data/script/ma_0200.fes:3042": {
@@ -5040,11 +5040,11 @@
 "h": "1400ef6ba7d59beff6f1c73916b31164377cb70b"
 },
 "fes:data/script/md_0100.fes:1780": {
-"en": "{B=W}{C=356E4D}$50{CE}{BE}:\n{B=W}{C=C83C3C}Zaku II F2 Type (Federation Type) (K-\neith){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$50{CE}{BE}:\n{B=W}{C=C83C3C}Zaku II F2 Type (Federation) (Keith){CE}{BE}\nshot down!",
 "h": "3c9b3a51fa727e997e72d93fb659932cbecbd49d"
 },
 "fes:data/script/md_0100.fes:1886": {
-"en": "{B=W}{C=356E4D}$50{CE}{BE}:\n{B=W}{C=C83C3C}Zaku II F2 Type (Federation Type) (K-\neith){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$50{CE}{BE}:\n{B=W}{C=C83C3C}Zaku II F2 Type (Federation) (Keith){CE}{BE}\nshot down!",
 "h": "3c9b3a51fa727e997e72d93fb659932cbecbd49d"
 },
 "fes:data/script/md_0100.fes:1990": {
@@ -7548,11 +7548,11 @@
 "h": "c833f63dc5d9511083f7995f7b3489e409aafe13"
 },
 "fes:data/script/mg_0100.fes:1346": {
-"en": "{B=W}{C=356E4D}Area A{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}Area A{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "891baca3128aeabdb0b22c4dc1196c31d5c3b81f"
 },
 "fes:data/script/mg_0150.fes:2067": {
-"en": "{B=W}{C=356E4D}Area A{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}Area A{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "891baca3128aeabdb0b22c4dc1196c31d5c3b81f"
 },
 "fes:data/script/mg_0100.fes:1450": {
@@ -7896,11 +7896,11 @@
 "h": "b1c5d2f2bf7eacec14f28b670a6f8bca2508fe3a"
 },
 "fes:data/script/mg_0300.fes:2326": {
-"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "48bfa82b3b7414f109a98ff2ff184cb43a004588"
 },
 "fes:data/script/mg_0500.fes:4073": {
-"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "48bfa82b3b7414f109a98ff2ff184cb43a004588"
 },
 "fes:data/script/mg_0300.fes:2515": {
@@ -8532,7 +8532,7 @@
 "h": "297fba4919ce0463bce1527f92f030585d47d15c"
 },
 "fes:data/script/mh_0300.fes:2903": {
-"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "0182422b98db7aeb47db949cf170738aa15dd7a3"
 },
 "fes:data/script/mh_0300.fes:3008": {
@@ -8648,7 +8648,7 @@
 "h": "d67b12e766a3b3f5226daa633ab5f1feb5aaaa8b"
 },
 "fes:data/script/mh_0400.fes:2216": {
-"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Dreissen{CE}{BE} is engaging\n{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nand {B=W}{C=C83C3C}Hyaku Shiki{CE}{BE}.",
+"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Dreissen{CE}{BE} is engaging\n{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\nand {B=W}{C=C83C3C}Hyaku Shiki{CE}{BE}.",
 "h": "f8d07a58ed83bbe20c306bdb20b5dafb9dcd30a6"
 },
 "fes:data/script/mh_0400.fes:2386": {
@@ -8676,19 +8676,19 @@
 "h": "9450eb447a0954896f3cbeba766072ccde40a3a6"
 },
 "fes:data/script/mh_0400.fes:2839": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "18d79624015fff0989cb6752f475db23308ed2c7"
 },
 "fes:data/script/mh_0400.fes:2950": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "18d79624015fff0989cb6752f475db23308ed2c7"
 },
 "fes:data/script/mh_0500.fes:4585": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "18d79624015fff0989cb6752f475db23308ed2c7"
 },
 "fes:data/script/mh_0500.fes:4696": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\nshot down!",
 "h": "18d79624015fff0989cb6752f475db23308ed2c7"
 },
 "fes:data/script/mh_0400.fes:3052": {
@@ -8720,7 +8720,7 @@
 "h": "2c7d4aaee323743ec7ea651d2a49c0989a24a7dc"
 },
 "fes:data/script/mh_0400.fes:3521": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nhas appeared in {B=W}{C=356E4D}Area A{CE}{BE}!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} has\nappeared in {B=W}{C=356E4D}Area A{CE}{BE}!",
 "h": "1cea78042201cc43eddc9e53f4b8507cc9cd08f7"
 },
 "fes:data/script/mh_0400.fes:3647": {
@@ -8992,11 +8992,11 @@
 "h": "a83ce185467751c0f29d08a5521a8fc19dcace6f"
 },
 "fes:data/script/mh_0500.fes:5321": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nis entering {B=W}{C=356E4D}Area D{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} is\nentering {B=W}{C=356E4D}Area D{CE}{BE}.",
 "h": "3bd5ae09c8020d779490d108a5cb780d9b1c7bb0"
 },
 "fes:data/script/mt_0550.fes:3015": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nis entering {B=W}{C=356E4D}Area D{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} is\nentering {B=W}{C=356E4D}Area D{CE}{BE}.",
 "h": "3bd5ae09c8020d779490d108a5cb780d9b1c7bb0"
 },
 "fes:data/script/mh_0500.fes:5432": {
@@ -15736,7 +15736,7 @@
 "h": "7a58f8d24fd55f07e5d176cc1037ab2480937ea9"
 },
 "fes:data/script/mo_2900.fes:1157": {
-"en": "Your opponents are three units:\nthe ZZ Gundam, Zeta Gundam and\nGundam Mk-II (A.E.U.G. Type).",
+"en": "Your opponents are three units:\nthe ZZ Gundam, Zeta Gundam and\nGundam Mk-II (A.E.U.G.).",
 "h": "38d56ca2a26848a6c0854f2a8fca615f3102556b"
 },
 "fes:data/script/mo_2900.fes:1238": {
@@ -15744,27 +15744,27 @@
 "h": "1a6c73f2faf9a44edf08dfe4504c72a1cef6f3b5"
 },
 "fes:data/script/mo_2900.fes:1350": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "3eb599100a8c8e7d1dea54e1c646a40b8ed1ddb5"
 },
 "fes:data/script/mt_0200.fes:2583": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "3eb599100a8c8e7d1dea54e1c646a40b8ed1ddb5"
 },
 "fes:data/script/mt_0250.fes:2442": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "3eb599100a8c8e7d1dea54e1c646a40b8ed1ddb5"
 },
 "fes:data/script/mt_0300.fes:2221": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "3eb599100a8c8e7d1dea54e1c646a40b8ed1ddb5"
 },
 "fes:data/script/mt_0550.fes:2819": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "3eb599100a8c8e7d1dea54e1c646a40b8ed1ddb5"
 },
 "fes:data/script/mt_0550.fes:3331": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nshot down!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} shot down!",
 "h": "3eb599100a8c8e7d1dea54e1c646a40b8ed1ddb5"
 },
 "fes:data/script/mo_2900.fes:1487": {
@@ -17312,11 +17312,11 @@
 "h": "ac40aba9c12e5d7e224528e44b2116dfff823a14"
 },
 "fes:data/script/mt_0100.fes:1817": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\n{B=W}{C=C83C3C}$50{CE}{BE} and {B=W}{C=C83C3C}Rick Dias{CE}{BE} {B=W}{C=C83C3C}[R]{CE}{BE} have\nappeared in {B=W}{C=356E4D}Area B{CE}{BE}!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} {B=W}{C=C83C3C}$50{CE}{BE} and\n{B=W}{C=C83C3C}Rick Dias{CE}{BE} {B=W}{C=C83C3C}[R]{CE}{BE} have appeared in {B=W}{C=356E4D}Area B{CE}{BE}!",
 "h": "85e33681501351e724534e33e24b535b10477269"
 },
 "fes:data/script/mt_0100.fes:2165": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\n{B=W}{C=C83C3C}$50{CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\n{B=W}{C=C83C3C}$50{CE}{BE} shot down!",
 "h": "cd5414a989150cdb003ac7cd0aad0f9f5da5f1de"
 },
 "fes:data/script/mt_0100.fes:2271": {
@@ -17404,11 +17404,11 @@
 "h": "75b94594d534bbdc5ae3473048dbb821ad91d69e"
 },
 "fes:data/script/mt_0200.fes:2091": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE} and\n{B=W}{C=C83C3C}Rick Dias [R]{CE}{BE} have appeared in {B=W}{C=356E4D}Area C{CE}{BE}!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE} and\n{B=W}{C=C83C3C}Rick Dias [R]{CE}{BE} have appeared in {B=W}{C=356E4D}Area C{CE}{BE}!",
 "h": "01c6e7c5fc3477709684fe3055cb371e7d72ab36"
 },
 "fes:data/script/mt_0200.fes:2239": {
-"en": "Shoot down\n{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}\nand {B=W}{C=C83C3C}Rick Dias [R]{CE}{BE}!",
+"en": "Shoot down {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}\nand {B=W}{C=C83C3C}Rick Dias [R]{CE}{BE}!",
 "h": "2b5725efd4eb125c816cb994f83142f2f14bc9de"
 },
 "fes:data/script/mt_0200.fes:2366": {
@@ -17532,11 +17532,11 @@
 "h": "bc5a747c1f2269f0d4e14a36eba9c0cc08f694fa"
 },
 "fes:data/script/mt_0300.fes:1755": {
-"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Messala{CE}{BE} is engaging\n{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}.",
+"en": "{B=W}{C=356E4D}Area B{CE}{BE}: {B=W}{C=334572}Messala{CE}{BE} is\nengaging {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}.",
 "h": "a55fefe2d9665135ceb846fc4a6ce71d5cffead5"
 },
 "fes:data/script/mt_0300.fes:1889": {
-"en": "Shoot\ndown {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}!",
+"en": "Shoot down {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}!",
 "h": "f9c78a34eb9e8e6694524152805668843f5e0e15"
 },
 "fes:data/script/mt_0300.fes:1975": {
@@ -17740,7 +17740,7 @@
 "h": "e871ec9eec2e8014b4f782dee9cb07ceb80e1c60"
 },
 "fes:data/script/mt_0550.fes:1824": {
-"en": "{B=W}{C=356E4D}Area C{CE}{BE}: {B=W}{C=334572}Palace Athene{CE}{BE} is engaging\n{B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G. Type){CE}{BE}.",
+"en": "{B=W}{C=356E4D}Area C{CE}{BE}: {B=W}{C=334572}Palace Athene{CE}{BE} is\nengaging {B=W}{C=C83C3C}Gundam Mk-II (A.E.U.G.){CE}{BE}.",
 "h": "34623d7d262fc6505e43b6e6fec6d0c515b10969"
 },
 "fes:data/script/mt_0550.fes:1969": {

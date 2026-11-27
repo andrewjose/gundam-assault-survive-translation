@@ -3,6 +3,13 @@
 All builds so far are internal test builds for PPSSPP (they use the decrypted EBOOT). ISO MD5s are of the builds made
 from the maintainer's retail copy; yours will match when built from the same retail ISO.
 
+## v0.6.3 (2026-11-27) - ISO MD5 `466d16305201253b0fa9dc47abe00268`, CHD MD5 `feea2114179be5079756fd4a59508d9e`
+- Faction-variant suit names now follow Bandai's official product names: "Gundam Mk-II (A.E.U.G.)" (was "(A.E.U.G. Type)"),
+  "GM III (A.E.U.G.)", "Hizack (Titans)", "Hizack (Federation)", "Asshimar (Titans)", "GM II / Zaku Cannon / Zaku II F2 Type
+  (Federation)". Equipment variants ("Space Type", "Desert Type", "Cold Districts Type") keep "Type", as Bandai does.
+- Naming review: the other open name questions were settled by keeping the current names (no confirmed official English
+  form, or the font has no Greek letters for "ν Gundam"); see docs or the maintainer notes.
+
 ## v0.6.2 (2026-11-17) - ISO MD5 `8f5326d596d57389f9dbc778ec25ea01`, CHD MD5 `a724dc5dfe14737a197bb994c06b5304`
 - HOW TO: the Network and Shop category labels were swapped in the label art; Network topics reachable again.
 - Network: default room name "Create Room" (the game copies and compares it at the Japanese length).

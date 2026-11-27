@@ -4800,12 +4800,12 @@
 "how": "inplace"
 },
 "eb:37bff4": {
-"en": "Hizack (Federation Type)",
+"en": "Hizack (Federation)",
 "h": "f22a4310f5489c202fd55425f364e0df972d5a1e",
 "how": "inplace"
 },
 "eb:37c028": {
-"en": "Hizack (Titans Type)",
+"en": "Hizack (Titans)",
 "h": "4a2f8edcdceca51e85cab39bcbe87cfd06564094",
 "how": "inplace"
 },
@@ -4845,7 +4845,7 @@
 "how": "inplace"
 },
 "eb:37c144": {
-"en": "GM III (A.E.U.G. Type)",
+"en": "GM III (A.E.U.G.)",
 "h": "6520e2ae39c11107309ce6aa756806868a9596a8",
 "how": "inplace"
 },
@@ -8900,7 +8900,7 @@
 "how": "inplace"
 },
 "eb:384c60": {
-"en": "Gundam Mk-II (A.E.U.G. Type)",
+"en": "Gundam Mk-II (A.E.U.G.)",
 "h": "f599a48be65cd748bf8a3153129cfd4c5c21e85a",
 "how": "inplace"
 },
@@ -8925,7 +8925,7 @@
 "how": "inplace"
 },
 "eb:384e3c": {
-"en": "GM II (Federation Type)",
+"en": "GM II (Federation)",
 "h": "a379e58d4ca275cc5a74f92fca13836068ff78f6",
 "how": "inplace"
 },
@@ -8935,7 +8935,7 @@
 "how": "inplace"
 },
 "eb:384ec8": {
-"en": "Zaku Cannon (Federation Type)",
+"en": "Zaku Cannon (Federation)",
 "h": "0b01e65813f99d92bcb08757e63cd7c5e0bed3d4",
 "how": "inplace"
 },
@@ -8950,7 +8950,7 @@
 "how": "inplace"
 },
 "eb:384fa0": {
-"en": "Asshimar (Titans Type)",
+"en": "Asshimar (Titans)",
 "h": "b41ef714e37e9702e903e331c9a50716867985a1",
 "how": "inplace"
 },

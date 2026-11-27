@@ -3560,7 +3560,7 @@
 "h": "024975e7cf0f33c4bf1de34b20d138af985a5334"
 },
 "csv:data/menu/text/inst_ms.csv:144:1": {
-"en": "Hizack (Titans Type)",
+"en": "Hizack (Titans)",
 "h": "4a2f8edcdceca51e85cab39bcbe87cfd06564094"
 },
 "csv:data/menu/text/inst_ms.csv:144:2": {
@@ -3568,7 +3568,7 @@
 "h": "9453409bbb24a723eca6e5384a32410c21c028a7"
 },
 "csv:data/menu/text/inst_ms.csv:145:1": {
-"en": "Hizack (Federation Type)",
+"en": "Hizack (Federation)",
 "h": "f22a4310f5489c202fd55425f364e0df972d5a1e"
 },
 "csv:data/menu/text/inst_ms.csv:145:2": {
@@ -3760,7 +3760,7 @@
 "h": "70e762635dd90f48111cf73672b908fe89f2b317"
 },
 "csv:data/menu/text/inst_ms.csv:169:1": {
-"en": "GM III (A.E.U.G. Type)",
+"en": "GM III (A.E.U.G.)",
 "h": "6520e2ae39c11107309ce6aa756806868a9596a8"
 },
 "csv:data/menu/text/inst_ms.csv:169:2": {
@@ -20476,7 +20476,7 @@
 "h": "a13597ac70af27c38abc8e55f522a64933c563b2"
 },
 "csv:data/mission/mt_0300.csv:77:0": {
-"en": "Shoot down Gundam Mk-II\\n(A.E.U.G. Type) or Hyaku Shiki",
+"en": "Shoot down Gundam Mk-II\\n(A.E.U.G.) or Hyaku Shiki",
 "h": "7c421f3400ec869af0e4eb0911580fba63751b5e"
 },
 "csv:data/mission/mt_0400.csv:79:0": {
