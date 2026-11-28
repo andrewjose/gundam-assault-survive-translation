@@ -192,6 +192,8 @@ archives. HOW TO: `tools/img/howto/build.py` re-typesets the 95 INDEX8 371x220 p
 same size/format/dims/swizzle, palette bytes unchanged, decode == source PNG). All results are checked against
 `patches/images_expected.json`.
 
+Objective banner tiles (`demo_*.gim`, 96 or 192 px) are drawn by the game as 48 px sprites at about 0.8 scale with nearest sampling; a column is lost or doubled at each sprite join, which cut letters in v0.6.3. Since v0.6.4 these ops carry `seams: [48, ...]`: `relabel.seam_mask` places the glyphs one by one, pushes glyphs right where needed and searches the start offset and size so the white fill stays off columns 47-48 (the dark outline may cross), with the least added space, then centred. MISSION COMPLETE (3 joins) and VICTORY TERMS CHANGED (5) are left unseamed.
+
 ## 6. Building from this repo
 ```
 pip install -r requirements.txt

@@ -107,9 +107,14 @@ DEMO = {'bouei': 'DEFENSE', 'butai': 'SQUAD', 'butusi': 'SUPPLY', 'hakai': 'DEST
         'zen': 'WIPED'}
 TW = {'jikantyou': 192, 'ninmuta': 192, 'syourij': 288}
 TWO = ('bouei', 'butai', 'butusi', 'hakai', 'hokyu', 'kaisyu', 'kakunin', 'kanryou', 'kougeki', 'mokuhyou', 'seikou', 'situpai', 'tetutai', 'titen', 'yugun')
+# v0.6.4: the game draws these tiles as 48 px sprites at ~0.8 scale; a letter across a sprite boundary showed a seam
+# line (v0.6.3 'RETRE|ATED', 'SUP|PLY'). 'seams' lays the word out so the white fill avoids those columns.
+# ninmuta / syourij (3 and 5 seams) are left as before: avoiding every seam split the words too much.
+SEAMED = TWO + ('jikantyou',)
 for k, t in DEMO.items():
     w = TW.get(k, 96 if k in TWO else 48)
-    add('data/script/fesark/demo_%s.gim' % k, [op([0, 0, w, 48], t, 'demo')], 'objective banner tile')
+    kw = {'seams': list(range(48, w, 48))} if k in SEAMED else {}
+    add('data/script/fesark/demo_%s.gim' % k, [op([0, 0, w, 48], t, 'demo', **kw)], 'objective banner tile')
 KANA = [((36, 0), 'I'), ((108, 0), 'A'), ((72, 72), 'E'), ((144, 108), 'E'), ((144, 180), 'S'), ((72, 324), 'T'), ((108, 324), 'C')]
 add('data/script/fesark/demo_kana.gim', [op([x, y, 36, 36], t, 'demo', size=30) for (x, y), t in KANA] + [op([145, 324, 12, 12], '', 'demo')],
     'only the kana used by banners: \u30a8\u30fc\u30b9 -> ACE, \u30db\u309c\u30a4\u30f3\u30c8 -> SITE (\u88dc\u7d66\u30dd\u30a4\u30f3\u30c8 = SUPPLY SITE); handakuten overlay blanked')

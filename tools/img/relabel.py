@@ -9,7 +9,7 @@ op:   {"rect": [u,v,w,h], "clear": "transparent"|"none"|"sample:x,y"|"rowmode"|"
 style keys: font, size (max px), min (min px), fill [r,g,b] or fill2 [top],[bottom] gradient,
        outline [r,g,b], ow (outline px), oa (outline alpha 0..1, round 3), shadow [dx,dy,[r,g,b]], glow (blur px, glow drawn under text),
        align left|center|right, valign top|middle|bottom, pad (px), lines (max lines, default 1),
-       track (letter spacing px), group (round 3: same size for all ops of the group), stack (1 = one letter per line), alpha (0..1 text opacity), inset (clear inset px)
+       track (letter spacing px), seams [x, ...] (v0.6.4: keep ink off columns x-1..x, see seam_mask), group (round 3: same size for all ops of the group), stack (1 = one letter per line), alpha (0..1 text opacity), inset (clear inset px)
 Pixels outside op rects keep their original palette indices; changed pixels are mapped to the
 nearest existing palette entry. Output: OUTDIR/<src>.gim + .png, and report of squeezed text."""
 import json, os, sys
@@ -33,8 +33,65 @@ def font(spec_fonts, key, px):
     return _fc[k]
 
 S = 4  # supersampling
+
+def seam_mask(spec_fonts, st, text, w, h):
+    """One line of text laid out glyph by glyph so that no ink (fill or outline) touches columns s-1 and s of any
+    seam s in st['seams'] (op-local x); only the fill is kept off s-1..s. Used for banner tiles the game draws as several 48 px sprites at ~0.8 scale
+    with nearest sampling: a glyph across a sprite boundary loses or doubles a column there (v0.6.3: RETRE|ATED).
+    Glyphs right of a seam are pushed right as needed; the start offset and size are searched so the word fits and is
+    with the least added space, then as centred as possible. Returns (mask, report, px) like text_mask."""
+    seams = sorted(st['seams']); pad = st.get('pad', 0)
+    ow = st.get('ow', 0) if st.get('outline') else 0
+    size = st.get('size', h); mn = st.get('min', 6)
+    for px in range(size, mn - 1, -1):
+        f = font(spec_fonts, st.get('font', 'cond'), px * S)
+        cap = (f.getbbox('HXg')[3] - f.getbbox('H')[1]) / S
+        if cap > h - 2 * pad - 2 * ow: continue
+        # pen x and ink extent of each glyph at 1x, relative to the start of the line (kerning kept via prefix length)
+        g = []
+        for i, ch in enumerate(text):
+            x = f.getlength(text[:i]) / S; bb = f.getbbox(ch)
+            if ch == ' ' or bb[2] <= bb[0]: g.append((x, None, None)); continue
+            g.append((x, x + bb[0] / S, x + bb[2] / S))
+        best = None
+        for x0 in range(pad + ow, w):
+            off = [0.0] * len(g); ok = True
+            for s in seams:
+                lo, hi = s - 1, s                # white fill stays off s-1..s (the dark outline may cross: a lost or doubled outline column is invisible)
+                for j in range(len(g)):
+                    if g[j][1] is None: continue
+                    l = x0 + g[j][1] + off[j]; r = x0 + g[j][2] + off[j]
+                    if r <= lo or l >= hi + 1: continue
+                    push = hi + 1 - l           # glyph j overlaps the band: move it and everything after it right
+                    for k in range(j, len(g)): off[k] += push
+            inks = [(x0 + a + o, x0 + b + o) for (_, a, b), o in zip(g, off) if a is not None]
+            if not inks: ok = False
+            else:
+                left, right = min(i[0] for i in inks), max(i[1] for i in inks)
+                if left < pad + ow or right > w - pad - ow: ok = False
+            if ok:
+                cost = off[-1] * 4 + abs(left - (w - right))   # least added space first, then most centred
+                if best is None or cost < best[0]: best = (cost, x0, list(off))
+        if best is None: continue
+        _, x0, off = best
+        W = w * S; big = Image.new('L', (W, h * S * 2), 0); d = ImageDraw.Draw(big)
+        for (x, a, b), o, ch in zip(g, off, text):
+            if a is None: continue
+            d.text(((x0 + x + o) * S, h * S // 2), ch, font=f, fill=255)
+        bb = big.getbbox() or (0, 0, 1, 1)
+        strip = big.crop((0, bb[1], W, bb[3]))
+        th = max(1, round(strip.height / S))
+        m = strip.resize((w, th), Image.LANCZOS)
+        out = Image.new('L', (w, h), 0)
+        va = st.get('valign', 'middle')
+        y = pad + ow if va == 'top' else (h - pad - ow - th if va == 'bottom' else (h - th) // 2)
+        out.paste(m, (0, y + st.get('dy', 0)))
+        return out, None, px
+    raise SystemExit('seams: %r does not fit %dx%d at %dpx' % (text, w, h, mn))
+
 def text_mask(spec_fonts, st, text, w, h):
     """Return (L mask at 1x of size w,h, report) with text fitted inside."""
+    if st.get('seams') and '\n' not in text: return seam_mask(spec_fonts, st, text, w, h)
     lines_max = st.get('lines', 1); track = st.get('track', 0); pad = st.get('pad', 0)
     ow = st.get('ow', 0) if st.get('outline') else 0
     aw, ah = w - 2 * pad - 2 * ow, h - 2 * pad - 2 * ow

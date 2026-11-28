@@ -3,6 +3,14 @@
 All builds so far are internal test builds for PPSSPP (they use the decrypted EBOOT). ISO MD5s are of the builds made
 from the maintainer's retail copy; yours will match when built from the same retail ISO.
 
+## v0.6.4 (2026-11-27) - ISO MD5 `716b6acfa58614bec7259d3e40a76d85`, CHD MD5 `2eb97e743096112095b7241b98491da9`
+- Objective banners: the game draws each two-kanji banner tile as two 48 px sprites, scaled down, and a thin line showed
+  where they meet, cutting a letter ("ENEMY RETRE|ATED", "SUP|PLY SITE SIGH|TED"). `tools/img/relabel.py` has a new
+  `seams` option that lays the word out glyph by glyph so the join falls between letters; `gen_spec.py` uses it for the
+  15 two-part tiles and TIME UP. MISSION COMPLETE and VICTORY TERMS CHANGED are unchanged.
+- First mission win checked (headless PPSSPP): win messages, ENEMY RETREATED, MISSION SUCCESS, battle result,
+  pilot growth and the return to the menu are all English.
+
 ## v0.6.3 (2026-11-27) - ISO MD5 `466d16305201253b0fa9dc47abe00268`, CHD MD5 `feea2114179be5079756fd4a59508d9e`
 - Faction-variant suit names now follow Bandai's official product names: "Gundam Mk-II (A.E.U.G.)" (was "(A.E.U.G. Type)"),
   "GM III (A.E.U.G.)", "Hizack (Titans)", "Hizack (Federation)", "Asshimar (Titans)", "GM II / Zaku Cannon / Zaku II F2 Type
