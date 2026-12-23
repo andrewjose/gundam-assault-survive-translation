@@ -147,3 +147,23 @@ re-implementation of `chdman createdvd` and every CHD is verified to decompress 
   telegraphic ("SQUAD WIPED OUT").
 - The public repo ships the final English rather than the full translation pipeline, because that pipeline's inputs
   contain the Japanese script. It does reproduce the v0.6.2 ISO byte for byte from your own copy.
+
+## A second checksum file (v0.6.5)
+The disc carries two hash lists. `gundam.md5` (per file) was found early and recomputed on every build. `fileset.md5`
+was tested against the obvious inputs, matched none, and was assumed unused because the game ran fine without updating
+it. It is only read by **Data Install** (the game copies the two big archives to the memory stick and then checks them).
+The hash turned out to cover each set's compressed payloads joined together, skipping headers and padding, much like
+hashing the file contents of a tar while ignoring its index. The clue was sets that differed only in header bytes but
+had equal hashes. 503 of 1,502 entries were stale. Lesson: a checksum that "nothing uses" needs the feature that uses
+it to be exercised. The test is to run Data Install and then Game Start, on the original disc as a control.
+
+## Cleaning text out of pictures (v0.6.6)
+The HOW TO pages are flat images, so "translating" one means erasing the old lettering, rebuilding the background under
+it and drawing English on top. Checking the finished page at normal size missed thin leftovers. What worked was to render
+each page with the erase step only (no English) and compare it with the original at 3x. Fixes are a small table per
+page: copy the background from one grid period away (the grid repeats every 7 pixels, like a tiled CSS background),
+take the median of matching rows, or restore the original pixels and paint out only the dark ink.
+
+## Text in a second encoding (v0.6.5)
+The save-utility strings are UTF-8, because they go to the system software, while the game's own text is Shift-JIS.
+A Shift-JIS scanner cannot see them. `tools/text/jp_scan_utf.py` now runs on every build.

@@ -23,14 +23,17 @@ python3 $T/tools/text/insert.py $W/gdall $T/work/tl/strings_gd.json $T/work/tl/t
 # 2. font
 mkdir -p $S/any/data/extra; cp $T/work/eboot/font_data_j14x14.fnt $S/any/data/extra/
 # 3. images (rounds 2/3 + HOW TO), all under work/img/out/<game path>
-( cd $T/work/img/out && find data -type f \( -name '*.gim' -o -name '*.ark' \) | cpio -pdm $S/any 2>/dev/null )
+( cd $T/work/img/out && find data -type f \( -name '*.gim' -o -name '*.ark' \) -print0 | xargs -0 cp --parents --no-preserve=mode -t $S/any/ )
 echo "files staged: $(find $S/any -type f | wc -l)"
 # 3b. EBOOT safety checks (fixed-length inline copies, digit tables)
 if [ -f $T/work/tl/eboot_strings.json ] && [ -f $T/work/eboot/EBOOT_en.BIN.report.json ]; then if [ -f $T/work/tl/eboot_strings.json ] && [ -f $T/work/eboot/EBOOT_en.BIN.report.json ]; then python3 $T/tools/eboot/inline_copy_check.py $T/work/eboot/EBOOT_en.BIN | tail -1
 else echo "inline_copy_check skipped (needs the private EBOOT string inventory; repo builds check the EBOOT sha1 instead)"; fi
 else echo "inline_copy_check skipped (needs the private EBOOT string inventory; repo builds check the EBOOT sha1 instead)"; fi
 # 4. ISO with the translated EBOOT
-python3 $T/tools/build/build.py iso --base $W/base.iso --out $W/out/GAS_en_$V.iso --any-dir $S/any --eboot $T/work/eboot/EBOOT_en.BIN
+python3 $T/tools/build/build.py iso --base $W/base.iso --out $W/out/GAS_en_$V.iso --any-dir $S/any --eboot $T/work/eboot/EBOOT_en.BIN --sfo-title "Gundam Assault Survive"
+# 4b. gate (v0.6.5): GIM sizes, staged == source, every staged file re-read from the ISO; no UTF-8/16 Japanese in EBOOT
+python3 $T/tools/build/gate.py $T/tools $W/out/GAS_en_$V.iso $S/any $T/work/img/out
+python3 $T/tools/text/jp_scan_utf.py $T/work/eboot/EBOOT_en.BIN
 # 5. CHD (resumable; rerun the chd step if it did not print DONE), verified against the ISO
 for i in 1 2 3 4; do r=$(python3 $T/tools/build/build.py chd $W/out/GAS_en_$V.iso $W/out/GAS_en_$V.chd --budget 150 | tail -1); echo "$r"; case "$r" in DONE*) break;; esac; done
 python3 $T/tools/build/build.py chdverify $W/out/GAS_en_$V.chd --against $W/out/GAS_en_$V.iso

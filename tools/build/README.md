@@ -7,6 +7,8 @@ The base ISO is only read (retail MD5 7406e7f7b8ad4136583431bd94da759b is checke
 |---|---|
 | rai_lzss.c / rai_enc.py | RAI block codec. Encoder = Okumura lzss.c binary-tree matcher with a zero ring; reproduces every retail RAIC block byte-for-byte. `encode_block(data,'auto')` = retail RAIB/RAIC choice. |
 | fileset_rebuild.py | fileset.dat reader/rebuilder (PIDX0 set table, FSTS sets) + gundam.idx set-table mirror |
+| fsmd5.py | regenerate / verify fileset.md5 (checked by the Data Install feature) |
+| gate.py | build gate: GIM sizes, staged files re-read from the ISO |
 | gdat.py | gundam.dat file replacement (in place if it fits its sector span, else appended) + idx node + gundam.md5 |
 | iso_write.py | base ISO + replaced/grown files -> new ISO (in-place, grow-in-place by moving small blockers, or relocate to end); records + PVD volume size; SHA-1 read-back, overlap check, pycdlib |
 | build.py | CLI (below) |

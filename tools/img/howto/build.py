@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.dirname(HERE))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-import gimcodec, render
+import gimcodec, render, fixes
 
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))      # _gas_tl
 W = os.path.join(ROOT, 'work', 'img')
@@ -78,6 +78,7 @@ def main():
             if only and pg not in only: continue
             src_png = decode_orig(pg)
             for pp in spec.get('pre_patch', []): decode_orig(pp[0])   # source page of a borrowed patch
+            spec = fixes.apply(spec, np.array(Image.open(src_png).convert('RGBA')))
             try:
                 out, rep, nch = render.render_page(spec, src_png)
             except Exception as e:

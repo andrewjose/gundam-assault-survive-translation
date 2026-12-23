@@ -22,7 +22,19 @@ and the text that is painted into pictures (title cards, buttons, banners).
   squads are called "Squad 1", "Squad 2", and the default network room name is "Create Room".
 - **Story crawls.** The scrolling prologue and epilogue texts ("Half a century has passed since mankind...") are in English.
 
+## New in v0.6.6
+- The illustrated HOW TO pages are tidier: scraps of Japanese lettering, a Japanese name tag, ragged box edges and small
+  marks were removed from 28 pages. Some very faint smears remain in the see-through background art of a few pages.
+
+## New in v0.6.5
+- **Data Install now works.** In earlier builds the game said the installed data was corrupted and turned the option off.
+  If you installed data with an older build, install it again from the title screen.
+- The save and load system messages, and the names your save shows in the PSP menu, are English.
+- One broken mission title picture ("The Path to Walk EX") is repaired, and some HOW TO pages are cleaner.
+
 ## What is not done yet
+- The anime movies, the title, copyright and age-rating screens, the movie staff roll and the weapon lists in the
+  opening stay Japanese on purpose.
 - It is a **test version** and only runs in the **PPSSPP emulator** (PC, Android, handhelds), not on a real PSP.
 - A few screens have not been checked in game yet (for example the MISSION COMPLETE screen after a win and network
   play). Builds come as an ISO and a smaller CHD file; PPSSPP plays both. Some long official titles are slightly squeezed.

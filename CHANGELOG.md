@@ -3,6 +3,26 @@
 All builds so far are internal test builds for PPSSPP (they use the decrypted EBOOT). ISO MD5s are of the builds made
 from the maintainer's retail copy; yours will match when built from the same retail ISO.
 
+## v0.6.6 (2026-12-23) - ISO MD5 `a2cfebab4cae5fe1e9a2a99adfc61a14`, patch from the retail ISO: xdelta
+- 28 HOW TO pages cleaned of leftovers missed in v0.6.5: Japanese watermark slivers, a Japanese name tag, text on box
+  borders, jagged box edges and small marks. No text or code changes.
+- `requirements.txt`: pins Pillow 12.3.0 and lists OpenCV.
+- Repository build: see the README for the pictures that do not reproduce exactly.
+
+## v0.6.5 (2026-12-22) - ISO MD5 `dcc9e092a06feb10066239b529d2a794`, patch from the retail ISO: xdelta
+- **Data Install works.** Every earlier build left `USRDIR/fileset.md5` stale, so the game reported the installed data
+  as corrupted and switched Data Install off. The build now regenerates it (`tools/build/fsmd5.py`).
+- The 13 save-utility messages and save/install data descriptions (stored as UTF-8, missed by the Shift-JIS scan) and the
+  "Delete save data?" prompt are English. PARAM.SFO title is "Gundam Assault Survive".
+- Mission title card "The Path to Walk EX" was shipped truncated (broken picture); fixed. All 26 EX cards now read
+  "... EX" instead of "..._EX".
+- 18 HOW TO pages cleaned of leftover Japanese watermarks and stray marks.
+- BGM 12 is "Boy from Shangri-La"; HOW TO list entry and hint for "G" no longer lose their quotes.
+- New build gate (`tools/build/gate.py`, `tools/text/jp_scan_utf.py`): every staged file is re-read from the ISO and
+  the EBOOT is scanned for UTF-8/UTF-16 Japanese. `tools/repo/build_public.sh`: fixed an unbound variable.
+- Repository build caveat: a clean build reproduces all but a few pictures. One (`2d_ope151_0.gim`) depends on the
+  Pillow version (12.3 matches); a handful of HOW TO pages differ from machine to machine. See README.
+
 ## v0.6.4 (2026-11-27) - ISO MD5 `716b6acfa58614bec7259d3e40a76d85`, CHD MD5 `2eb97e743096112095b7241b98491da9`
 - Objective banners: the game draws each two-kanji banner tile as two 48 px sprites, scaled down, and a thin line showed
   where they meet, cutting a letter ("ENEMY RETRE|ATED", "SUP|PLY SITE SIGH|TED"). `tools/img/relabel.py` has a new

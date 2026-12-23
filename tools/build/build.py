@@ -15,6 +15,7 @@ Base ISO is only read; output is written as OUT.part and renamed after verificat
 """
 import argparse, hashlib, json, os, struct, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import fsmd5
 import rai_enc, fileset_rebuild as FR, gdat, iso_write
 
 BASE_MD5 = '7406e7f7b8ad4136583431bd94da759b'
@@ -41,6 +42,18 @@ def tree_files(d):
             full = os.path.join(root, f); rel = os.path.relpath(full, d).replace(os.sep, '/')
             out[rel] = open(full, 'rb').read()
     return out
+
+def sfo_set_title(d, title):
+    """same file size: rewrite the TITLE value inside its existing field."""
+    d = bytearray(d); assert d[:4] == b'\0PSF'
+    kt, dt, n = struct.unpack_from('<III', d, 8)
+    for i in range(n):
+        o = 20 + 16 * i; ko, fmt, ln, mx, do = struct.unpack_from('<HHIII', d, o)
+        if bytes(d[kt + ko:d.index(b'\0', kt + ko)]) == b'TITLE':
+            b = title.encode('utf-8') + b'\0'; assert len(b) <= mx
+            d[dt + do:dt + do + mx] = b.ljust(mx, b'\0'); struct.pack_into('<I', d, o + 4, len(b))
+            return bytes(d)
+    raise SystemExit('PARAM.SFO has no TITLE')
 
 def cmd_iso(a):
     t0 = time.time(); log = print
@@ -70,16 +83,22 @@ def cmd_iso(a):
     specs = {}
     def put(name, data):
         p = os.path.join(wd, name); open(p + '.tmp', 'wb').write(data); os.replace(p + '.tmp', p); return p
-    if fs1 != fs0: specs[U + 'fileset.dat'] = {'src': put('fileset.dat', fs1)}
+    if fs1 != fs0:
+        specs[U + 'fileset.dat'] = {'src': put('fileset.dat', fs1)}
+        # per-set hash list the game checks installed data against (see fsmd5.py)
+        specs[U + 'fileset.md5'] = {'src': put('fileset.md5', fsmd5.digests(fs1))}
     if idx2 != idx0: specs[U + 'gundam.idx'] = {'src': put('gundam.idx', idx2)}
     if md52 != md50: specs[U + 'gundam.md5'] = {'src': put('gundam.md5', md52)}
     if runs: specs[U + 'gundam.dat'] = {'size': dat_sz2, 'base': True, 'runs': runs}
     if a.eboot: specs['/PSP_GAME/SYSDIR/EBOOT.BIN'] = {'src': a.eboot}
+    if a.sfo_title:
+        specs['/PSP_GAME/PARAM.SFO'] = {'src': put('PARAM.SFO', sfo_set_title(iso_read(a.base, '/PSP_GAME/PARAM.SFO', files), a.sfo_title))}
     sha, place = iso_write.write_iso(a.base, a.out, specs, base_md5=None if a.skip_base_md5 else BASE_MD5, log=log)
     # ---- read-back through the new image
     nf = iso_files(a.out)
     fsN = iso_read(a.out, U + 'fileset.dat', nf); idxN = iso_read(a.out, U + 'gundam.idx', nf); md5N = iso_read(a.out, U + 'gundam.md5', nf)
     assert fsN == fs1 and idxN == idx2 and md5N == md52
+    assert not fsmd5.mismatches(fsN, iso_read(a.out, U + 'fileset.md5', nf)), 'fileset.md5 stale'
     FN = FR.Fileset(fsN); PN = FN.paths(); nchk = 0
     for p, b in fsch.items():
         for i, k in PN[p]:
@@ -135,7 +154,7 @@ def cmd_selftest(a):
 def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
     p = sp.add_parser('iso'); p.add_argument('--base', required=True); p.add_argument('--out', required=True)
-    p.add_argument('--fs-dir'); p.add_argument('--gd-dir'); p.add_argument('--any-dir'); p.add_argument('--eboot')
+    p.add_argument('--fs-dir'); p.add_argument('--gd-dir'); p.add_argument('--any-dir'); p.add_argument('--eboot'); p.add_argument('--sfo-title', help='new PARAM.SFO TITLE (same field size)')
     p.add_argument('--mode', default='fit', choices=['fit', 'append']); p.add_argument('--policy', default='auto', choices=['auto', 'keep'])
     p.add_argument('--full-check', action='store_true'); p.add_argument('--manifest'); p.add_argument('--any-base', action='store_true')
     p.add_argument('--skip-base-md5', action='store_true')

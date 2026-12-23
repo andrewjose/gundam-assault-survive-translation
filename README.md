@@ -1,4 +1,4 @@
-# Mobile Suit Gundam: Assault Survive - English fan translation (v0.6.4)
+# Mobile Suit Gundam: Assault Survive - English fan translation (v0.6.6)
 
 An English translation for the Japanese PSP game **Kidou Senshi Gundam: Assault Survive** (game ID **ULJS-00281**),
 built from your own copy of the game.
@@ -10,7 +10,7 @@ in the git-ignored `orig/` and `work/` folders.
 
 | | |
 |---|---|
-| Status | v0.6.4 - internal test build, **PPSSPP only** (uses the decrypted EBOOT); playable from Pilot Edit through missions, results, shop, VS setup and HOW TO |
+| Status | v0.6.6 - internal test build, **PPSSPP only** (uses the decrypted EBOOT); playable from Pilot Edit through missions, results, shop, VS setup and HOW TO |
 | Text | 10,184 CSV/script strings (711 CSV files, 182 mission scripts), 2,356 EBOOT strings (menus, mission and pilot names), 32 prologue/epilogue crawl cells |
 | Images | 334 redrawn UI images/layouts (title cards, menus, stamps, banners) + 95 HOW TO pages, all rebuilt from your own textures |
 | Engine | proportional font (VWF) in the system text renderer, word-space fixes, string relocation into a new ELF segment |
@@ -35,12 +35,12 @@ in the git-ignored `orig/` and `work/` folders.
 ## Building
 
 ```
-tools/repo/build_public.sh /path/to/ULJS-00281.iso /path/to/ULJS00281.BIN v0.6.4
+tools/repo/build_public.sh /path/to/ULJS-00281.iso /path/to/ULJS00281.BIN v0.6.6
 ```
 This decodes the game into `~/w`, rebuilds the inventories from your files (every Japanese string is checked against the
 hash stored with its translation), applies the EBOOT patch runs, rebuilds the VWF font from your font, draws the English
 images onto your textures, checks every result against `patches/images_expected.json`, and writes
-`~/w/out/GAS_en_v0.6.4.iso` and `.chd`. Load either in PPSSPP. It will not run on a real PSP (the EBOOT is not re-signed).
+`~/w/out/GAS_en_v0.6.6.iso` and `.chd`. Load either in PPSSPP. It will not run on a real PSP (the EBOOT is not re-signed).
 
 ### What the repo build reproduces (honest status)
 - **v0.6.2: the whole ISO is byte-identical to the maintainer's build** (ISO MD5 `8f5326d596d57389f9dbc778ec25ea01`):
@@ -48,6 +48,14 @@ images onto your textures, checks every result against `patches/images_expected.
 - v0.6.3 (maintainer ISO MD5 `466d16305201253b0fa9dc47abe00268`) changes only exported text records and EBOOT patch runs;
   a full rebuild from the repo has not been re-run for it yet.
 - v0.6.4 (maintainer ISO MD5 `716b6acfa58614bec7259d3e40a76d85`) adds 16 redrawn banner tiles to v0.6.3 (rendered by `relabel.py` from your ISO); a repo build of v0.6.4 has not been compared byte for byte yet.
+- v0.6.6 (maintainer ISO MD5 `a2cfebab4cae5fe1e9a2a99adfc61a14`): a clean build does **not** reproduce every picture, so
+  `verify_images.py` stops it. On the maintainer's cloud machine (Pillow 13.0 / OpenCV 5.0) 424 of 429 match. The five
+  that differ are `2d_ope151_0.gim` (depends on the Pillow version: 12.3 matches, 13 does not) and the HOW TO pages
+  `tip03_03_00`, `tip03_09_00`, `tip05_00_00`, `tip06_00_01`. On a second machine (Pillow 12.3 / OpenCV 5.1) 92 of the
+  95 HOW TO pages match and `tip00_03_01`, `tip05_00_01`, `tip05_01_00` differ. The HOW TO differences are
+  machine-specific: library versions (OpenCV 4.10 to 5.1) and CPU-feature switches did not explain them and the exact
+  factor is unknown. The three on the second machine differ by 8 to 90 pixels, at most 15 of 255 per channel, which is
+  not visible. All other pictures match.
 - The CHD is made from that ISO by `tools/build/chd/iso2chd.py` and verified against it (`chdverify.py`).
 - **Editing the translation needs the private working tree.** The repo build inserts the final, already wrapped English.
   Re-running the translation pipeline itself (merge, refit, wrap, EBOOT string build, glossary build, title-card

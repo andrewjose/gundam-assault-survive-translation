@@ -1,6 +1,7 @@
 # Python 3.10+
 numpy
-Pillow
+Pillow==12.3.0   # Pillow 11.3 and 13 render some pictures differently
+opencv-python-headless   # HOW TO page cleanup; 4.10 to 5.1 give the same output
 capstone
 pycdlib
 zstandard

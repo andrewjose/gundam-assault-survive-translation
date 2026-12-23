@@ -432,7 +432,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0605.gim",
 "round": 2,
-"sha1": "718bb2b8a908129663ae7781697c26088e8bbb21"
+"sha1": "64039068f0044ef2a086fd6c2cc5c6963419c1dc"
 },
 {
 "archives": [
@@ -450,7 +450,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0625.gim",
 "round": 2,
-"sha1": "268c48d075a2fbad071e0d58666296b9367ed5b7"
+"sha1": "79c0acca7afe57f9d3ea7bd8a55061d2de1dfcf8"
 },
 {
 "archives": [
@@ -468,7 +468,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0635.gim",
 "round": 2,
-"sha1": "b23abf7a64b533dc469ebf42a3b7f593e51772fa"
+"sha1": "f10c1b6123519fb20661a1e2bb614edf035f1b81"
 },
 {
 "archives": [
@@ -486,7 +486,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mu_0545.gim",
 "round": 2,
-"sha1": "8ed2f53de68d4d804a3d1dbc00d7b1567d789b18"
+"sha1": "951a2c9bf5a77f5164f3d119ee06cdfbbe3b2b8d"
 },
 {
 "archives": [
@@ -504,7 +504,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mw_0455.gim",
 "round": 2,
-"sha1": "8262bfc343d02adbb6975e33a19918098a33c8f5"
+"sha1": "45ca412dd068f78af0ad9f5780cd265aa2e2db94"
 },
 {
 "archives": [
@@ -639,7 +639,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_bouei.gim",
 "round": 2,
-"sha1": "fa2b715ec2a7debf8a91a6de7877ddda691b362d"
+"sha1": "6ec1aa3689ce10691f112f5f50e54012f8def655"
 },
 {
 "archives": [
@@ -648,7 +648,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_butai.gim",
 "round": 2,
-"sha1": "ac793bd26b4e00e5cf64d36ae5f8a5bafcaffeb8"
+"sha1": "e67121f303b4c9d920df9cdb8e09ac0a3eacfa6d"
 },
 {
 "archives": [
@@ -657,7 +657,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_butusi.gim",
 "round": 2,
-"sha1": "3e92116409b6e291e47128c66f4e99dc9d9f38ee"
+"sha1": "732955853c3ef10c5d23a205e6f7ddc4b667899e"
 },
 {
 "archives": [
@@ -666,7 +666,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_hakai.gim",
 "round": 2,
-"sha1": "0debe249e7b37fd4e40afd79ea85f65f06730880"
+"sha1": "d68c64b563d9d059120b123d9c7399db4fa041d8"
 },
 {
 "archives": [
@@ -675,7 +675,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_hokyu.gim",
 "round": 2,
-"sha1": "892af8a905c95d179883cc725d118bb0a9ceebc4"
+"sha1": "f1ea0d31bf6b9c5fce27cd912845335e2f917232"
 },
 {
 "archives": [
@@ -684,7 +684,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_kaisyu.gim",
 "round": 2,
-"sha1": "0605d57ff3eb11b335c1215f9a221216427521e0"
+"sha1": "3be4f75957d8ffbe78ddbd11a86869edf4fa9566"
 },
 {
 "archives": [
@@ -693,7 +693,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_kakunin.gim",
 "round": 2,
-"sha1": "fee20feff7161e115662e678aa1de01be4fefc03"
+"sha1": "dbaf47e821fa19b343b6e89790e293d330d1fc91"
 },
 {
 "archives": [
@@ -702,7 +702,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_kanryou.gim",
 "round": 2,
-"sha1": "246e0b7997042a5545084aa63949ae2ef7978a7c"
+"sha1": "2e169bbc52d102f70105e31f0dd8c169dca248b1"
 },
 {
 "archives": [
@@ -711,7 +711,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_kougeki.gim",
 "round": 2,
-"sha1": "079df7eadd708f53f75401e46100c412c3ac76ee"
+"sha1": "b736e4209e70ac1bb2e5cd178a53ad41afa98eb7"
 },
 {
 "archives": [
@@ -720,7 +720,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_mokuhyou.gim",
 "round": 2,
-"sha1": "bfd33cb023cd2e8f92cd94d9c61b47cb201ccbfc"
+"sha1": "0c8ebdee370ea94eb79519db0f0fbc96f4be83f7"
 },
 {
 "archives": [
@@ -729,7 +729,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_seikou.gim",
 "round": 2,
-"sha1": "35d26a9adf034f0a3a5ef503674e57371d3ebe4f"
+"sha1": "7ef5c75ddd721c9a553c5e7edcd34ca83928383c"
 },
 {
 "archives": [
@@ -738,7 +738,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_situpai.gim",
 "round": 2,
-"sha1": "3782bf40aa7373a3f00b75e4421cf7cef6ce198b"
+"sha1": "dad3b568bf14c778fc089257a3eace588e7c2a3a"
 },
 {
 "archives": [
@@ -747,7 +747,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_tetutai.gim",
 "round": 2,
-"sha1": "853f14371689f3c6a7e797fd2c0c33412184d600"
+"sha1": "c934e6bb1c4eebb7976c320a9fd31975464daa15"
 },
 {
 "archives": [
@@ -756,7 +756,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_titen.gim",
 "round": 2,
-"sha1": "6db4b7f95e583797fc491fc6c09a721df0f7b8ff"
+"sha1": "37d2267c1016fec8ffc03d61e9797269321a4c09"
 },
 {
 "archives": [
@@ -765,7 +765,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_yugun.gim",
 "round": 2,
-"sha1": "ae8d8029491114fd77fcdf386a5d0856c60ba2e9"
+"sha1": "fc149f497d3cf670c902d93b87663b4303100c0f"
 },
 {
 "archives": [
@@ -774,7 +774,7 @@
 "kind": "gim",
 "path": "data/script/fesark/demo_jikantyou.gim",
 "round": 2,
-"sha1": "00de6d2175fd1cfcdc3588e60c5c3777eb07a119"
+"sha1": "39b9f27ea0a149e59931383df82925e122ae2516"
 },
 {
 "archives": [
@@ -1862,7 +1862,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mi_0215.gim",
 "round": 3,
-"sha1": "6dc037f567fcf230ec2df580d14f12f0994e12a0"
+"sha1": "4007d26c58a05593bdc584fbaae693531e62a26c"
 },
 {
 "archives": [
@@ -1880,7 +1880,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mi_0315.gim",
 "round": 3,
-"sha1": "df29d8094205621ca63dc1dbd1ff7bd9bc3066b0"
+"sha1": "7f8b0a03cf47ffb9d570da40a30abd25e3a8cf4c"
 },
 {
 "archives": [
@@ -1898,7 +1898,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mi_0615.gim",
 "round": 3,
-"sha1": "3e5946d99a9a858a344e1cbff21c77a014ac74a8"
+"sha1": "597ec018f5d1c796370391c5e54a702a1810ac4f"
 },
 {
 "archives": [
@@ -1916,7 +1916,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mi_0835.gim",
 "round": 3,
-"sha1": "167cf511caf5916da6f12ee88d6f571379eb9c21"
+"sha1": "a0871fb23d5eac9031c6d850d815b6f47eedf436"
 },
 {
 "archives": [
@@ -1934,7 +1934,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mj_0105.gim",
 "round": 3,
-"sha1": "fd1873f52a3fe88c1b539664772975e1ac429a7e"
+"sha1": "4168e45479d13ae1fcf4303fa556e15937c9c83d"
 },
 {
 "archives": [
@@ -1952,7 +1952,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mj_0205.gim",
 "round": 3,
-"sha1": "954decb8e392ceb6060176e8f6b4980aa71883c9"
+"sha1": "a99a8ef63018b4837bff6d7c04e3ac83864fc47d"
 },
 {
 "archives": [
@@ -1970,7 +1970,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mj_0405.gim",
 "round": 3,
-"sha1": "35695b6a7f10c80936f9eefbd9f0151c0b26f3c8"
+"sha1": "8711c3958780dc7272b55b2b7ec767fb1acfbe07"
 },
 {
 "archives": [
@@ -1988,7 +1988,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mj_0505.gim",
 "round": 3,
-"sha1": "6ec6f60c78da10dd3462b5a2f7ed5e7709d46252"
+"sha1": "d8d768e2ed5cda0278c9bcfb2d7a3696edd85a2a"
 },
 {
 "archives": [
@@ -2006,7 +2006,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mk_0605.gim",
 "round": 3,
-"sha1": "ba4a778b7bc3f4c5c22d2653e69768558650c88e"
+"sha1": "9999c67e3108ed6c4c383bfed3be87628407a815"
 },
 {
 "archives": [
@@ -2024,7 +2024,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mk_0715.gim",
 "round": 3,
-"sha1": "7acc6da7e0c7e752eabc969ab9dcaaf23e2f9ae8"
+"sha1": "e29cd9421fc9fcb20c32788d1125f187c80a13e5"
 },
 {
 "archives": [
@@ -2042,7 +2042,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mk_0805.gim",
 "round": 3,
-"sha1": "f9a6ddcc2cdb9782338be4995f07d860f8c35863"
+"sha1": "8b099e3ef8a42f75caf7f6995878865b2ef8f806"
 },
 {
 "archives": [
@@ -2060,7 +2060,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mk_0825.gim",
 "round": 3,
-"sha1": "af047374a8695098425fe72150404607f07cead0"
+"sha1": "18da44689fc6bf2b1798643898510593ff4d57ac"
 },
 {
 "archives": [
@@ -2078,7 +2078,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0105.gim",
 "round": 3,
-"sha1": "474e410600f803a0f202a17003c4815be22c1976"
+"sha1": "f7e4c4c54d7a5df3bac1dc94bc9ab4bb3cf277dd"
 },
 {
 "archives": [
@@ -2096,7 +2096,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0205.gim",
 "round": 3,
-"sha1": "44c21ad07fcebef52c2a97d84758cac1b9c5bb8a"
+"sha1": "11cc5229c3a6f7b45c7d3de3dcd328c812575c4f"
 },
 {
 "archives": [
@@ -2114,7 +2114,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0305.gim",
 "round": 3,
-"sha1": "82e687d0c4957531f6b3928408f4c695571f3944"
+"sha1": "8eac13f169daeacadadb9fa93815e89aca09fefe"
 },
 {
 "archives": [
@@ -2132,7 +2132,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0425.gim",
 "round": 3,
-"sha1": "d3aab15015056fd02694a5ecf58bb04ef8fe642e"
+"sha1": "398f6f89ad91689a7c7de8610b3e11c7587f7714"
 },
 {
 "archives": [
@@ -2150,7 +2150,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0435.gim",
 "round": 3,
-"sha1": "72919eb75c6c2acfc619d97278aade0886d28da2"
+"sha1": "4716fd5e4516ebfbd02f8cdd0362a54ce5648f09"
 },
 {
 "archives": [
@@ -2168,7 +2168,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0505.gim",
 "round": 3,
-"sha1": "00422862e47cc62d0884cb13738fd0a94b57c696"
+"sha1": "08d0e7043e6554262886eec7da4ae09702fac12e"
 },
 {
 "archives": [
@@ -2186,7 +2186,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0515.gim",
 "round": 3,
-"sha1": "4c16851bdb23631c7f63ea15f865dbfc0aebf3ba"
+"sha1": "fb68ca3b4e3b1230c5d6c863db95f2ceb43651e8"
 },
 {
 "archives": [
@@ -2204,7 +2204,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mm_0615.gim",
 "round": 3,
-"sha1": "6fc4a7946f1717b357c528ad3b2db211ef16c971"
+"sha1": "29004a5b79bfdd86973c4283cbaf3cc946a25eda"
 },
 {
 "archives": [
@@ -2726,7 +2726,7 @@
 "kind": "gim",
 "path": "data/script/fesark/intro_mq_0665.gim",
 "round": 3,
-"sha1": "df10bcaedf1c0e371f49006eb84912dda88bfb91"
+"sha1": "89da23afe677e7b7b5fc37d6790445ce56c7d81e"
 },
 {
 "archives": [
@@ -3023,7 +3023,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip00_00_00.gim",
 "round": "howto",
-"sha1": "c5392a1d9c9e302e86fa40f0bf0d389490a0c80e"
+"sha1": "6cfd17418e9e95b9db560e8e219a1229b1de2629"
 },
 {
 "archives": [
@@ -3032,7 +3032,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip00_01_00.gim",
 "round": "howto",
-"sha1": "cd063766bd5bcd6b97d4fd68caf718045b1a050d"
+"sha1": "d7cdccf1b55c069cd18fbeb117a733015531f477"
 },
 {
 "archives": [
@@ -3059,7 +3059,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip00_02_01.gim",
 "round": "howto",
-"sha1": "c99327408dca5ba4933e997d77060a1d0336c97d"
+"sha1": "77dd5a374c2053c7dcfafece65f483ff0d4cecc6"
 },
 {
 "archives": [
@@ -3077,7 +3077,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip00_03_00.gim",
 "round": "howto",
-"sha1": "acae020c0c3080938e4ee030ee4cd1ffc6573be2"
+"sha1": "582a677360cfd70955670e26bcaa8089dac6cbe6"
 },
 {
 "archives": [
@@ -3086,7 +3086,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip00_03_01.gim",
 "round": "howto",
-"sha1": "40eb884f2b94fcdc21c2db78574e913371bda7be"
+"sha1": "7255221ea8d20b25308ea37e4591a77addc0cf4a"
 },
 {
 "archives": [
@@ -3131,7 +3131,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip00_05_00.gim",
 "round": "howto",
-"sha1": "308579219988c1695c72dba617d7c135951a4ab8"
+"sha1": "967676fd2e291fe3c9abd14dc528a7866714af13"
 },
 {
 "archives": [
@@ -3140,7 +3140,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip00_06_00.gim",
 "round": "howto",
-"sha1": "540a9be6c48ed412b5e41573bb76f7bf6032239a"
+"sha1": "48fe267ade1e2008995fc877c9e707fa36baff97"
 },
 {
 "archives": [
@@ -3167,7 +3167,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip01_00_01.gim",
 "round": "howto",
-"sha1": "34595ca733078a685ddc00011eb86cd3537e784d"
+"sha1": "b2ab4fe76dea2f89018ad00b1cc00a40a45339df"
 },
 {
 "archives": [
@@ -3176,7 +3176,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip01_01_00.gim",
 "round": "howto",
-"sha1": "c5818f9344277af3e0ac5f90ae5c34b51a87fbb7"
+"sha1": "b7eef71cff49089be559608ea11becb11031680c"
 },
 {
 "archives": [
@@ -3185,7 +3185,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip01_02_00.gim",
 "round": "howto",
-"sha1": "7a14f6c42055969c0f8a7f87f044191f722a5627"
+"sha1": "0681bf67569ffd041e220aba4bac4d9ef0947033"
 },
 {
 "archives": [
@@ -3221,7 +3221,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip01_04_00.gim",
 "round": "howto",
-"sha1": "be46daa6421f070f469bf0faadfd42ce1b63c748"
+"sha1": "f154b0e61154f6b5bd03823c42c3c5f554a02910"
 },
 {
 "archives": [
@@ -3257,7 +3257,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip01_05_01.gim",
 "round": "howto",
-"sha1": "5ca978e95b1b813df8371812aaa02e9044171072"
+"sha1": "fbb6650a54ad7bee64011fffa99fc2f27e7f6958"
 },
 {
 "archives": [
@@ -3266,7 +3266,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip01_05_02.gim",
 "round": "howto",
-"sha1": "8831872861eb7399e7b66410ab7d80e9e653dea9"
+"sha1": "d0c501a5adc153b4a946c153171350d66e515688"
 },
 {
 "archives": [
@@ -3275,7 +3275,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip01_05_03.gim",
 "round": "howto",
-"sha1": "1e6612570a0a291e0239de5eb1d87fa10a9e8690"
+"sha1": "0045cd620eec8962fb6828b4591d712584146b3c"
 },
 {
 "archives": [
@@ -3293,7 +3293,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip02_00_00.gim",
 "round": "howto",
-"sha1": "ac6c49d1c9d3be4b7127029e8a35951ea40818e0"
+"sha1": "6ee4df3a3a894828127ed4d02efb9cbc5ca5242c"
 },
 {
 "archives": [
@@ -3311,7 +3311,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip02_02_00.gim",
 "round": "howto",
-"sha1": "a062ac227b4e5e943d50cfc0a93b97e2414bcb61"
+"sha1": "4c0dc3b23ee5b0cd4b66d9494757fd7d9cb8c2fc"
 },
 {
 "archives": [
@@ -3320,7 +3320,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip02_02_01.gim",
 "round": "howto",
-"sha1": "ceed5e341c15a3f030c7b1f878f12102600fa5bb"
+"sha1": "4668a4810c26384683d195e1829caac2d4f09238"
 },
 {
 "archives": [
@@ -3329,7 +3329,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip02_02_02.gim",
 "round": "howto",
-"sha1": "05477d6a6fe59162b808c86cd897eb2ce0496231"
+"sha1": "d83422378bea95e75b4c232421c72c937e789c77"
 },
 {
 "archives": [
@@ -3338,7 +3338,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip02_02_03.gim",
 "round": "howto",
-"sha1": "158f56c8aa882c37d904f274618fbcc1b36721af"
+"sha1": "1aa7cf9389de0a6b9ca49a71f5e80270936cf649"
 },
 {
 "archives": [
@@ -3347,7 +3347,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip02_02_04.gim",
 "round": "howto",
-"sha1": "c02e964fa4a09e22098e2ad310629f05d0e2b741"
+"sha1": "70fe66a75fff24e449a7bf2a89f0959e57acc4fa"
 },
 {
 "archives": [
@@ -3356,7 +3356,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip02_03_00.gim",
 "round": "howto",
-"sha1": "0716e0370ebda8f99cdab277b3b37276a048dca2"
+"sha1": "cc462c4ba086fdabeec092ef490495a4da98d3a5"
 },
 {
 "archives": [
@@ -3410,7 +3410,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip03_01_00.gim",
 "round": "howto",
-"sha1": "98a23736d4e21b78bda65303d14efb2bac10096b"
+"sha1": "966b973b4cf34a7dd480129492d19d50d6347d5d"
 },
 {
 "archives": [
@@ -3428,7 +3428,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip03_02_01.gim",
 "round": "howto",
-"sha1": "1bdc0a62fd953fcbb5d106fb6343ff6f16d36552"
+"sha1": "9ee8e019fe1a93992ce0fd98333db3e5a87c6d3f"
 },
 {
 "archives": [
@@ -3455,7 +3455,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip03_05_00.gim",
 "round": "howto",
-"sha1": "0b416f1b0c4f6e710f07f99a47ad0dd1fffea1fb"
+"sha1": "4b0f9fdf8a6529b040fd139123e819f382bb228b"
 },
 {
 "archives": [
@@ -3464,7 +3464,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip03_06_00.gim",
 "round": "howto",
-"sha1": "a530591d9978ff186efe9eff91901ab3c29b95ce"
+"sha1": "eae1191c11ee4cb9b00ec9d39121bf24258cbf4a"
 },
 {
 "archives": [
@@ -3482,7 +3482,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip03_07_00.gim",
 "round": "howto",
-"sha1": "8173c8aba78b838bd9da4c7f6086c5a23e8ecc2b"
+"sha1": "eabe6566fca6115b072644129db1a302e1b3697e"
 },
 {
 "archives": [
@@ -3509,7 +3509,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip03_08_00.gim",
 "round": "howto",
-"sha1": "90585547e6b1e9f1058bc9e45caea3d66290d61f"
+"sha1": "70dd48421c943f5da468a70c2eaa420ca26ed828"
 },
 {
 "archives": [
@@ -3545,7 +3545,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip03_11_00.gim",
 "round": "howto",
-"sha1": "524f25e5577e10357d35e4eb18fffbbb1f8df579"
+"sha1": "07cc80f75205cb6efab88fe605e82b3170043d59"
 },
 {
 "archives": [
@@ -3563,7 +3563,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip04_00_00.gim",
 "round": "howto",
-"sha1": "3acf75f22b2a6142d40f5562d7d1189fdb322290"
+"sha1": "f334f2d72985eb6b5d562811af62a87a87becae9"
 },
 {
 "archives": [
@@ -3590,7 +3590,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip04_02_00.gim",
 "round": "howto",
-"sha1": "40cf97a407576a073876eb0468c7c0b2f70f2e02"
+"sha1": "d3f6a80888db0405b2e6d13c1c490e0dfe6153f5"
 },
 {
 "archives": [
@@ -3608,7 +3608,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip04_04_00.gim",
 "round": "howto",
-"sha1": "01373a4744702b259eec4b6d71d29a875f3c11d9"
+"sha1": "3f102184d74a270d9d2cc20cedcb2252f7937e2c"
 },
 {
 "archives": [
@@ -3617,7 +3617,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip04_04_01.gim",
 "round": "howto",
-"sha1": "d07e34f4ea453816f4cb7a6d666a4962ff3d2fd8"
+"sha1": "b94e920ce368c7436b31bdccb4cfc12d7be7e7b8"
 },
 {
 "archives": [
@@ -3635,7 +3635,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip05_00_01.gim",
 "round": "howto",
-"sha1": "815e9424526b6a0e053dc87ae186b4a906427dac"
+"sha1": "09fb4eced4c7be6c7d116e4381c72c872a7c99cf"
 },
 {
 "archives": [
@@ -3644,7 +3644,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip05_01_00.gim",
 "round": "howto",
-"sha1": "0b69d9a4952b170a71a231daf227a83b9bb29a13"
+"sha1": "da2dbf6e290c9f4d03754aa804386f2df8de8a37"
 },
 {
 "archives": [
@@ -3671,7 +3671,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip06_01_00.gim",
 "round": "howto",
-"sha1": "130070f84ecd62c4c2c97b218b2e6a0f5ed1a3d3"
+"sha1": "546205a59d3c3d40a4ff801855c1a6fa40d8916a"
 },
 {
 "archives": [
@@ -3698,7 +3698,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_01_00.gim",
 "round": "howto",
-"sha1": "c07de69e1fba2f280c641fb4a9f96f4c72c3c31f"
+"sha1": "91a6512172a351ddd3ea3fd708ee6d80737cb189"
 },
 {
 "archives": [
@@ -3707,7 +3707,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_01_01.gim",
 "round": "howto",
-"sha1": "c63dfdac590dd3d9aedfc5b214e01e3c199565f8"
+"sha1": "bbe7d8450732d4d8cf35d196272f6bf151e3a5d1"
 },
 {
 "archives": [
@@ -3716,7 +3716,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_02_00.gim",
 "round": "howto",
-"sha1": "9a6c83b35dea43b350b15fe1a6e024ca4120d7c8"
+"sha1": "012fa874a61071d59fd7db97a48ae7a0718b68da"
 },
 {
 "archives": [
@@ -3725,7 +3725,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_03_00.gim",
 "round": "howto",
-"sha1": "79d952a0a7a8792991bee2a63c526c5661545f47"
+"sha1": "81388c372ee852e102761edf805500e3d4dfb19a"
 },
 {
 "archives": [
@@ -3770,7 +3770,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_06_00.gim",
 "round": "howto",
-"sha1": "60d32fb35abed2f7d7fd60a1edb5fac2e3c2f81e"
+"sha1": "e7c7831ff48eda55a948f909f0e0099bc0dc3f6c"
 },
 {
 "archives": [
@@ -3779,7 +3779,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_07_00.gim",
 "round": "howto",
-"sha1": "461fc5a17373398e4ad9d868f260ddb4bae91e3a"
+"sha1": "33b28c9cd26245a4782118d2e4b55f049607aa04"
 },
 {
 "archives": [
@@ -3788,7 +3788,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_07_01.gim",
 "round": "howto",
-"sha1": "6f382a835fabdb1b92b6063c2a2be145f1b302be"
+"sha1": "223adeb0b97987f002d140cb42ca8c8930078d62"
 },
 {
 "archives": [
@@ -3824,7 +3824,7 @@
 "kind": "gim",
 "path": "data/ark/option/tips_gim/tip07_08_00.gim",
 "round": "howto",
-"sha1": "24d2bfd16ad7485dc825810d5e110a1b873c2bae"
+"sha1": "6a132fdf01326f570b53f754a3cc5286e8dcebe7"
 },
 {
 "archives": [

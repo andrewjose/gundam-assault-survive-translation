@@ -7,7 +7,7 @@ import csv, os, sys, unicodedata as U
 H = os.path.dirname(os.path.abspath(__file__))
 TL = sys.argv[1] if len(sys.argv) > 1 else os.path.join(H, '../../work/tl')
 IMG = sys.argv[2] if len(sys.argv) > 2 else os.path.join(H, '../../work/img')
-EX = '_EX'   # suffix for EX variants (round-2 cards use "_EX")
+EX = ' EX'   # suffix for EX variants (same form as the mission list)
 nm = lambda s: U.normalize('NFKC', s).replace(' ', '').replace('\u30fb', '').replace('…', '...').replace('\u3001', ',')
 G = {}
 for x in csv.DictReader(open(os.path.join(TL, 'glossary.csv'), encoding='utf-8')):

@@ -513,6 +513,7 @@ def render_page(spec, src_png, header_cfg=None):
             x0, y0, x1, y1, sx, sy = rc
             rgba[y0:y1, x0:x1] = rgba[sy:sy + (y1 - y0), sx:sx + (x1 - x0)].copy()
         inks.append(ink)
+    if spec.get('hook'): spec['hook'](rgba, rgba0)
     for op in spec.get('stretch', []):
         stretch(rgba, op['src'], op['xs'], op['w'])
     for R, ink in zip(regions, inks):

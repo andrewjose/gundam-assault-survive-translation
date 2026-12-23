@@ -7,7 +7,7 @@
 # Output: ~/w/out/GAS_en_<version>.iso and .chd
 set -euo pipefail
 ISO=$(readlink -f "$1"); EB=$(readlink -f "$2"); V=$3
-R=$(cd "$(dirname "$0")/../.." && pwd); export GAS_TL=$R; T=$R   # the image tools resolve work/ relative to the repo; W=$HOME/w
+R=$(cd "$(dirname "$0")/../.." && pwd); export GAS_TL=$R; T=$R; W=$HOME/w   # the image tools resolve work/ relative to the repo; W=$HOME/w
 mkdir -p "$T/orig" "$W/out"
 echo "7406e7f7b8ad4136583431bd94da759b  $ISO" | md5sum -c - >/dev/null || { echo "ISO is not the retail ULJS-00281 image"; exit 1; }
 echo "9a3421424c3b020b2284ffd22a165a30dd066417  $EB" | sha1sum -c - >/dev/null || { echo "EBOOT dump is not the decrypted retail EBOOT"; exit 1; }

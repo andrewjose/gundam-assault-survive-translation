@@ -11770,9 +11770,9 @@
 "how": "relocated"
 },
 "eb:398970": {
-"en": "The Boy from Shangri-La",
+"en": "Boy from Shangri-La",
 "h": "eebf604153d02fb8507f378a7fc651227f4d453d",
-"how": "relocated"
+"how": "inplace"
 },
 "eb:398984": {
 "en": "Judau in Space",

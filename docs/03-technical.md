@@ -25,7 +25,9 @@ Tags: [dis] read in disassembly, [emu] executed in Unicorn, [byte] verified on b
   `(name_off, data_off, usize, csize)`, names, pad to 16, RAI blocks each 16-aligned.
 - `gundam.idx` carries a mirror of the set table at `hdr[4]` (`0x667f0`): same layout, records
   `(name_off_in_idx_strings, 11, off, size, count)`; must be updated with fileset.dat.
-- `fileset.md5` (1502 x 16 B) is not MD5 of sets or names (tested); left stale, as v1.1 did; the game does not check it.
+- `fileset.md5` (1502 x 16 B, set-table order): `md5(b''.join(RAI blocks of set i))`, no FSTS header, names or
+  padding (`tools/build/fsmd5.py`). Read by the Data Install check; the build regenerates it since v0.6.5. Earlier
+  notes saying the game does not check it were wrong.
 ### RAI blocks - `tools/rai.py`, `tools/build/rai_enc.py`, `rai_lzss.c`
 - `magic[4] ^ 0x72`, u32 size, payload `^ 0x72`. `RAIB` stored, `RAIC` = Okumura LZSS N=4096 F=18 THRESHOLD=2,
   ring zero-filled, r = N-F; flag byte LSB-first, 1 = literal; match = `lo | (hi & 0xF0) << 4`, len `(hi & 0xF) + 3`.
@@ -227,8 +229,30 @@ public data with `tools/repo/export_from_work.py`.
 - Widening TXOS without the LAYO node -> squeezed labels (v0.1 Pilot Edit).
 - The HOW TO topic colour (black vs blue) is not a bug: `0x253DC4` -> `0x88260` bit test of save+0x2998 (read/unread).
 
-## 8. Known issues (v0.6.2)
+## 7b. v0.6.5
+- UTF-8 savedata-utility strings: pointer table at VA `0x3A9A4C` (indexes 0, 4-15); `eb:333008` ("Delete save data?",
+  VA `0x333008`, file offset VA+0xA0) is patched in place. The "inner references" reported for it earlier were false:
+  the `lui` at `0xD4DF8/0xD4DFC` builds `0x373010/0x373014`. Patches live in the private `ui_eboot.json` and reach the
+  repo through `patches/eboot_en.json`.
+- `PARAM.SFO` TITLE rewritten in place (`build.py --sfo-title`), same file size.
+- v0.6.4 shipped `intro_mj_0205.gim` cut to 7,168 of 9,572 bytes (copy step). `gate.py` checks GIM header size against
+  file length and compares every staged file with its copy read back from the ISO.
+- HOW TO per-page repairs are hooks in `tools/img/howto/fixes.py`, applied to 18 pages.
+- `tools/repo/build_public.sh` used `$W` without setting it.
+
+## 7c. v0.6.6
+- Images only: 28 HOW TO GIMs differ from v0.6.5. In the ISO only `gundam.dat` and `gundam.md5` change.
+- `tools/img/howto/fixes.py`: `tip02_00_00` and `tip03_07_00` rewritten. New `RESIDUE` table for 26 pages, applied after
+  any existing page hook (after erasing, before typesetting). Ops: `flat` (per-row median over the same phase of the
+  7 px grid), `dx`/`dy` (copy from an offset), `col`/`row`, `mirror`, `unink` (restore original pixels, inpaint only ink
+  below a luminance threshold; used where mirroring failed on the console drawing of `tip06_01_00`).
+- Pitfalls: rects 1-2 px too low leave dots; a rect 3 px too wide clipped a table border on `tip04_04_00`.
+- Review method: erased-only renders against the originals at 3x.
+
+## 8. Known issues (v0.6.2 and later)
 - PPSSPP only (decrypted, unsigned EBOOT).
+- Faint smears remain in the semi-transparent background art of some HOW TO pages (e.g. `tip00_03_01`,
+  `tip03_09_00`, `tip05_00_00`); no readable Japanese found.
 - Unseen in game: MISSION COMPLETE after a win, network play, some shop tabs.
 - Open wording decisions: CD/BM vs Coord./Boosted tag abbreviations, preset pilot names shortened to the 10-char OSK
   limit, BGM titles not checked against the official soundtrack.
