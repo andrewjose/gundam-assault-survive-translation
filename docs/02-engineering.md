@@ -157,6 +157,14 @@ hashing the file contents of a tar while ignoring its index. The clue was sets t
 had equal hashes. 503 of 1,502 entries were stale. Lesson: a checksum that "nothing uses" needs the feature that uses
 it to be exercised. The test is to run Data Install and then Game Start, on the original disc as a control.
 
+## Text that only overflows at run time (v0.6.7)
+Mission messages are templates: `$22 durability at %08%` is filled in by the game, much like a format string. Checking the
+template's width says nothing about the width after a long name is inserted. The fix was to read, from each mission
+script, every value a placeholder can take, measure each message with its widest value, and move the line breaks where a
+line passed 266 pixels. Only spaces and line breaks were swapped, so every string kept its length and no pointer moved.
+The guide-bar lines were a simpler case of a wrong limit: the space was assumed to be 500 pixels, but on screen it is
+about 415.
+
 ## Cleaning text out of pictures (v0.6.6)
 The HOW TO pages are flat images, so "translating" one means erasing the old lettering, rebuilding the background under
 it and drawing English on top. Checking the finished page at normal size missed thin leftovers. What worked was to render

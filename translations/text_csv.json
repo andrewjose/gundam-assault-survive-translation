@@ -9620,11 +9620,11 @@
 "h": "9a93d9551f244ce94e67411c0a6893a74f336349"
 },
 "csv:data/menu/guide_bar/msg.csv:204:1": {
-"en": "Removes boarding restrictions on guest pilots across U.C. eras.",
+"en": "Lifts boarding limits on guest pilots across U.C. eras.",
 "h": "ed6474c6584de7dd8a58bea52d118ccb1730e993"
 },
 "csv:data/menu/guide_bar/msg.csv:281:1": {
-"en": "Removes boarding restrictions on guest pilots across U.C. eras.",
+"en": "Lifts boarding limits on guest pilots across U.C. eras.",
 "h": "ed6474c6584de7dd8a58bea52d118ccb1730e993"
 },
 "csv:data/menu/guide_bar/msg.csv:205:1": {
@@ -9668,11 +9668,11 @@
 "h": "275d3a46837f623c4d87e28370a6eaf185b17337"
 },
 "csv:data/menu/guide_bar/msg.csv:210:1": {
-"en": "All worlds: terrain, boarding and era limits removed for all units and pilots!",
+"en": "Lifts all terrain, boarding and era limits for everyone!",
 "h": "d122b6ec519794929bf7e302f82aa4d62ab535d4"
 },
 "csv:data/menu/guide_bar/msg.csv:287:1": {
-"en": "All worlds: terrain, boarding and era limits removed for all units and pilots!",
+"en": "Lifts all terrain, boarding and era limits for everyone!",
 "h": "d122b6ec519794929bf7e302f82aa4d62ab535d4"
 },
 "csv:data/menu/guide_bar/msg.csv:211:1": {
@@ -9880,19 +9880,19 @@
 "h": "fa1f048027a5882fa83aca050016c0428218f091"
 },
 "csv:data/menu/guide_bar/msg.csv:295:1": {
-"en": "Versus mode for up to 4 players: compete for the most kills.",
+"en": "4-player versus: compete for the most kills.",
 "h": "e3759e96b60d68541d69957e7d972e840d85510f"
 },
 "csv:data/menu/guide_bar/msg.csv:296:1": {
-"en": "Versus mode for up to 4 players: compete for the most points.",
+"en": "4-player versus: compete for the most points.",
 "h": "3c4ffaf6d75b71ee9454bdece6997e988d26e0b2"
 },
 "csv:data/menu/guide_bar/msg.csv:297:1": {
-"en": "Online versus mode for up to 4 players: grab the most containers.",
+"en": "4-player online versus: grab the most containers.",
 "h": "4e2bcc1adc81871bd7364c58166106d4856484f0"
 },
 "csv:data/menu/guide_bar/msg.csv:298:1": {
-"en": "Versus mode for up to 4 players: defeat endlessly spawning enemies.",
+"en": "4-player versus: defeat endlessly spawning enemies.",
 "h": "ec4ae401b647e99890e77c8b329126d8ddd6a6fb"
 },
 "csv:data/menu/guide_bar/msg.csv:299:1": {
@@ -9936,7 +9936,7 @@
 "h": "68fd6964943ca92fa196a8a1e9e7f3fd8abfa02c"
 },
 "csv:data/menu/guide_bar/msg.csv:311:1": {
-"en": "Set whether teammates can lock on to and damage each other.",
+"en": "Set whether teammates can lock on to and hurt each other.",
 "h": "c54f842b2bf0c5b90f7a037ae3800381780d2bb2"
 },
 "csv:data/menu/guide_bar/msg.csv:312:1": {
@@ -10080,7 +10080,7 @@
 "h": "c87379dd3be153bc31623ff1e34b60715660c733"
 },
 "csv:data/menu/guide_bar/msg.csv:353:1": {
-"en": "Client: Choose computer control or standby for non-PLAYER slots.",
+"en": "Client: Set non-PLAYER slots to CPU control or standby.",
 "h": "aa199514c2f1141301c8c90ab87a8d16b406294b"
 },
 "csv:data/menu/guide_bar/msg.csv:361:1": {

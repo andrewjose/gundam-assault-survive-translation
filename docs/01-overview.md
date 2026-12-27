@@ -22,6 +22,10 @@ and the text that is painted into pictures (title cards, buttons, banners).
   squads are called "Squad 1", "Squad 2", and the default network room name is "Create Room".
 - **Story crawls.** The scrolling prologue and epilogue texts ("Half a century has passed since mankind...") are in English.
 
+## New in v0.6.7
+- Ten help lines in the bar at the bottom of the menus are shorter; nine of them used to run off the right edge.
+- Messages during a mission that name a pilot, unit or ship no longer spill out of their box when the name is long.
+
 ## New in v0.6.6
 - The illustrated HOW TO pages are tidier: scraps of Japanese lettering, a Japanese name tag, ragged box edges and small
   marks were removed from 28 pages. Some very faint smears remain in the see-through background art of a few pages.

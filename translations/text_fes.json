@@ -1152,7 +1152,7 @@
 "h": "afaf843d111f7ce30d74409cd5e1349578119296"
 },
 "fes:data/script/ma_0050.fes:1741": {
-"en": "{B=W}{C=C83C3C}Hizack (Titans){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Hizack (Titans){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE}\nshot down!",
 "h": "9d93713b445f08912898eaecc71c2919e70e6166"
 },
 "fes:data/script/ma_0050.fes:1850": {
@@ -1164,7 +1164,7 @@
 "h": "a7865080d0e24476a98b736053849255c5d66eea"
 },
 "fes:data/script/ma_0050.fes:2043": {
-"en": "{B=W}{C=C83C3C}Gundam Mk-II (Kacricon){CE}{BE} and\n{B=W}{C=C83C3C}Hizack (Titans){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE} have appeared!",
+"en": "{B=W}{C=C83C3C}Gundam Mk-II (Kacricon){CE}{BE} and\n{B=W}{C=C83C3C}Hizack (Titans){CE}{BE} {B=W}{C=C83C3C}($51){CE}{BE}\nhave appeared!",
 "h": "0704cc67c9d0a54c8746afbb5fd2d3a2ae959c12"
 },
 "fes:data/script/ma_0050.fes:2209": {
@@ -1444,7 +1444,7 @@
 "h": "a0398e7e33ebfc95cfb21f35ef05605be968b0ab"
 },
 "fes:data/script/ma_0100.fes:2847": {
-"en": "{B=W}{C=C83C3C}Marasai ($50){CE}{BE} has appeared in {B=W}{C=356E4D}Area B{CE}{BE}!",
+"en": "{B=W}{C=C83C3C}Marasai ($50){CE}{BE} has\nappeared in {B=W}{C=356E4D}Area B{CE}{BE}!",
 "h": "4514624f157e6252bddaf5350bb2995a70609f17"
 },
 "fes:data/script/ma_0100.fes:2975": {
@@ -1804,527 +1804,527 @@
 "h": "a4590832d0ededb67fe9d42670003ed81c6c20da"
 },
 "fes:data/script/ma_0200.fes:955": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0250.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0300.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0400.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0500.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0550.fes:784": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0550.fes:1173": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0550.fes:1451": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0550.fes:1729": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mb_0300.fes:833": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0150.fes:827": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0250.fes:839": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0250.fes:1314": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0250.fes:1762": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0250.fes:2210": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0300.fes:37": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0300.fes:425": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0300.fes:767": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0300.fes:1267": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/md_0300.fes:1707": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_0150.fes:963": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_0150.fes:1402": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_0300.fes:965": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_0450.fes:788": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_0450.fes:1294": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_1100.fes:2480": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_1100.fes:4663": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_1200.fes:959": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/me_1200.fes:1342": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0150.fes:961": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0150.fes:1397": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0150.fes:1675": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0200.fes:961": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0250.fes:961": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0300.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0300.fes:1166": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0300.fes:1524": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0300.fes:1919": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mf_0300.fes:2264": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0200.fes:774": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0200.fes:1257": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0200.fes:1691": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0300.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0400.fes:652": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0400.fes:1105": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0500.fes:730": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0500.fes:1097": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0500.fes:1443": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mg_0500.fes:1789": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0300.fes:646": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0300.fes:1090": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0300.fes:1527": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0400.fes:654": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0450.fes:726": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0450.fes:1089": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0500.fes:654": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0500.fes:1025": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0500.fes:1369": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mh_0500.fes:1713": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0210.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0215.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0310.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0315.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0610.fes:792": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0615.fes:792": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0830.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mi_0835.fes:778": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0100.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0105.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0200.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0205.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0400.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0400.fes:1216": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0400.fes:1500": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0405.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0405.fes:1216": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0405.fes:1500": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0500.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mj_0505.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0600.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0605.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0710.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0715.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0800.fes:776": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0805.fes:776": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0820.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mk_0825.fes:782": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0300.fes:969": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0305.fes:969": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0420.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0420.fes:1228": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0420.fes:1612": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0425.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0425.fes:1228": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0425.fes:1612": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0430.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0430.fes:1228": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0430.fes:1612": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0435.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0435.fes:1228": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0435.fes:1612": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0500.fes:969": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0505.fes:969": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0510.fes:967": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0515.fes:967": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0600.fes:790": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0605.fes:790": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0610.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0615.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0620.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0625.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0630.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mm_0635.fes:780": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mn_0300.fes:835": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mn_0300.fes:1302": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mn_0300.fes:1742": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mn_0300.fes:2182": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mn_0300.fes:2622": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mq_0660.fes:798": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mq_0665.fes:798": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mr_0100.fes:835": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mr_0200.fes:831": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mr_0200.fes:1290": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mr_0200.fes:1722": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ms_0200.fes:831": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mt_0250.fes:786": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mt_0300.fes:786": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mz_0300.fes:772": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mz_0300.fes:1133": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mz_1100.fes:3848": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/mz_1100.fes:4307": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.",
+"en": "{B=W}{C=334572}$22{CE}{BE}\ndurability at %08%.",
 "h": "45520132a6a4eb1690d301cf8ceb09359cf266d1"
 },
 "fes:data/script/ma_0200.fes:1028": {
@@ -2332,1051 +2332,1051 @@
 "h": "5f347961ba45ffe5c5d2eca356061cca5dbf3fbb"
 },
 "fes:data/script/ma_0200.fes:1089": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0250.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0300.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0400.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0500.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0550.fes:924": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0550.fes:1252": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0550.fes:1530": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0550.fes:1808": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mb_0300.fes:1013": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0150.fes:979": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0250.fes:1025": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0250.fes:1481": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0250.fes:1929": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0250.fes:2377": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0300.fes:188": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0300.fes:559": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0300.fes:954": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0300.fes:1430": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/md_0300.fes:1870": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_0150.fes:1129": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_0150.fes:1479": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_0300.fes:1194": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_0450.fes:1017": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_0450.fes:1486": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_1100.fes:2674": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_1100.fes:4857": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_1200.fes:1097": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/me_1200.fes:1419": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0150.fes:1124": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0150.fes:1476": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0150.fes:1754": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0200.fes:1101": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0250.fes:1125": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0300.fes:923": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0300.fes:1306": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0300.fes:1670": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0300.fes:2065": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mf_0300.fes:2410": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0200.fes:960": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0200.fes:1416": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0200.fes:1850": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0300.fes:923": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0400.fes:828": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0400.fes:1262": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0500.fes:904": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0500.fes:1258": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0500.fes:1604": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mg_0500.fes:1950": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0300.fes:816": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0300.fes:1251": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0300.fes:1688": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0400.fes:832": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0450.fes:896": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0450.fes:1246": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0500.fes:832": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0500.fes:1184": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0500.fes:1528": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mh_0500.fes:1872": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0210.fes:912": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0215.fes:912": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0310.fes:912": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0315.fes:912": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0610.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0615.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0830.fes:912": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mi_0835.fes:912": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0100.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0105.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0200.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0205.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0400.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0400.fes:1297": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0400.fes:1581": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0405.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0405.fes:1297": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0405.fes:1581": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0500.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mj_0505.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0600.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0605.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0710.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0715.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0800.fes:932": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0805.fes:932": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0820.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mk_0825.fes:944": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0300.fes:1117": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0305.fes:1117": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0420.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0420.fes:1363": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0420.fes:1691": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0425.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0425.fes:1363": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0425.fes:1691": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0430.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0430.fes:1363": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0430.fes:1691": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0435.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0435.fes:1363": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0435.fes:1691": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0500.fes:1117": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0505.fes:1117": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0510.fes:1113": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0515.fes:1113": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0600.fes:960": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0605.fes:960": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0610.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0615.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0620.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0625.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0630.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mm_0635.fes:940": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mn_0300.fes:1017": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mn_0300.fes:1465": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mn_0300.fes:1905": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mn_0300.fes:2345": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mn_0300.fes:2785": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mq_0660.fes:953": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mq_0665.fes:953": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mr_0100.fes:1051": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mr_0200.fes:1009": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mr_0200.fes:1449": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mr_0200.fes:1881": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ms_0200.fes:1033": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mt_0250.fes:928": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mt_0300.fes:928": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mz_0300.fes:900": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mz_0300.fes:1208": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mz_1100.fes:4051": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/mz_1100.fes:4497": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%.\nPlease cover it!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Please cover it!",
 "h": "e38fe3c1aa59cc30a51d2cd2c3ad1ff479cb0337"
 },
 "fes:data/script/ma_0200.fes:1178": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0250.fes:1034": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0300.fes:1034": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0400.fes:1034": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0500.fes:1034": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0550.fes:1014": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0550.fes:1338": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0550.fes:1616": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0550.fes:1894": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mb_0300.fes:1102": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0150.fes:1069": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0250.fes:1115": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0250.fes:1567": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0250.fes:2015": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0250.fes:2463": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0300.fes:274": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0300.fes:642": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0300.fes:1052": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0300.fes:1516": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/md_0300.fes:1956": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_0150.fes:1218": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_0150.fes:1564": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_0300.fes:1284": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_0450.fes:1107": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_0450.fes:1572": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_1100.fes:2763": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_1100.fes:4942": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_1200.fes:1186": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/me_1200.fes:1504": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0150.fes:1214": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0150.fes:1562": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0150.fes:1840": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0200.fes:1190": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0250.fes:1215": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0300.fes:1009": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0300.fes:1392": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0300.fes:1756": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0300.fes:2151": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mf_0300.fes:2496": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0200.fes:1046": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0200.fes:1503": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0200.fes:1937": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0300.fes:1009": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0400.fes:917": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0400.fes:1347": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0500.fes:994": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0500.fes:1344": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0500.fes:1690": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mg_0500.fes:2036": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0300.fes:902": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0300.fes:1338": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0300.fes:1775": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0400.fes:922": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0450.fes:986": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0450.fes:1332": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0500.fes:922": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0500.fes:1270": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0500.fes:1614": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mh_0500.fes:1958": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0210.fes:998": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0215.fes:998": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0310.fes:998": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0315.fes:998": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0610.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0615.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0830.fes:998": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mi_0835.fes:998": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0100.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0105.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0200.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0205.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0400.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0400.fes:1384": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0400.fes:1668": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0405.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0405.fes:1384": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0405.fes:1668": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0500.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mj_0505.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0600.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0605.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0710.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0715.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0800.fes:1018": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0805.fes:1018": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0820.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mk_0825.fes:1030": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0300.fes:1207": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0305.fes:1207": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0420.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0420.fes:1449": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0420.fes:1777": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0425.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0425.fes:1449": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0425.fes:1777": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0430.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0430.fes:1449": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0430.fes:1777": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0435.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0435.fes:1449": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0435.fes:1777": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0500.fes:1207": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0505.fes:1207": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0510.fes:1203": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0515.fes:1203": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0600.fes:1051": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0605.fes:1051": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0610.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0615.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0620.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0625.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0630.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mm_0635.fes:1026": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mn_0300.fes:1107": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mn_0300.fes:1551": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mn_0300.fes:1991": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mn_0300.fes:2431": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mn_0300.fes:2871": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mq_0660.fes:1043": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mq_0665.fes:1043": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mr_0100.fes:1141": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mr_0200.fes:1099": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mr_0200.fes:1535": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mr_0200.fes:1967": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ms_0200.fes:1123": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mt_0250.fes:1018": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mt_0300.fes:1018": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mz_0300.fes:986": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mz_0300.fes:1292": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mz_1100.fes:4140": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/mz_1100.fes:4582": {
-"en": "{B=W}{C=334572}$22{CE}{BE} durability at %08%. Cover\nit immediately!",
+"en": "{B=W}{C=334572}$22{CE}{BE} durability\nat %08%. Cover it immediately!",
 "h": "78f3b9425fbc31277e71f6e35b694ee58ccebb0a"
 },
 "fes:data/script/ma_0200.fes:1271": {
@@ -4492,11 +4492,11 @@
 "h": "4fa4d2801a38625ecd0e801eb799b4ecbb561894"
 },
 "fes:data/script/mb_0200.fes:1699": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Dahgi Iris (Federation){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Dahgi Iris (Federation){CE}{BE}\nshot down!",
 "h": "57493f525d4e85bed0c7792118d093de1554f744"
 },
 "fes:data/script/mb_0200.fes:1802": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Dahgi Iris (Federation){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Dahgi Iris (Federation){CE}{BE}\nshot down!",
 "h": "57493f525d4e85bed0c7792118d093de1554f744"
 },
 "fes:data/script/mb_0200.fes:1793": {
@@ -5032,11 +5032,11 @@
 "h": "961e7db59b4da5e83916ae00a11e1f4ba75b7e31"
 },
 "fes:data/script/md_0100.fes:1567": {
-"en": "{B=W}{C=356E4D}$50{CE}{BE}: {B=W}{C=C83C3C}GM Kai (Desert Type) (Burning){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}$50{CE}{BE}:\n{B=W}{C=C83C3C}GM Kai (Desert Type) (Burning){CE}{BE}\nshot down!",
 "h": "1400ef6ba7d59beff6f1c73916b31164377cb70b"
 },
 "fes:data/script/md_0100.fes:1678": {
-"en": "{B=W}{C=356E4D}$50{CE}{BE}: {B=W}{C=C83C3C}GM Kai (Desert Type) (Burning){CE}{BE}\nshot down!",
+"en": "{B=W}{C=356E4D}$50{CE}{BE}:\n{B=W}{C=C83C3C}GM Kai (Desert Type) (Burning){CE}{BE}\nshot down!",
 "h": "1400ef6ba7d59beff6f1c73916b31164377cb70b"
 },
 "fes:data/script/md_0100.fes:1780": {
@@ -5552,35 +5552,35 @@
 "h": "95421b7e90dca9514a5fd9b4f77622c04e45f3e2"
 },
 "fes:data/script/md_0300.fes:3936": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Rick Dom II (Karius){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Rick Dom II (Karius){CE}{BE}\nshot down!",
 "h": "9c8a456aa15b1238b81880c0c11f668a54f924ce"
 },
 "fes:data/script/md_0300.fes:4042": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Rick Dom II (Karius){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Rick Dom II (Karius){CE}{BE}\nshot down!",
 "h": "9c8a456aa15b1238b81880c0c11f668a54f924ce"
 },
 "fes:data/script/md_0300.fes:4148": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Keith){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Keith){CE}{BE}\nshot down!",
 "h": "95cc1c76bfc2e7408a3b1bb0d103656c8e1be446"
 },
 "fes:data/script/md_0300.fes:4254": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Keith){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Keith){CE}{BE}\nshot down!",
 "h": "95cc1c76bfc2e7408a3b1bb0d103656c8e1be446"
 },
 "fes:data/script/md_0300.fes:4352": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Adel){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Adel){CE}{BE}\nshot down!",
 "h": "53ab97baa5d00d3423266c1710a09c82db84763e"
 },
 "fes:data/script/md_0300.fes:4450": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Adel){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Cannon II (Adel){CE}{BE}\nshot down!",
 "h": "53ab97baa5d00d3423266c1710a09c82db84763e"
 },
 "fes:data/script/md_0300.fes:4548": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Custom (Monsha){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Custom (Monsha){CE}{BE}\nshot down!",
 "h": "fed61e478ff980ca678c4c2ef9616cf7986b5693"
 },
 "fes:data/script/md_0300.fes:4646": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Custom (Monsha){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}GM Custom (Monsha){CE}{BE}\nshot down!",
 "h": "fed61e478ff980ca678c4c2ef9616cf7986b5693"
 },
 "fes:data/script/md_0300.fes:4744": {
@@ -8200,11 +8200,11 @@
 "h": "4f1eff64cac979bda959d3f5de0131a25ac37762"
 },
 "fes:data/script/mg_0500.fes:4780": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Doven Wolf (Rakan){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Doven Wolf (Rakan){CE}{BE}\nshot down!",
 "h": "80794705776e67846461b2cea8286a31493f31d6"
 },
 "fes:data/script/mg_0500.fes:4878": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Doven Wolf (Rakan){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=C83C3C}Doven Wolf (Rakan){CE}{BE}\nshot down!",
 "h": "80794705776e67846461b2cea8286a31493f31d6"
 },
 "fes:data/script/mg_0500.fes:4974": {
@@ -11660,27 +11660,27 @@
 "h": "81a761ebd9b225c15463612fc23432c59f1dbbe3"
 },
 "fes:data/script/mm_0200.fes:1506": {
-"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE}\nshot down!",
 "h": "8ad8fdddda7d86dde921da1e30cdd0ae8f692a64"
 },
 "fes:data/script/mm_0205.fes:1485": {
-"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE}\nshot down!",
 "h": "8ad8fdddda7d86dde921da1e30cdd0ae8f692a64"
 },
 "fes:data/script/mm_0500.fes:2897": {
-"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE}\nshot down!",
 "h": "8ad8fdddda7d86dde921da1e30cdd0ae8f692a64"
 },
 "fes:data/script/mm_0505.fes:2806": {
-"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE}\nshot down!",
 "h": "8ad8fdddda7d86dde921da1e30cdd0ae8f692a64"
 },
 "fes:data/script/mm_0510.fes:3050": {
-"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE}\nshot down!",
 "h": "8ad8fdddda7d86dde921da1e30cdd0ae8f692a64"
 },
 "fes:data/script/mm_0515.fes:2706": {
-"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Ground Type ($50){CE}{BE}\nshot down!",
 "h": "8ad8fdddda7d86dde921da1e30cdd0ae8f692a64"
 },
 "fes:data/script/mm_0200.fes:1743": {
@@ -12140,27 +12140,27 @@
 "h": "b178ccc49fe62f709dd2e6149c13bb9eb5289e0e"
 },
 "fes:data/script/mm_0420.fes:3222": {
-"en": "Shoot down {B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
+"en": "Shoot down\n{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
 "h": "d98523354481cc8592102199b0fcd5b409e05001"
 },
 "fes:data/script/mm_0425.fes:3245": {
-"en": "Shoot down {B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
+"en": "Shoot down\n{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
 "h": "d98523354481cc8592102199b0fcd5b409e05001"
 },
 "fes:data/script/mm_0420.fes:3321": {
-"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}\nshot down!",
 "h": "ddef9367bc47ffffefafaf6fd63c5e755248baf5"
 },
 "fes:data/script/mm_0425.fes:3344": {
-"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}\nshot down!",
 "h": "ddef9367bc47ffffefafaf6fd63c5e755248baf5"
 },
 "fes:data/script/mm_0430.fes:3262": {
-"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}\nshot down!",
 "h": "ddef9367bc47ffffefafaf6fd63c5e755248baf5"
 },
 "fes:data/script/mm_0435.fes:3280": {
-"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE} shot down!",
+"en": "{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}\nshot down!",
 "h": "ddef9367bc47ffffefafaf6fd63c5e755248baf5"
 },
 "fes:data/script/mm_0420.fes:3411": {
@@ -12300,19 +12300,19 @@
 "h": "2a73d6aa5e81b2772289bc267a0c17cff79925c2"
 },
 "fes:data/script/mm_0430.fes:2488": {
-"en": "{B=W}{C=356E4D}Area C{CE}{BE}: {B=W}{C=334572}Gundam Virtue{CE}{BE} is\nengaging {B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}.",
+"en": "{B=W}{C=356E4D}Area C{CE}{BE}: {B=W}{C=334572}Gundam Virtue{CE}{BE} is engaging\n{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}.",
 "h": "219cbff6d496ca70a7c7097603a81aab7b37eb9a"
 },
 "fes:data/script/mm_0435.fes:2506": {
-"en": "{B=W}{C=356E4D}Area C{CE}{BE}: {B=W}{C=334572}Gundam Virtue{CE}{BE} is\nengaging {B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}.",
+"en": "{B=W}{C=356E4D}Area C{CE}{BE}: {B=W}{C=334572}Gundam Virtue{CE}{BE} is engaging\n{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}.",
 "h": "219cbff6d496ca70a7c7097603a81aab7b37eb9a"
 },
 "fes:data/script/mm_0430.fes:2623": {
-"en": "Shoot down {B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
+"en": "Shoot down\n{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
 "h": "80b52c0fadf06ddcb0436943d9b33b095c80ae9f"
 },
 "fes:data/script/mm_0435.fes:2641": {
-"en": "Shoot down {B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
+"en": "Shoot down\n{B=W}{C=C83C3C}Tieren Space Type ($50){CE}{BE}!",
 "h": "80b52c0fadf06ddcb0436943d9b33b095c80ae9f"
 },
 "fes:data/script/mm_0430.fes:2925": {
@@ -13256,27 +13256,27 @@
 "h": "2d1b932ac1f10e528c38c2e3214e8d9bca95aeb7"
 },
 "fes:data/script/mm_0600.fes:2998": {
-"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is breaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is\nbreaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
 "h": "14decefcfc3bc7a6e28d8eb2d53ee80538bd7f6b"
 },
 "fes:data/script/mm_0605.fes:2962": {
-"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is breaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is\nbreaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
 "h": "14decefcfc3bc7a6e28d8eb2d53ee80538bd7f6b"
 },
 "fes:data/script/mm_0600.fes:3092": {
-"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area B{CE}{BE}.",
 "h": "a023b08af809a62480a6429cf0e76d7b4387ab3e"
 },
 "fes:data/script/mm_0605.fes:3056": {
-"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area B{CE}{BE}.",
 "h": "a023b08af809a62480a6429cf0e76d7b4387ab3e"
 },
 "fes:data/script/mm_0600.fes:3237": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area B{CE}{BE}.",
 "h": "8a583c4a510326fc98c0c4663d352c752e4c4dde"
 },
 "fes:data/script/mm_0605.fes:3201": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into {B=W}{C=356E4D}Area B{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area B{CE}{BE}.",
 "h": "8a583c4a510326fc98c0c4663d352c752e4c4dde"
 },
 "fes:data/script/mm_0600.fes:3379": {
@@ -13536,43 +13536,43 @@
 "h": "d72f567c155fb1a52780ca8017d2c722e0d4ca0f"
 },
 "fes:data/script/mm_0610.fes:2829": {
-"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is\nbreaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "deeb8434821a7b2e39a9e9baa8fb8d3339d31f9d"
 },
 "fes:data/script/mm_0615.fes:2787": {
-"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is\nbreaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "deeb8434821a7b2e39a9e9baa8fb8d3339d31f9d"
 },
 "fes:data/script/mm_0620.fes:2527": {
-"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is\nbreaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "deeb8434821a7b2e39a9e9baa8fb8d3339d31f9d"
 },
 "fes:data/script/mm_0625.fes:2556": {
-"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($50){CE}{BE} is\nbreaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "deeb8434821a7b2e39a9e9baa8fb8d3339d31f9d"
 },
 "fes:data/script/mm_0610.fes:2919": {
-"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "d81ae098ba1c0ce8d2d07665da3955a388a042e4"
 },
 "fes:data/script/mm_0615.fes:2877": {
-"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "d81ae098ba1c0ce8d2d07665da3955a388a042e4"
 },
 "fes:data/script/mm_0620.fes:2621": {
-"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "d81ae098ba1c0ce8d2d07665da3955a388a042e4"
 },
 "fes:data/script/mm_0625.fes:2650": {
-"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($51){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "d81ae098ba1c0ce8d2d07665da3955a388a042e4"
 },
 "fes:data/script/mm_0610.fes:3064": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is falling back to {B=W}{C=356E4D}Area D{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is falling back\nto {B=W}{C=356E4D}Area D{CE}{BE}.",
 "h": "be6a83c279a2a368d2093437edf8ddf8314bac1a"
 },
 "fes:data/script/mm_0615.fes:3022": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is falling back to {B=W}{C=356E4D}Area D{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is falling back\nto {B=W}{C=356E4D}Area D{CE}{BE}.",
 "h": "be6a83c279a2a368d2093437edf8ddf8314bac1a"
 },
 "fes:data/script/mm_0610.fes:3257": {
@@ -13688,11 +13688,11 @@
 "h": "04bbfa59c2ecb63b0773d3b7a081b4a22636222c"
 },
 "fes:data/script/mm_0620.fes:2910": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} has reappeared in {B=W}{C=356E4D}Area D{CE}{BE}!",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} has\nreappeared in {B=W}{C=356E4D}Area D{CE}{BE}!",
 "h": "d18e92d95a10532dfb2ec7c12865bdff2349045f"
 },
 "fes:data/script/mm_0625.fes:2939": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} has reappeared in {B=W}{C=356E4D}Area D{CE}{BE}!",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} has\nreappeared in {B=W}{C=356E4D}Area D{CE}{BE}!",
 "h": "d18e92d95a10532dfb2ec7c12865bdff2349045f"
 },
 "fes:data/script/mm_0620.fes:2997": {
@@ -13808,11 +13808,11 @@
 "h": "f5d095f0f32bdd1b3bd62adec70c95ea3d4f8d3c"
 },
 "fes:data/script/mm_0630.fes:2750": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "443941429257ce242de0a395bfbfc397e23c8b12"
 },
 "fes:data/script/mm_0635.fes:2692": {
-"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into {B=W}{C=356E4D}Area A{CE}{BE}.",
+"en": "{B=W}{C=C83C3C}GN-X ($52){CE}{BE} is breaking into\n{B=W}{C=356E4D}Area A{CE}{BE}.",
 "h": "443941429257ce242de0a395bfbfc397e23c8b12"
 },
 "fes:data/script/mn_0050.fes:1097": {
@@ -17040,11 +17040,11 @@
 "h": "6d4b85593021cf9034b03beecf12f1e12a4016ad"
 },
 "fes:data/script/ms_0150.fes:3046": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Jagd Doga (Gyunei){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Jagd Doga (Gyunei){CE}{BE}\nshot down!",
 "h": "aa1b94988e091595f4825ece931c1213412b4273"
 },
 "fes:data/script/ms_0150.fes:3146": {
-"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Jagd Doga (Gyunei){CE}{BE} shot down!",
+"en": "{B=W}{C=356E4D}$51{CE}{BE}: {B=W}{C=334572}Jagd Doga (Gyunei){CE}{BE}\nshot down!",
 "h": "aa1b94988e091595f4825ece931c1213412b4273"
 },
 "fes:data/script/ms_0150.fes:3291": {
@@ -17180,7 +17180,7 @@
 "h": "7dcd0c3304981339931cf1169ed858b5cb6d42f8"
 },
 "fes:data/script/ms_0200.fes:4356": {
-"en": "{B=W}{C=C83C3C}Jegan ($50){CE}{BE} has appeared in {B=W}{C=356E4D}Area E{CE}{BE}!",
+"en": "{B=W}{C=C83C3C}Jegan ($50){CE}{BE} has\nappeared in {B=W}{C=356E4D}Area E{CE}{BE}!",
 "h": "f9c0964f2ea12a2b9d0ed0e85394ae56baa3da09"
 },
 "fes:data/script/ms_0200.fes:4453": {

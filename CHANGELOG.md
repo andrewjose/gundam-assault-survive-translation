@@ -3,6 +3,13 @@
 All builds so far are internal test builds for PPSSPP (they use the decrypted EBOOT). ISO MD5s are of the builds made
 from the maintainer's retail copy; yours will match when built from the same retail ISO.
 
+## v0.6.7 (2026-12-26) - ISO MD5 `ad9c88ea9ea6899c5168e2b4b7baff9a`, patch from the retail ISO: xdelta
+- Guide bar: 10 help lines shortened (rows 204, 210, 281, 287, 295-298, 311, 353 of `guide_bar/msg.csv`); nine of them
+  ran off the right edge of the screen.
+- In-mission messages: 27 messages (285 places in 86 mission scripts) could overflow the box once the game inserted a
+  long pilot, unit or ship name. Line breaks moved; the wording is unchanged.
+- Nothing else changed: same EBOOT, font and pictures as v0.6.6.
+
 ## v0.6.6 (2026-12-23) - ISO MD5 `a2cfebab4cae5fe1e9a2a99adfc61a14`, patch from the retail ISO: xdelta
 - 28 HOW TO pages cleaned of leftovers missed in v0.6.5: Japanese watermark slivers, a Japanese name tag, text on box
   borders, jagged box edges and small marks. No text or code changes.

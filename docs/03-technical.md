@@ -249,6 +249,16 @@ public data with `tools/repo/export_from_work.py`.
 - Pitfalls: rects 1-2 px too low leave dots; a rect 3 px too wide clipped a table border on `tip04_04_00`.
 - Review method: erased-only renders against the originals at 3x.
 
+## 7d. v0.6.7
+- `data/menu/guide_bar/msg.csv` (one copy, fileset.dat set `guide_bar`): 10 cells. Usable width is about 415 px at 14 px
+  text (widest line seen on screen without clipping: 414 px), not the 500 px budget used by the refit pass.
+- 285 `.fes` strings in 86 scripts (27 distinct texts): 0x20 <-> 0x0A swaps only, same length and pool offsets. Message
+  op `0x58` prints a string with `$NN` variables; op `0x2D` with bit 15 of its argument sets variable `NN` to a pool
+  string. Each message was measured with every value its own script assigns; the box limit is 266 px.
+- `wrap.py` assumes 120 px for `%s` and does not expand `$NN`: do not re-run it over these records.
+- In the ISO only `fileset.dat` (87 entries in 87 sets), `fileset.md5` and the set table mirrored in `gundam.idx` differ
+  from v0.6.6.
+
 ## 8. Known issues (v0.6.2 and later)
 - PPSSPP only (decrypted, unsigned EBOOT).
 - Faint smears remain in the semi-transparent background art of some HOW TO pages (e.g. `tip00_03_01`,
